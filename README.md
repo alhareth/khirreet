@@ -45,13 +45,18 @@
 
 | | العدد |
 |---|---|
-| البرامج | 320 (204 عربي، 116 دولي) |
-| 🟢 متحقق منه | 24 |
+| البرامج | 307 (192 عربي، 115 دولي) |
+| 🟢 متحقق منه | 23 |
 | 🟡 من مصدرين | 34 |
-| ⚪ غير متحقق منه | 262 |
+| 🔍 بدها مراجعة | 19 |
+| ⚪ غير متحقق منه | 231 |
 
 البيانات بـ [`data/programs.json`](data/programs.json)، وشكلها بـ [`data/schema.json`](data/schema.json).
 **أغلب البرامج لسا غير متحقق منها.** جمعناها من بحث آلي، وبنتحقق منها شوي شوي. لهيك السكل بيطلب من Claude يفتح الصفحة الرسمية قبل ما ينصح بأي برنامج.
+
+## القروض
+
+القائمة ما فيها قروض. أي برنامج دعمه قرض بيضل برّا لحد ما نتأكد من نوعه (بفايدة، أو قرض حسن، أو تمويل إسلامي) وصاحب المشروع يقرر فيه.
 
 ## ⚠️ تنبيه
 
@@ -77,7 +82,7 @@ The plugin has three skills. `find-programs` matches a project against the progr
 
 Every Sunday a GitHub Actions job fetches each program page, compares it with the previous week and opens an issue listing changed pages, new dates and dead links. A page that fails to load once is not treated as closed; it is reported only after two failed weeks.
 
-`data/programs.json` lists 320 programs. 24 are verified, 34 appeared in two independent sources, and 262 are unverified, so the skills tell Claude to open the official page before recommending any of them.
+`data/programs.json` lists 307 programs. 23 are verified, 34 appeared in two independent sources, 19 need a second look, and 231 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
 
 Install in Claude Code with `/plugin marketplace add alhareth/khirreet`, then `/plugin install khirreet@khirreet`.
 

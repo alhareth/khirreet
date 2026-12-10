@@ -32,3 +32,8 @@ def test_every_skill_has_frontmatter():
         assert f"name: {skill.name}" in head, skill.name
         assert "description:" in head, skill.name
         assert len(text.splitlines()) < 500, skill.name
+
+
+def test_no_loan_programs():
+    feed = load_feed()
+    assert not [p.id for p in feed.programs if "loan" in p.support_kinds]

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_at": "2026-12-10",
- "count": 320,
+ "count": 307,
  "programs": [
   {
    "id": "accelerate-with-jedco",
@@ -1323,33 +1323,6 @@
    "notes": null
   },
   {
-   "id": "p-5dc55a7b",
-   "name": "مركز دعم وتطوير المشاريع الصغيرة والمتوسطة (برامج الأمانة السورية للتنمية - مشروع سند / مشروعي)",
-   "scope": "arab",
-   "country": "سوريا",
-   "city": "دمشق والمحافظات",
-   "type": "حاضنة ومنحة",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "جزئياً",
-   "support": "منحة ما بترجع أو قرض حسن (تمويل تأسيسي وتدريب)",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي",
-   "deadline": "مفتوح حسب المراكز",
-   "url": "https://www.syriatrust.sy/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
    "id": "iraq-venture-partners-ai-startup-call",
    "name": "Iraq Venture Partners – AI Startup Call",
    "scope": "arab",
@@ -1552,33 +1525,6 @@
    "stage": "فكرة / MVP / نمو",
    "deadline": "مفتوح حسب البرامج",
    "url": "https://kapita.iq/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "p-3e708a11",
-   "name": "مبادرة ريادة (مكتب رئيس الوزراء العراقي)",
-   "scope": "arab",
-   "country": "العراق",
-   "city": "بغداد وجميع المحافظات",
-   "type": "منحة حكومية وقرض",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "جزئياً",
-   "support": "قرض ميسر (يصل إلى 20 مليون دينار عراقي) + تدريب مجاني",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://riyada.iq/",
    "sources": [
     "Gemini"
    ],
@@ -2278,33 +2224,6 @@
    "notes": null
   },
   {
-   "id": "mbrif",
-   "name": "صندوق محمد بن راشد للابتكار (MBRIF)",
-   "scope": "arab",
-   "country": "الإمارات",
-   "city": "دبي وأبوظبي",
-   "type": "صندوق وضمان حكومي",
-   "open_to_non_residents": "conditional",
-   "eligibility": "أي جنسية (شركات مبتكرة مسجلة في الإمارات أو ترغب بالتوسع فيها)",
-   "relocation": "لا",
-   "support": "قرض بضمان حكومي (يصل إلى ملايين الدراهم) + مسرعة ابتكار بدون نسبة",
-   "support_kinds": [
-    "equity_free",
-    "loan"
-   ],
-   "stage": "MVP / عندها عملاء / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://mbrif.ae/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
    "id": "sheraa-accelerator-incubator",
    "name": "Sheraa Accelerator / Incubator",
    "scope": "arab",
@@ -2433,33 +2352,6 @@
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
-   },
-   "notes": null
-  },
-  {
-   "id": "khalifa-fund",
-   "name": "صندوق خليفة لتطوير المشاريع (Khalifa Fund)",
-   "scope": "arab",
-   "country": "الإمارات",
-   "city": "أبوظبي",
-   "type": "صندوق ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "قرض حسن بدون فوائد أو تمويل ميسر + خدمات احتضان",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.khalifafund.ae/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
    },
    "notes": null
   },
@@ -2917,32 +2809,6 @@
    "notes": null
   },
   {
-   "id": "tamkeen-sme-fund",
-   "name": "Tamkeen SME Fund",
-   "scope": "arab",
-   "country": "البحرين",
-   "city": "البحرين",
-   "type": "صندوق",
-   "open_to_non_residents": "unclear",
-   "eligibility": "منشآت صغيرة ومتوسطة مقرها البحرين ولديها سجل تجاري نشط",
-   "relocation": "لا",
-   "support": "تمويل عبر بنوك شريكة؛ المبلغ وشروط القرض حسب تقييم البنك",
-   "support_kinds": [
-    "loan"
-   ],
-   "stage": "شركة قائمة / نمو",
-   "deadline": "التقديم عبر BDB؛ الموعد غير معروف",
-   "url": "https://tamkeen.bh/en/programs/sme-fund/",
-   "sources": [
-    "ChatGPT"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
    "id": "rowad-bdb",
    "name": "بنك البحرين للتنمية - حاضنة ومسرعة رواد (Rowad - BDB)",
    "scope": "arab",
@@ -3118,33 +2984,6 @@
    "url": null,
    "sources": [
     "ChatGPT"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "p-11ae17a1",
-   "name": "الصندوق الوطني لرعاية وتنمية المشروعات الصغيرة والمتوسطة",
-   "scope": "arab",
-   "country": "الكويت",
-   "city": "مدينة الكويت",
-   "type": "صندوق ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "قرض ميسر أو استثمار مشترك (يمول حتى 80% من رأس مال المشروع بحد أقصى 500,000 دينار كويتي)",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.nationalfund.gov.kw/",
-   "sources": [
-    "Gemini"
    ],
    "verification": {
     "status": "unverified",
@@ -3435,33 +3274,6 @@
    "url": "https://www.wathba.ventures/accelerator",
    "sources": [
     "ChatGPT"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "sfd",
-   "name": "الصندوق الاجتماعي للتنمية (SFD - وحدة تنمية المنشآت الصغيرة والأصغر)",
-   "scope": "arab",
-   "country": "اليمن",
-   "city": "جميع المحافظات",
-   "type": "منحة وقرض",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "منحة ما بترجع أو قرض حسن (عبر مؤسسات التمويل الأصغر الشريكة)",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.sfd-yemen.org/",
-   "sources": [
-    "Gemini"
    ],
    "verification": {
     "status": "unverified",
@@ -3882,34 +3694,6 @@
    "stage": "نموذج أولي / MVP",
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/egypt/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "msmeda",
-   "name": "جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر (MSMEDA)",
-   "scope": "arab",
-   "country": "مصر",
-   "city": "جميع المحافظات",
-   "type": "صندوق ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "قرض ميسر أو استثمار مقابل نسبة (عبر ذراع رأس المال المخاطر)",
-   "support_kinds": [
-    "equity",
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.msmeda.org.eg/",
    "sources": [
     "Gemini"
    ],
@@ -4602,33 +4386,6 @@
    "notes": null
   },
   {
-   "id": "nesda",
-   "name": "الوكالة الوطنية لدعم وتنمية المقاولاتية (NESDA - أنسدا سابقاً أناد)",
-   "scope": "arab",
-   "country": "الجزائر",
-   "city": "جميع الولايات",
-   "type": "منحة وقرض حكومي",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "قرض حسن بدون فوائد (يصل إلى 10 مليون دينار جزائري)",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://nesda.dz/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
    "id": "1275",
    "name": "حاضنات الأعمال الجامعية (قرار 1275 - وزارة التعليم العالي والبحث العلمي)",
    "scope": "arab",
@@ -4781,33 +4538,6 @@
    ],
    "verification": {
     "status": "multi_source",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "startup-venture-building-tamwilcom",
-   "name": "Startup Venture Building – TAMWILCOM",
-   "scope": "arab",
-   "country": "المغرب",
-   "city": "الرباط / المغرب",
-   "type": "حاضنة",
-   "open_to_non_residents": "unclear",
-   "eligibility": "شركات ناشئة مغربية مبتكرة تمر عبر هياكل مواكبة مختارة؛ الأهلية التفصيلية حسب المسار",
-   "relocation": "لا",
-   "support": "منحة معيشة، منحة احتضان، قرض شرف، وقرض Seed؛ المبالغ غير منشورة في الصفحة العامة",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة إلى Series A",
-   "deadline": "أُطلق البرنامج رسمياً في يناير 2026؛ استقبال الملفات عبر الهياكل المختارة",
-   "url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
-   "sources": [
-    "ChatGPT"
-   ],
-   "verification": {
-    "status": "unverified",
     "checked_at": null
    },
    "notes": null
@@ -5040,33 +4770,6 @@
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
    "url": "https://hadinarimtic.org/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "cdd",
-   "name": "صندوق إيداع وتنمية موريتانيا (CDD - برامج تمويل المشاريع الصغيرة والمتوسطة)",
-   "scope": "arab",
-   "country": "موريتانيا",
-   "city": "نواكشوط والولايات",
-   "type": "صندوق ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "قرض ميسر",
-   "support_kinds": [
-    "grant",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.cdd.mr/",
    "sources": [
     "Gemini"
    ],
@@ -5327,33 +5030,6 @@
    "support_kinds": [
     "equity_free",
     "grant"
-   ],
-   "stage": "فكرة / نموذج أولي",
-   "deadline": "مفتوح على مدار العام",
-   "url": null,
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "fonds-d-appui-au-d-veloppement-communautaire-fad",
-   "name": "صندوق دعم التنمية الاقتصادية (Fonds d'Appui au Développement Communautaire - FADC)",
-   "scope": "arab",
-   "country": "جزر القمر",
-   "city": "موروني والجزر",
-   "type": "منحة وقرض",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "لا",
-   "support": "منحة ما بترجع أو قرض ميسر",
-   "support_kinds": [
-    "grant",
-    "loan"
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "مفتوح على مدار العام",
@@ -6321,33 +5997,6 @@
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.exteriores.gob.es/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "lanzadera",
-   "name": "لانثاديرا (Lanzadera - مسرّعة خوان رويج)",
-   "scope": "international",
-   "country": "إسبانيا (Spain)",
-   "city": "فالنسيا (Valencia)",
-   "type": "حاضنة ومسرّعة",
-   "open_to_non_residents": "yes",
-   "eligibility": "نعم من أي دولة",
-   "relocation": "نعم (في فالنسيا)",
-   "support": "قرض ميسر أو استثمار مقابل نسبة (تمويل من 50,000 إلى 500,000 يورو)",
-   "support_kinds": [
-    "equity",
-    "loan"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://lanzadera.es/",
    "sources": [
     "Gemini"
    ],

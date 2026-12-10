@@ -23,6 +23,11 @@ def main() -> int:
         print(f"programs.json is invalid: {e}", file=sys.stderr)
         return 1
     ps = feed.programs
+    loans = [p.id for p in ps if "loan" in p.support_kinds]
+    if loans:
+        print("Loan programs are kept out of the list until the owner reviews them "
+              "(see CONTRIBUTING.md):", ", ".join(loans), file=sys.stderr)
+        return 1
     print(f"OK: {len(ps)} programs")
     print("scope:", dict(Counter(p.scope for p in ps)))
     print("verification:", dict(Counter(p.verification.status for p in ps)))

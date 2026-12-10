@@ -1569,28 +1569,6 @@
    "failure_streak": 0,
    "dead_streak": 0
   },
-  "p-5dc55a7b": {
-   "last": {
-    "program_id": "p-5dc55a7b",
-    "url": "https://www.syriatrust.sy/",
-    "fetched_at": "2026-12-10T15:41:44+00:00",
-    "ok": false,
-    "http_status": 503,
-    "final_url": "https://www.syriatrust.sy/",
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "HTTP 503",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
-   "dead_streak": 0
-  },
   "iraq-venture-partners-catalyst-fund": {
    "last": {
     "program_id": "iraq-venture-partners-catalyst-fund",
@@ -1782,44 +1760,6 @@
     "final_url": "https://kapita.iq/",
     "content_hash": "c6873a6704484776044d58bbf4062815db4a6de99251d04bac361df9173f1fc9",
     "title": "Kapita",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "p-3e708a11": {
-   "last": {
-    "program_id": "p-3e708a11",
-    "url": "https://riyada.iq/",
-    "fetched_at": "2026-12-10T15:41:49+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://riyada.iq/ar",
-    "content_hash": "d6c62f646e8efe3bc5268d591d22aecc579e4108f67ef3f03028176e8d4af3c0",
-    "title": "ريادة | Riyada",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "p-3e708a11",
-    "url": "https://riyada.iq/",
-    "fetched_at": "2026-12-10T15:41:49+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://riyada.iq/ar",
-    "content_hash": "d6c62f646e8efe3bc5268d591d22aecc579e4108f67ef3f03028176e8d4af3c0",
-    "title": "ريادة | Riyada",
     "signals": {
      "open_words": [],
      "closed_words": [],
@@ -2583,28 +2523,6 @@
    "failure_streak": 1,
    "dead_streak": 0
   },
-  "mbrif": {
-   "last": {
-    "program_id": "mbrif",
-    "url": "https://mbrif.ae/",
-    "fetched_at": "2026-12-10T15:42:03+00:00",
-    "ok": false,
-    "http_status": null,
-    "final_url": null,
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
-   "dead_streak": 0
-  },
   "sheraa-accelerator-incubator": {
    "last": {
     "program_id": "sheraa-accelerator-incubator",
@@ -2678,44 +2596,6 @@
     "final_url": "https://infive.ae/",
     "content_hash": "5c6b8137c06265b3eba20dfe891a1124c52d1b1ae1ebd991c241ee29863ae384",
     "title": "Dubai's Startup Incubator and Innovation Hub | In5 Innovation Centers",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "khalifa-fund": {
-   "last": {
-    "program_id": "khalifa-fund",
-    "url": "https://www.khalifafund.ae/",
-    "fetched_at": "2026-12-10T15:42:05+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.khalifafund.ae/",
-    "content_hash": "87b600689b4b121cc80f929efa9f3b9ab394b6860f1d232312a2e8fbde015755",
-    "title": "Business Funding in UAE | Enterprise and Startup Fund | Khalifa Fund",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "khalifa-fund",
-    "url": "https://www.khalifafund.ae/",
-    "fetched_at": "2026-12-10T15:42:05+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.khalifafund.ae/",
-    "content_hash": "87b600689b4b121cc80f929efa9f3b9ab394b6860f1d232312a2e8fbde015755",
-    "title": "Business Funding in UAE | Enterprise and Startup Fund | Khalifa Fund",
     "signals": {
      "open_words": [],
      "closed_words": [],
@@ -3391,44 +3271,6 @@
    "failure_streak": 0,
    "dead_streak": 0
   },
-  "tamkeen-sme-fund": {
-   "last": {
-    "program_id": "tamkeen-sme-fund",
-    "url": "https://tamkeen.bh/en/programs/sme-fund/",
-    "fetched_at": "2026-12-10T15:42:16+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://tamkeen.bh/en/programs/sme-fund/",
-    "content_hash": "5b3b8565b21c2ba9cffce89e60bcfb57f0719b2cf45dbc6c7aec1ae0bbd679c5",
-    "title": "SME Fund - Tamkeen",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "tamkeen-sme-fund",
-    "url": "https://tamkeen.bh/en/programs/sme-fund/",
-    "fetched_at": "2026-12-10T15:42:16+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://tamkeen.bh/en/programs/sme-fund/",
-    "content_hash": "5b3b8565b21c2ba9cffce89e60bcfb57f0719b2cf45dbc6c7aec1ae0bbd679c5",
-    "title": "SME Fund - Tamkeen",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
   "rowad-bdb": {
    "last": {
     "program_id": "rowad-bdb",
@@ -3645,28 +3487,6 @@
     "skipped_reason": null
    },
    "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "p-11ae17a1": {
-   "last": {
-    "program_id": "p-11ae17a1",
-    "url": "https://www.nationalfund.gov.kw/",
-    "fetched_at": "2026-12-10T15:42:15+00:00",
-    "ok": false,
-    "http_status": 307,
-    "final_url": "https://www.nationalfund.gov.kw/",
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "HTTP 307",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
    "dead_streak": 0
   },
   "nbk-tech-academy-startup-programs": {
@@ -3938,44 +3758,6 @@
       "31 Jul 2026",
       "01 May 2026"
      ]
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "sfd": {
-   "last": {
-    "program_id": "sfd",
-    "url": "https://www.sfd-yemen.org/",
-    "fetched_at": "2026-12-10T15:42:19+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.sfd-yemen.org/",
-    "content_hash": "6b111a890cf91f2efe3729356a40714adc91ed01978528e12d3855c8e3a9f515",
-    "title": "Making sure you're not a bot!",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "sfd",
-    "url": "https://www.sfd-yemen.org/",
-    "fetched_at": "2026-12-10T15:42:19+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.sfd-yemen.org/",
-    "content_hash": "6b111a890cf91f2efe3729356a40714adc91ed01978528e12d3855c8e3a9f515",
-    "title": "Making sure you're not a bot!",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
     },
     "error": null,
     "skipped_reason": null
@@ -4437,44 +4219,6 @@
      "closed_words": [
       "APPLICATIONS CLOSED"
      ],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "msmeda": {
-   "last": {
-    "program_id": "msmeda",
-    "url": "https://www.msmeda.org.eg/",
-    "fetched_at": "2026-12-10T15:42:27+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.msmeda.org.eg/",
-    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "title": "جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "msmeda",
-    "url": "https://www.msmeda.org.eg/",
-    "fetched_at": "2026-12-10T15:42:27+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.msmeda.org.eg/",
-    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "title": "جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
      "dates": []
     },
     "error": null,
@@ -5301,28 +5045,6 @@
    "failure_streak": 0,
    "dead_streak": 0
   },
-  "nesda": {
-   "last": {
-    "program_id": "nesda",
-    "url": "https://nesda.dz/",
-    "fetched_at": "2026-12-10T15:42:36+00:00",
-    "ok": false,
-    "http_status": null,
-    "final_url": null,
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "ConnectTimeout: timed out",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
-   "dead_streak": 0
-  },
   "1275": {
    "last": {
     "program_id": "1275",
@@ -5535,44 +5257,6 @@
     "program_id": "innov-invest-fund-tamwilcom",
     "url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
     "fetched_at": "2026-12-10T15:42:43+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
-    "content_hash": "77e28d110ba4f165731ed85bb951653cc03bc68f7c86852328a388958896f0fe",
-    "title": "Startups | TAMWILCOM",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
-  "startup-venture-building-tamwilcom": {
-   "last": {
-    "program_id": "startup-venture-building-tamwilcom",
-    "url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
-    "fetched_at": "2026-12-10T15:42:47+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
-    "content_hash": "77e28d110ba4f165731ed85bb951653cc03bc68f7c86852328a388958896f0fe",
-    "title": "Startups | TAMWILCOM",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "startup-venture-building-tamwilcom",
-    "url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
-    "fetched_at": "2026-12-10T15:42:47+00:00",
     "ok": true,
     "http_status": 200,
     "final_url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
@@ -5895,44 +5579,6 @@
    },
    "last_ok": null,
    "failure_streak": 1,
-   "dead_streak": 0
-  },
-  "cdd": {
-   "last": {
-    "program_id": "cdd",
-    "url": "https://www.cdd.mr/",
-    "fetched_at": "2026-12-10T15:42:47+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://cdd.mr/",
-    "content_hash": "3e1d95fb81594b13f24d90e07ce0237106fd159502522d63bad130176e569553",
-    "title": "CDD Informatique | Maintenance, réseaux et logiciels à Nouakchott depuis 1994",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "cdd",
-    "url": "https://www.cdd.mr/",
-    "fetched_at": "2026-12-10T15:42:47+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://cdd.mr/",
-    "content_hash": "3e1d95fb81594b13f24d90e07ce0237106fd159502522d63bad130176e569553",
-    "title": "CDD Informatique | Maintenance, réseaux et logiciels à Nouakchott depuis 1994",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
    "dead_streak": 0
   },
   "undp-4": {
@@ -7737,44 +7383,6 @@
    },
    "last_ok": null,
    "failure_streak": 1,
-   "dead_streak": 0
-  },
-  "lanzadera": {
-   "last": {
-    "program_id": "lanzadera",
-    "url": "https://lanzadera.es/",
-    "fetched_at": "2026-12-10T15:43:03+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://lanzadera.es/",
-    "content_hash": "e377063025c06526b58a21d138cbaa311ff48ff8ecaad09de41da8cd7b1df1fd",
-    "title": "Lanzadera - Centro de Alto Rendimiento para Startups",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "lanzadera",
-    "url": "https://lanzadera.es/",
-    "fetched_at": "2026-12-10T15:43:03+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://lanzadera.es/",
-    "content_hash": "e377063025c06526b58a21d138cbaa311ff48ff8ecaad09de41da8cd7b1df1fd",
-    "title": "Lanzadera - Centro de Alto Rendimiento para Startups",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
    "dead_streak": 0
   },
   "startup-denmark": {
