@@ -45,13 +45,14 @@
    ],
    "stage": "pre-seed وseed، والأفضل يكون عندك MVP",
    "deadline": "بتقدر تقدّم على أكتر من برنامج لـFlat6Labs",
-   "url": "https://www.flat6labs.com/programs-type/seed-programs/",
+   "url": "https://www.flat6labs.com/?p=5323",
    "sources": [
     "Claude",
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "link_dead",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
    "notes": null
@@ -625,15 +626,16 @@
    ],
    "stage": "Pilot / ما بعد التجربة",
    "deadline": "تعبير اهتمام دوري؛ حالة فتح النموذج يجب التحقق منها",
-   "url": "https://www.ai4d.ai/calls/rich-hub-climate-ai-innovation",
+   "url": null,
    "sources": [
-    "ChatGPT"
+    "ChatGPT",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": "مفتوح لهالدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا"
+   "notes": "مفتوح لهالدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا | نداء 2026 لقيناه بس بمواقع تجميع، وفي منها بيقول إنه سكّر 30 تشرين الأول 2026. ما لقينا صفحة رسمية."
   },
   {
    "id": "leap-agri-value-chain-growth-fund",
@@ -886,15 +888,16 @@
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "حسب إعلانات الحاضنة",
-   "url": "https://hti.ucas.edu.ps/",
+   "url": "https://ucasti.ps/",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "مقرّ الحاضنة بغزة تدمّر بالحرب، وبحسب الجزيرة (حزيران 2026) رجعت تشتغل من مكان مستأجر."
   },
   {
    "id": "ibtikar-fund",
@@ -938,9 +941,10 @@
    ],
    "stage": "عندها عملاء / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.sirajfund.com/",
+   "url": "https://www.siraj.ps/",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -964,9 +968,10 @@
    ],
    "stage": "MVP / عندها عملاء",
    "deadline": "دورات موسمية",
-   "url": "https://flat6labs.com/Location/beirut/",
+   "url": "https://www.flat6labs.com/?p=2913",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -1149,9 +1154,10 @@
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "مفتوح على مدار العام الدراسي",
-   "url": "https://www.aub.edu.lb/osb/darwazah/",
+   "url": "https://www.aub.edu.lb/osb/research/darwazah/Pages/default.aspx",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -1175,9 +1181,10 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "دورات موسمية",
-   "url": "https://speedbdd.com/",
+   "url": "https://speedlebanon.com/",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -1436,9 +1443,10 @@
    ],
    "stage": "نموذج أولي / MVP",
    "deadline": "دورات موسمية",
-   "url": "https://www.orangecorners.com/country/iraq/",
+   "url": "https://www.orangecorners.com/Baghdad/",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -1489,9 +1497,10 @@
    ],
    "stage": "MVP / عندها عملاء / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://iraqiangelnetwork.com/",
+   "url": "https://www.kapita.iq/angel-network",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -1581,10 +1590,10 @@
   },
   {
    "id": "erbil-innovation-lab-takween",
-   "name": "مختبر الابتكار في أربيل (Erbil Innovation Lab / Takween)",
+   "name": "مسرّعة تكوين (Takween Accelerator - الجامعة الأمريكية في السليمانية AUIS)",
    "scope": "arab",
    "country": "العراق",
-   "city": "أربيل",
+   "city": "السليمانية",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين",
@@ -1595,15 +1604,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://takweenaccelerator.com/",
+   "url": "https://auis.edu.krd/aeic",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "تصحيح: تكوين تابعة للجامعة الأمريكية بالسليمانية، مش أربيل."
   },
   {
    "id": "techstars-riyadh",
@@ -1831,15 +1841,16 @@
    ],
    "stage": "نموذج أولي / MVP / عندها عملاء",
    "deadline": "دورات سنوية",
-   "url": "https://fintechsaudi.com/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الدومين fintechsaudi.com ما فتح من سيرفرات GitHub. بدها تأكيد."
   },
   {
    "id": "entrepreneurship-world-cup-monsha-at-gen",
@@ -2017,15 +2028,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://badir.com.sa/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الدومين badir.com.sa ما عاد شغال، وما لقينا موقع رسمي جديد."
   },
   {
    "id": "startad",
@@ -2148,15 +2160,16 @@
    ],
    "stage": "MVP / عندها عملاء / نمو",
    "deadline": "دورات سنوية",
-   "url": "https://fintechhive.difc.ae/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "البرنامج صار اسمه DIFC Innovation Hub FinTech Accelerator Programme. الدومين القديم ميت."
   },
   {
    "id": "antler-menap-residency",
@@ -3181,15 +3194,16 @@
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.kbi.com.kw/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "ما لقينا أي مصدر بيأكد وجود حاضنة بهالاسم. ممكن تكون غلط من المصدر الآلي."
   },
   {
    "id": "idrak-omani-venture-capital",
@@ -3523,15 +3537,16 @@
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "دورات موسمية",
-   "url": "https://blockone.ye/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "آخر ذكر لقيناه للحاضنة (تابعة لمؤسسة رواد) قديم (2016)."
   },
   {
    "id": "rowad-foundation-for-entrepreneurship",
@@ -3838,10 +3853,11 @@
    ],
    "stage": "pre-seed وseed",
    "deadline": "الدورة 22 سكّرت 28 حزيران 2026",
-   "url": "https://www.flat6labs.com/programs-type/seed-programs/",
+   "url": "https://www.flat6labs.com/?p=2890",
    "sources": [
     "Claude",
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "verified",
@@ -3931,7 +3947,7 @@
   },
   {
    "id": "mint-incubator-ebe",
-   "name": "مِنت (MINT Incubator - البنك المصري لتنمية الصادرات EBE)",
+   "name": "مِنت (MINT Incubator - بنك EGBank)",
    "scope": "arab",
    "country": "مصر",
    "city": "القاهرة",
@@ -3945,15 +3961,16 @@
    ],
    "stage": "نموذج أولي / MVP",
    "deadline": "دورات موسمية",
-   "url": "https://mint-ebe.com/",
+   "url": "https://mint-incubator.com/",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "تصحيح: الحاضنة تابعة لبنك EGBank (المصري الخليجي) بالشراكة مع Cairo Angels، مش لبنك تنمية الصادرات. بدون نسبة من الشركة، والمؤسس الرئيسي عمره 16-35."
   },
   {
    "id": "igad-eidfr-national-youth-entrepreneurship-innov",
@@ -4233,15 +4250,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.le.ly/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "البرنامج الوطني للمشروعات الصغرى والمتوسطة موجود، بس موقع le.ly ما بيفتح."
   },
   {
    "id": "startup-tunisia-smart-capital",
@@ -4415,15 +4433,16 @@
    ],
    "stage": "MVP / عندها عملاء",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.cba.tn/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الجمعية موجودة (انتخبت مجلس إدارة 2023)، بس موقعها cba.tn ما عاد شغال."
   },
   {
    "id": "orange-digital-center-tunisia",
@@ -4887,15 +4906,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "دورات موسمية",
-   "url": "https://www.mcise.org/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "المركز موجود، بس الموقع ما فتح."
   },
   {
    "id": "technopark-morocco",
@@ -4991,15 +5011,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "دورات سنوية",
-   "url": "https://kicmauritania.org/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "موقعه ميت، وشركة DAI اللي كانت تديره بتذكر إنه المشروع امتد 2018-2025. ممكن يكون انتهى."
   },
   {
    "id": "hadina-rimtic",
@@ -5254,15 +5275,16 @@
    ],
    "stage": "فكرة / نموذج أولي",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://ctid.dj/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الموقع ميت وما لقينا مصدر حديث."
   },
   {
    "id": "cle-centre-de-leadership-et-d-entrepreneuriat",
@@ -5280,15 +5302,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://cle.dj/",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "المركز شغال (تقرير البنك الدولي حزيران 2026)، بس موقعه ما بيفتح."
   },
   {
    "id": "maison-de-l-entreprise-des-comores",
@@ -5973,15 +5996,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.quebec.ca/en/immigration/work-temporarily/business-people/entrepreneur-program",
+   "url": "https://www.quebec.ca/en/immigration/permanent/immigrate-business/entrepreneurs/entrepreneur-program-innovative-business",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
     "checked_at": null
    },
-   "notes": null
+   "notes": "بيشترط فرنسي محكي مستوى 7 على الأقل."
   },
   {
    "id": "canada-start-up-visa-program-suv",
@@ -6204,7 +6228,7 @@
    "name": "بلانغ آند بلاي أوروبا - ستارت أب أوتوبان (Plug and Play Europe / Startup Autobahn)",
    "scope": "international",
    "country": "ألمانيا (Germany)",
-   "city": "شتوتغارت، ميونخ، فرانكفورت، برلين",
+   "city": "شتوتغارت",
    "type": "مسرّعة",
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
@@ -6215,15 +6239,16 @@
    ],
    "stage": "MVP / عندها عملاء / نمو",
    "deadline": "دورات مرتين سنوياً (2026 و2027)",
-   "url": "https://www.plugandplaytechcenter.com/locations/frankfurt",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "تصحيح: Startup Autobahn مقرّها شتوتغارت مش فرانكفورت. الرابط القديم ميت وما لقينا صفحة رسمية بديلة."
   },
   {
    "id": "spinlab-the-hhl-accelerator",
@@ -6506,15 +6531,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://stationf.co/programs/founders-program",
+   "url": "https://stationf.co/apply",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "صفحة الأسئلة الشائعة بستيشن إف بتقول إنه Founders Program 2.0 موقوف حالياً (currently on pause). تأكد قبل التقديم."
   },
   {
    "id": "station-f-fighters-program",
@@ -6533,9 +6559,10 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "دورات سنوية",
-   "url": "https://stationf.co/programs/fighters-program",
+   "url": "https://stationf.co/programs",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -6587,9 +6614,10 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.liaa.gov.lv/en/trade/start-up-ecosystem",
+   "url": "https://startuplatvia.eu/startup-visa",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -6909,9 +6937,10 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.iapmei.pt/PRODUTOS-E-SERVICOS/Empreendedorismo-Inovacao/Empreendedorismo-(1)/StartUP-Visa.aspx",
+   "url": "https://www.iapmei.pt/Produtos-e-Servicos/Empreendedorismo-e-Inovacao/Empreendedorismo/StartUP-Visa.aspx",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -7149,15 +7178,16 @@
    ],
    "stage": "عندها عملاء / نمو",
    "deadline": "مفتوح على مدار العام (بنظام الدعوة EOI)",
-   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-858",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/visas-for-innovation/national-innovation-visa",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
     "checked_at": null
    },
-   "notes": null
+   "notes": "فيزا دائمة بالدعوة فقط، للمواهب الاستثنائية (حلّت محل Global Talent من 7 كانون الأول 2024)."
   },
   {
    "id": "entrepreneurs-first-bangalore-ai-infra-winter-20",
@@ -7784,9 +7814,10 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.hkstp.org/what-we-offer/incubation-and-acceleration",
+   "url": "https://www.hkstp.org/programmes/incubation",
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
     "status": "unverified",
@@ -8160,15 +8191,16 @@
    ],
    "stage": "MVP / عندها عملاء",
    "deadline": "سنوي (التقديم في الربيع والصيف 2026 و2027)",
-   "url": "https://www.visa.com/en-us/everywhere-initiative",
+   "url": null,
    "sources": [
-    "Gemini"
+    "Gemini",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الصفحة القديمة ميتة، وما لقينا أي دورة للمسابقة بـ2026."
   },
   {
    "id": "pioneer",
