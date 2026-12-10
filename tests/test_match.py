@@ -64,3 +64,8 @@ def test_runs_on_real_feed():
     total = sum(len(v) for v in res["groups"].values())
     assert total > 300
     assert res["groups"]["A"], "expected at least one apply-now program for Jordan"
+
+
+def test_stopped_program_is_excluded():
+    g, why = match.classify(prog(deadline="البرنامج متوقف"), PROFILE)
+    assert g == "D" and "متوقف" in why[0]

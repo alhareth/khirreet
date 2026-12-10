@@ -81,6 +81,8 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
 
     if p["verification"]["status"] == "link_dead":
         return "D", ["رابطه متوقف بحسب آخر فحص"]
+    if "متوقف" in (p.get("deadline") or ""):
+        return "D", ["البرنامج متوقف بحسب آخر تحقق"]
     if p["open_to_non_residents"] == "no" and not local:
         return "D", ["للمواطنين أو المقيمين في " + p["country"] + " فقط"]
     if prof["equity"] == "no" and "equity" in kinds and not kinds & {"grant", "equity_free", "visa", "credits"}:
