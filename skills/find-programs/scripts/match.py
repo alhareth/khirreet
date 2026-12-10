@@ -37,7 +37,7 @@ STAGES = {
     "prototype": ["نموذج أولي", "prototype", "poc", "إثبات"],
     "mvp": ["mvp", "منتج", "product"],
     "revenue": ["عملاء", "إيرادات", "revenue", "traction", "نمو أولي", "seed"],
-    "growth": ["نمو", "growth", "series a", "scale", "توسع"],
+    "growth": ["نمو", "growth", "series", "scale", "توسع"],
 }
 NEEDS = {
     "money": ["grant", "loan", "equity", "equity_free"],
@@ -51,9 +51,11 @@ SUPPORT_AR = {
     "fee": "⚠️ برسوم يدفعها المؤسس", "unknown": "غير معروف",
 }
 STATUS_AR = {
-    "verified": "🟢 متحقق منه", "multi_source": "🟡 ورد في مصدرين", "unverified": "⚪ غير متحقق منه",
+    "verified": "🟢 متحقق منه", "multi_source": "🟡 ورد في أكثر من قائمة بحث", "unverified": "⚪ غير متحقق منه",
     "needs_review": "🟠 يحتاج مراجعة", "link_dead": "⚫ الرابط متوقف",
 }
+APP_AR = {"open": "🔓 التقديم مفتوح الآن", "rolling": "🔓 يقبل الطلبات طوال السنة",
+          "closed": "🔒 التقديم مغلق", "paused": "⛔ متوقف"}
 RELOCATE_YES = re.compile(r"^(نعم|لازم|يلزم|يُشترط الوجود)|نعم[،,]| لازم تكون|يلزم الوجود| مؤسس واحد|حضوري|relocat", re.I)
 PAST_DEADLINE = re.compile(r"سكّ?رت|انتهى|أغلقت|أُغلق|مغلق|مسكّ?ر|closed|\(انتهى\)", re.I)
 
@@ -66,10 +68,25 @@ def load_programs(path: Path | None) -> list[dict]:
 
 
 def stage_fits(program_stage: str | None, stage: str | None) -> bool | None:
+    """True if the program names the founder's stage, False if it names only
+    other stages, None if the text says nothing we can read."""
     if not stage or not program_stage:
         return None
     text = program_stage.lower()
-    return any(k in text for k in STAGES.get(stage, [])) or None
+    if any(k in text for k in STAGES.get(stage, [])):
+        return True
+    order = list(STAGES)
+    named = [i for i, s in enumerate(order) if any(k in text for k in STAGES[s])]
+    if not named:
+        return None
+    mine = order.index(stage)
+    # A range such as "فكرة ... نمو" covers the stages between its ends.
+    return min(named) <= mine <= max(named)
+
+
+def needs_move(p: dict) -> bool:
+    text = (p.get("relocation") or "").strip()
+    return bool(text) and not text.startswith("لا") and bool(RELOCATE_YES.search(text))
 
 
 def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
@@ -81,8 +98,12 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
 
     if p["verification"]["status"] == "link_dead":
         return "D", ["رابطه متوقف بحسب آخر فحص"]
-    if "متوقف" in (p.get("deadline") or ""):
+    if p.get("application_status") == "paused" or "متوقف" in (p.get("deadline") or ""):
         return "D", ["البرنامج متوقف بحسب آخر تحقق"]
+    if "لا يستقبل طلبات مباشرة" in (p.get("deadline") or ""):
+        return "D", ["لا يستقبل طلبات مباشرة من الشركات"]
+    if p.get("local_founder_required") and not local:
+        return "D", ["يشترط أن يكون أحد المؤسسين من مواطني " + p["country"]]
     if p["open_to_non_residents"] == "no" and not local:
         return "D", ["للمواطنين أو المقيمين في " + p["country"] + " فقط"]
     if prof["equity"] == "no" and "equity" in kinds and not kinds & {"grant", "equity_free", "visa", "credits"}:
@@ -99,16 +120,39 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
     if not local and not regional and p["open_to_non_residents"] == "conditional":
         group = max(group, "B")
         reasons.append("بشروط: " + (p.get("eligibility") or "راجع الشروط"))
-    if prof["relocate"] == "no" and p.get("relocation") and RELOCATE_YES.search(p["relocation"]):
+    if prof["relocate"] == "no" and not local and needs_move(p):
         group = max(group, "B")
         reasons.append("يتطلب الانتقال أو الحضور: " + p["relocation"])
-    if p.get("deadline") and PAST_DEADLINE.search(p["deadline"]):
+    if prof["relocate"] == "funded" and not local and needs_move(p):
+        covered = p.get("relocation_costs_covered")
+        if covered != "yes":
+            group = max(group, "B")
+            reasons.append({"no": "يتطلب الانتقال، والتكاليف على حسابك",
+                            "partial": "يتطلب الانتقال، ويغطي البرنامج جزءاً من التكاليف فقط"}
+                           .get(covered, "يتطلب الانتقال، ولا نعرف من يدفع التكاليف"))
+    if p.get("min_team_size") and prof["team_size"] and prof["team_size"] < p["min_team_size"]:
         group = max(group, "B")
-        reasons.append("أُغلقت الدورة السابقة، فانتظر الدورة القادمة")
+        reasons.append(f"يشترط فريقاً من {p['min_team_size']} أشخاص على الأقل")
+    if p.get("local_registration_required"):
+        if not local:
+            group = max(group, "B")
+            reasons.append("يشترط شركة مسجّلة في " + p["country"])
+        elif prof["registered"] == "no":
+            group = max(group, "B")
+            reasons.append("يشترط شركة مسجّلة")
+    status = p.get("application_status")
+    if status == "closed" or (status is None and p.get("deadline") and PAST_DEADLINE.search(p["deadline"])):
+        group = max(group, "B")
+        reasons.append("التقديم مغلق حالياً، فانتظر الدورة القادمة")
     fit = stage_fits(p.get("stage"), prof["stage"])
-    if fit is None and prof["stage"] and p.get("stage"):
+    if fit is False:
+        group = max(group, "B")
+        reasons.append("يناسب مرحلة أخرى: " + p["stage"])
+    elif fit is None and prof["stage"] and p.get("stage"):
         reasons.append("المرحلة المطلوبة: " + p["stage"])
-    if "fee" in kinds:
+    if p.get("fees"):
+        reasons.append("⚠️ رسوم: " + p["fees"])
+    if "fee" in kinds and not p.get("fees"):
         reasons.append("⚠️ قد تدفع أنت رسوماً")
     if p["verification"]["status"] in ("unverified", "needs_review"):
         group = "C" if group == "A" else group
@@ -123,6 +167,8 @@ def run(args: argparse.Namespace) -> dict:
         "equity": args.equity,
         "stage": args.stage,
         "needs": [n for n in (args.needs or "").split(",") if n],
+        "team_size": getattr(args, "team_size", None),
+        "registered": getattr(args, "registered", "unknown"),
     }
     groups: dict[str, list[dict]] = {"A": [], "B": [], "C": [], "D": []}
     for p in load_programs(Path(args.data) if args.data else None):
@@ -132,10 +178,13 @@ def run(args: argparse.Namespace) -> dict:
         groups[g].append({"id": p["id"], "name": p["name"], "country": p["country"],
                           "support": p.get("support"), "kinds": p.get("support_kinds"),
                           "deadline": p.get("deadline"), "url": p.get("url"),
-                          "status": p["verification"]["status"], "why": why})
+                          "status": p["verification"]["status"],
+                          "app": p.get("application_status"),
+                          "fit": stage_fits(p.get("stage"), prof["stage"]), "why": why})
     order = {"verified": 0, "multi_source": 1, "needs_review": 2, "unverified": 3, "link_dead": 4}
     for g in groups.values():
-        g.sort(key=lambda r: (order.get(r["status"], 9), r["country"] != prof["country"], r["name"]))
+        g.sort(key=lambda r: (order.get(r["status"], 9), r["app"] not in ("open", "rolling"),
+                              r["fit"] is not True, r["country"] != prof["country"], r["name"]))
     return {"profile": prof, "groups": groups}
 
 
@@ -155,6 +204,8 @@ def to_markdown(res: dict, top: int) -> str:
         for r in rows[: (top if g != "D" else min(top, 10))]:
             kinds = "، ".join(SUPPORT_AR.get(k, k) for k in r["kinds"] or [])
             line = f"- **{r['name']}** ({r['country']}) · {kinds} · {STATUS_AR.get(r['status'], r['status'])}"
+            if r["app"] in APP_AR:
+                line += f" · {APP_AR[r['app']]}"
             if r["deadline"]:
                 line += f" · الموعد: {r['deadline']}"
             if r["url"]:
@@ -171,7 +222,11 @@ def to_markdown(res: dict, top: int) -> str:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--country", required=True, help="country of residence, in Arabic, e.g. الأردن")
-    ap.add_argument("--relocate", choices=["yes", "no", "maybe"], default="maybe")
+    ap.add_argument("--relocate", choices=["yes", "no", "maybe", "funded"], default="maybe",
+                    help="funded = only if the program pays travel, visa and housing")
+    ap.add_argument("--team-size", type=int, help="number of founders")
+    ap.add_argument("--registered", choices=["yes", "no", "unknown"], default="unknown",
+                    help="is the company registered in the founder's country?")
     ap.add_argument("--equity", choices=["yes", "no", "maybe"], default="maybe",
                     help="ok to give a share of the company?")
     ap.add_argument("--stage", choices=list(STAGES))

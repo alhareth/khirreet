@@ -18,7 +18,8 @@ def prog(**kw):
     return p
 
 
-PROFILE = {"country": "الأردن", "relocate": "no", "equity": "no", "stage": "mvp", "needs": ["money"]}
+PROFILE = {"country": "الأردن", "relocate": "no", "equity": "no", "stage": "mvp", "needs": ["money"],
+           "team_size": None, "registered": "unknown"}
 
 
 def test_local_verified_grant_is_apply_now():
@@ -36,7 +37,7 @@ def test_equity_only_when_founder_refuses_equity():
 
 
 def test_relocation_needed_is_after_a_step():
-    g, why = match.classify(prog(relocation="نعم، مؤسس واحد على الأقل"), PROFILE)
+    g, why = match.classify(prog(country="الإمارات", relocation="نعم، مؤسس واحد على الأقل"), PROFILE)
     assert g == "B" and any("انتقال" in w for w in why)
 
 
@@ -69,3 +70,53 @@ def test_runs_on_real_feed():
 def test_stopped_program_is_excluded():
     g, why = match.classify(prog(deadline="البرنامج متوقف"), PROFILE)
     assert g == "D" and "متوقف" in why[0]
+
+
+def test_closed_status_is_not_in_group_a():
+    g, why = match.classify(prog(application_status="closed"), PROFILE)
+    assert g == "B" and "مغلق" in why[-1] or any("مغلق" in w for w in why)
+
+
+def test_paused_status_is_excluded():
+    assert match.classify(prog(application_status="paused"), PROFILE)[0] == "D"
+
+
+def test_local_founder_required_excludes_foreigners():
+    g, why = match.classify(prog(country="البحرين", local_founder_required=True), PROFILE)
+    assert g == "D" and "مواطني البحرين" in why[0]
+
+
+def test_team_size_rule():
+    prof = {**PROFILE, "team_size": 1}
+    g, why = match.classify(prog(min_team_size=2), prof)
+    assert g == "B" and any("فريقاً من 2" in w for w in why)
+    assert match.classify(prog(min_team_size=2), {**prof, "team_size": 2})[0] == "A"
+
+
+def test_relocate_funded_flags_self_paid_moves():
+    prof = {**PROFILE, "relocate": "funded"}
+    p = prog(country="الإمارات", relocation="نعم، حضوري", relocation_costs_covered="no")
+    g, why = match.classify(p, prof)
+    assert g == "B" and any("على حسابك" in w for w in why)
+    p2 = prog(country="الإمارات", relocation="نعم، حضوري", relocation_costs_covered="yes")
+    assert not any("على حسابك" in w for w in match.classify(p2, prof)[1])
+
+
+def test_registration_rule():
+    g, why = match.classify(prog(local_registration_required=True), {**PROFILE, "registered": "no"})
+    assert g == "B" and any("مسجّلة" in w for w in why)
+
+
+def test_later_stage_program_goes_to_b():
+    g, why = match.classify(prog(stage="نمو"), PROFILE)
+    assert g == "B" and any("مرحلة أخرى" in w for w in why)
+
+
+def test_local_program_needs_no_move():
+    g, why = match.classify(prog(relocation="نعم، 16 أسبوعاً في عمّان"), PROFILE)
+    assert g == "A" and not any("الانتقال" in w for w in why)
+
+
+def test_stage_range_covers_middle():
+    assert match.stage_fits("فكرة / نموذج أولي / عملاء أوائل / نمو", "mvp") is True
+    assert match.stage_fits("نمو", "mvp") is False

@@ -18,6 +18,7 @@
    "sources": ["manual"],
    "verification": {"status": "verified", "checked_at": "YYYY-MM-DD"}
    ```
+   وإذا عرفت من الصفحة الرسمية، فأضف ما ينطبق من الحقول الاختيارية: `application_status` (`open` أو `rolling` أو `closed` أو `paused`)، و`min_team_size`، و`local_registration_required`، و`local_founder_required`، و`relocation_costs_covered`، و`fees`. اترك الحقل غائباً إذا لم تعرف.
 3. لا تغيّر `id` أي برنامج موجود، ولا تعِد استخدامه لبرنامج آخر.
 4. شغّل:
    ```bash
@@ -51,7 +52,7 @@
 
 **Found a mistake or a missing program?** Open an issue with the program name, what is wrong or missing, and a link to the official source. We cannot change anything without that link.
 
-**Editing `data/programs.json` directly:** follow the shape in `data/schema.json`. Mark an entry `verified` (with `"sources": ["manual"]` and today's date) only if you checked the official page yourself. Never change or reuse an existing `id`. Run `python -m pipeline.validate`, `python -m pipeline.sync_skill_data` and `python -m pytest -q`, then open a pull request.
+**Editing `data/programs.json` directly:** follow the shape in `data/schema.json`. Mark an entry `verified` (with `"sources": ["manual"]` and today's date) only if you checked the official page yourself. When the page says so, also fill the optional fields `application_status`, `min_team_size`, `local_registration_required`, `local_founder_required`, `relocation_costs_covered` and `fees`; leave them out otherwise. Never change or reuse an existing `id`. Run `python -m pipeline.validate`, `python -m pipeline.sync_skill_data` and `python -m pytest -q`, then open a pull request.
 
 **Data rules:** every fact needs a source, and `null` is better than a guess. Always say what kind of support a program gives (grant, equity, fees), because that is what founders care about most.
 

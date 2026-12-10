@@ -33,7 +33,7 @@
           "stage": {"type": ["string", "null"]},
           "deadline": {"type": ["string", "null"], "description": "Free text as published; may be a past date."},
           "url": {"type": ["string", "null"], "format": "uri"},
-          "sources": {"type": "array", "items": {"enum": ["Claude", "ChatGPT", "Gemini", "pipeline", "manual"]}},
+          "sources": {"type": "array", "items": {"enum": ["research", "pipeline", "manual"]}},
           "verification": {
             "type": "object",
             "required": ["status", "checked_at"],
@@ -42,7 +42,13 @@
               "checked_at": {"type": ["string", "null"], "format": "date"}
             }
           },
-          "notes": {"type": ["string", "null"]}
+          "notes": {"type": ["string", "null"]},
+          "application_status": {"enum": ["open", "rolling", "closed", "paused", "unknown"], "description": "Set only after opening the official page. open = a dated call is open now; rolling = accepts applications all year; closed = waiting for the next round; paused = the program has stopped."},
+          "min_team_size": {"type": "integer", "minimum": 1, "description": "Smallest founding team the program accepts. 2 means solo founders cannot apply."},
+          "local_registration_required": {"type": "boolean", "description": "The company must be registered in the program's country."},
+          "local_founder_required": {"type": "boolean", "description": "At least one founder must be a citizen of the program's country."},
+          "relocation_costs_covered": {"enum": ["yes", "partial", "no"], "description": "Who pays travel, visa and housing when the program needs founders on site."},
+          "fees": {"type": "string", "description": "What the founder pays, as published."}
         }
       }
     }

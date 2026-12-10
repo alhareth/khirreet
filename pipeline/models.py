@@ -16,7 +16,9 @@ STATE_PATH = ROOT / "data" / "state.json"
 Openness = Literal["yes", "conditional", "no", "unclear"]
 SupportKind = Literal["grant", "loan", "equity", "equity_free", "visa", "credits", "fee", "unknown"]
 Status = Literal["verified", "multi_source", "unverified", "link_dead", "needs_review"]
-Source = Literal["Claude", "ChatGPT", "Gemini", "pipeline", "manual"]
+Source = Literal["research", "pipeline", "manual"]
+AppStatus = Literal["open", "rolling", "closed", "paused", "unknown"]
+Covered = Literal["yes", "partial", "no"]
 
 
 class Verification(BaseModel):
@@ -42,6 +44,12 @@ class Program(BaseModel):
     sources: list[Source]
     verification: Verification
     notes: Optional[str] = None
+    application_status: Optional[AppStatus] = None
+    min_team_size: Optional[int] = Field(default=None, ge=1)
+    local_registration_required: Optional[bool] = None
+    local_founder_required: Optional[bool] = None
+    relocation_costs_covered: Optional[Covered] = None
+    fees: Optional[str] = None
 
     @field_validator("url")
     @classmethod
@@ -102,6 +110,10 @@ class State(BaseModel):
     pages: dict[str, PageState] = {}
 
 
+OPTIONAL_FIELDS = ("application_status", "min_team_size", "local_registration_required",
+                   "local_founder_required", "relocation_costs_covered", "fees")
+
+
 def load_feed(path: Path = FEED_PATH) -> Feed:
     return Feed.model_validate_json(path.read_text(encoding="utf-8"))
 
@@ -109,6 +121,10 @@ def load_feed(path: Path = FEED_PATH) -> Feed:
 def save_feed(feed: Feed, path: Path = FEED_PATH) -> None:
     feed.count = len(feed.programs)
     data = feed.model_dump(mode="json")
+    for p in data["programs"]:
+        for k in OPTIONAL_FIELDS:
+            if p.get(k) is None:
+                p.pop(k, None)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

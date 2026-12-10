@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_at": "2026-12-10",
- "count": 304,
+ "count": 305,
  "programs": [
   {
    "id": "accelerate-with-jedco",
@@ -18,16 +18,18 @@
     "unknown"
    ],
    "stage": "شركات لديها نمو سريع",
-   "deadline": "مغلق حالياً (آخر تحديث 22 شباط 2026)",
+   "deadline": "مغلق (بحسب صفحة البرنامج في 10 كانون الأول 2026)",
    "url": "https://www.jedco.gov.jo/EN/ListDetails/JEDCO_Programs/50/10",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": null,
+   "application_status": "closed"
   },
   {
    "id": "flat6labs-amman-seed-program",
@@ -47,15 +49,15 @@
    "deadline": "البرنامج متوقف",
    "url": "https://flat6labs.com/locations/",
    "sources": [
-    "Claude",
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). وانتهى برنامج StartMashreq الذي حلّ محله في الأردن ولبنان والعراق في كانون الأول 2025."
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). وانتهى برنامج StartMashreq الذي حلّ محله في الأردن ولبنان والعراق في كانون الأول 2025.",
+   "application_status": "paused"
   },
   {
    "id": "oasis500",
@@ -72,45 +74,49 @@
     "equity"
    ],
    "stage": "مرحلة مبكرة",
-   "deadline": "أطلقت الشركة صندوقها الرابع (20 مليون دولار) في شباط 2026، والتقديم عبر زر Apply Now في الموقع",
+   "deadline": "أغلقت Oasis500 صندوقها السابع (OVII)، والصندوق الثامن (OVIII) قيد التجهيز. التقديم متوقف حتى إطلاقه",
    "url": "https://oasis500.com/",
    "sources": [
-    "Claude",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "رسالة «Investment Update» التي تظهر عند الضغط على Apply Now في الموقع (10 كانون الأول 2026).",
+   "application_status": "closed"
   },
   {
    "id": "orange-corners-jordan",
-   "name": "Orange Corners Jordan",
+   "name": "جائزة الملكة رانيا الوطنية للريادة × Orange Corners (QRNEC)",
    "scope": "arab",
    "country": "الأردن",
    "city": "الأردن (مع iPARK وZINC)",
    "type": "مسرّعة",
    "open_to_non_residents": "yes",
-   "eligibility": "روّاد أعمال في الأردن",
-   "relocation": "لا",
-   "support": "تدريب وإرشاد وتشبيك ووصول إلى التمويل؛ المبلغ غير معروف",
+   "eligibility": "فريق من شخصين على الأقل، فيه عضو أردني واحد على الأقل، ونموذج أولي (MVP) يمكن تجربته. إن كانت الشركة مسجّلة فعمرها ثلاث سنوات أو أقل",
+   "relocation": "لا، حضور 11 جلسة على الأقل من 15 في المعسكر",
+   "support": "معسكر تدريبي، ثم احتضان لستة أشهر، ويوم عرض، وجائزة لثلاثة فائزين؛ لا رسوم",
    "support_kinds": [
-    "unknown"
+    "equity_free",
+    "grant"
    ],
    "stage": "مرحلة مبكرة",
-   "deadline": "مدعوم من الحكومة الهولندية",
-   "url": "https://qrce.org/en/projects/qrnec-ocj-2026",
+   "deadline": "التقديم للدورة السابعة عشرة لم يُفتح بعد (التسجيل عبر نموذج الاهتمام في الموقع)",
+   "url": "https://qrnec.qrce.org/",
    "sources": [
-    "Claude",
-    "ChatGPT",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "ينظمها مركز الملكة رانيا للريادة في جامعة الأميرة سمية للتكنولوجيا، وOrange Corners شريك الدورات من 2023 إلى 2026. في دورة 2026 دخل المعسكر 150 فريقاً، واختير 40 للاحتضان.",
+   "application_status": "closed",
+   "min_team_size": 2,
+   "local_founder_required": false
   },
   {
    "id": "ahli-fintech",
@@ -122,22 +128,23 @@
    "open_to_non_residents": "conditional",
    "eligibility": "أي جنسية (شركات التكنولوجيا المالية في المنطقة)",
    "relocation": "نعم، برنامج مدته 16 أسبوعاً في عمّان",
-   "support": "تمويل تأسيسي يصل إلى 200 ألف دولار، مع بيئة تجريبية (Sandbox) لدى البنك الأهلي الأردني",
+   "support": "ثلاثة برامج: هاكاثون لمدة شهر، ثم حاضنة 20 أسبوعاً باستثمار يصل إلى 80 ألف دولار، ثم مسرّعة 16 أسبوعاً باستثمار يصل إلى 200 ألف دولار",
    "support_kinds": [
     "equity"
    ],
    "stage": "نموذج أولي / MVP / نمو",
    "deadline": "أُغلقت الموجة الثالثة في 15 كانون الثاني 2026، ولم تُعلن الموجة التالية بعد",
-   "url": "https://ahli.com/ahli-fintech-2/",
+   "url": "https://ahlifintech.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "مسرّعة تقنية مالية تابعة للبنك الأهلي الأردني، للشركات الناشئة في مراحلها الأولى."
+   "notes": "شركة تابعة للبنك الأهلي الأردني، للتقنية المالية فقط. اختُتمت الدفعة الثانية من الحاضنة في تشرين الثاني 2025.",
+   "application_status": "closed"
   },
   {
    "id": "issf",
@@ -149,22 +156,22 @@
    "open_to_non_residents": "conditional",
    "eligibility": "أي جنسية (شركات ذات حضور اقتصادي رئيسي في الأردن)",
    "relocation": "لا",
-   "support": "استثمار مقابل حصة",
+   "support": "صندوق صناديق: يستثمر في صناديق رأس مال جريء، وهي التي تستثمر في الشركات",
    "support_kinds": [
     "equity"
    ],
    "stage": "MVP / لديها عملاء / نمو",
-   "deadline": "مفتوح على مدار العام",
+   "deadline": "لا يستقبل طلبات مباشرة من الشركات",
    "url": "https://issfjo.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "صندوق يستثمر عبر صناديق رأس المال المغامر وبالشراكة معها في الشركات الأردنية. أُطلقت مرحلته الثانية (ISSF 2.0) سنة 2025 لمدة 5 سنوات بدعم البنك الدولي. لا يقدّم برنامج احتضان، فالتقديم يكون عبر الصناديق الشريكة."
+   "notes": "أصول بقيمة 148 مليون دولار في 27 صندوقاً. للحصول على استثمار تقدّم إلى أحد الصناديق التي يدعمها (القائمة في موقعه)."
   },
   {
    "id": "big-by-orange",
@@ -184,8 +191,7 @@
    "deadline": "موعد التقديم القادم غير معروف",
    "url": "https://orange.jo/en/corporate/csr/big-by-orange",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -211,8 +217,7 @@
    "deadline": "موعد التقديم غير معروف",
    "url": "https://www.ipark.jo/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -238,7 +243,7 @@
    "deadline": "آخر تحديث معلن في 2026؛ الموعد القادم غير معروف",
    "url": "https://jedco.gov.jo/EN/ListDetails/JEDCO_Programs/50/9",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -264,7 +269,7 @@
    "deadline": "اتفاق إطلاق معلن في 2026؛ فتح التقديم غير مؤكد",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -290,7 +295,7 @@
    "deadline": "أغلقت 15 أكتوبر 2026",
    "url": "https://leap.leadersinternational.org/en/calls/digital-tourism-upgrade-grant",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -316,7 +321,7 @@
    "deadline": "حسب إعلانات الوزارة",
    "url": "https://www.modee.gov.jo/AR/Pages/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -342,7 +347,7 @@
    "deadline": "يبدأ التنفيذ الفعلي في فبراير 2027",
    "url": "https://kingstrustinternational.org/request-for-proposals-tariqi/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -368,7 +373,7 @@
    "deadline": "دورات موسمية (غير محدد الموعد القادم)",
    "url": "https://injaz.org.jo/mystartup/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -394,7 +399,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://cpf.jo/programs/thecore/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -412,21 +417,22 @@
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين",
    "relocation": "لا",
-   "support": "منحة غير مستردة (تصل إلى 15,000 دينار أردني في بعض المسارات) + مساحات عمل",
+   "support": "مساحات عمل وفعاليات؛ لم نجد منحة معلنة على الموقع",
    "support_kinds": [
-    "grant"
+    "equity_free"
    ],
    "stage": "فكرة / نموذج أولي / MVP",
-   "deadline": "مفتوح على مدار العام",
+   "deadline": null,
    "url": "https://zinc.jo/",
    "sources": [
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "صفحة البرامج في الموقع تعطي خطأ 404 (10 كانون الأول 2026)، ولم نعثر على المنحة المذكورة سابقاً. تحقق منهم مباشرة."
   },
   {
    "id": "founder-institute-mena",
@@ -437,22 +443,26 @@
    "type": null,
    "open_to_non_residents": "yes",
    "eligibility": "مؤسسين من المنطقة",
-   "relocation": "لا",
-   "support": "تدريب وشبكة، مقابل حصة صغيرة بـ\"Equity Collective\"",
+   "relocation": "لا للدورات عن بُعد؛ دورة الرياض حضورية",
+   "support": "تدريب وإرشاد أسبوعي وتعريف بمستثمرين، مقابل 2.5% من الشركة على شكل warrant عند التخرج (Equity Collective)",
    "support_kinds": [
-    "equity"
+    "equity",
+    "fee"
    ],
    "stage": "فكرة ومرحلة مبكرة جداً",
-   "deadline": "كانت دورة 2026 من 18 أيار إلى 11 آب",
-   "url": "https://fi.co/apply/12188",
+   "deadline": "دورة الرياض الحضورية في ربيع 2027: التقديم حتى 2 آذار 2027 والبداية 21 آذار. ودورة قبرص عن بُعد: التقديم حتى 30 آذار 2027",
+   "url": "https://fi.co/enrolling",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الدورة الوحيدة المدرجة في المنطقة على صفحة الدورات المفتوحة هي الرياض، ودورة قبرص عن بُعد متاحة للمنطقة أيضاً.",
+   "application_status": "open",
+   "fees": "رسوم دخول؛ في دورة قبرص عن بُعد 499 دولاراً حتى 15 كانون الأول 2026، ثم 698 دولاراً، مع خصم للفِرق"
   },
   {
    "id": "google-for-startups-accelerator-mena-t",
@@ -470,16 +480,18 @@
     "equity_free"
    ],
    "stage": "من Seed إلى Series A، ويُشترط وجود عملاء ونمو",
-   "deadline": "10 أسابيع. أُغلق التقديم لدورة 2026 في 31 آب 2026، فانتظر الدورة القادمة",
+   "deadline": "التقديم مغلق؛ يمكن تسجيل الاهتمام للدورات القادمة",
    "url": "https://startup.google.com/programs/accelerator/middle-east-north-africa-turkey/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": null,
+   "application_status": "closed"
   },
   {
    "id": "mit-enterprise-forum-arab-startup-competition",
@@ -500,7 +512,7 @@
    "deadline": "مسابقة سنوية. تأكد من موعد الدورة القادمة",
    "url": null,
    "sources": [
-    "Claude",
+    "research",
     "manual"
    ],
    "verification": {
@@ -527,7 +539,7 @@
    "deadline": "تُغلق دعوة 2027 في 31 كانون الأول 2026 (بحسب مصدر تجميعي، والصفحة الرسمية لم تؤكد بعد)",
    "url": "https://blueinvestafrica.eu/",
    "sources": [
-    "ChatGPT",
+    "research",
     "manual"
    ],
    "verification": {
@@ -554,7 +566,7 @@
    "deadline": "أغلقت 30 نوفمبر 2026؛ الدفعة تبدأ يناير 2027",
    "url": "https://leap.leadersinternational.org/en/calls/founders-first-grant",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -580,7 +592,7 @@
    "deadline": "مواعيد الدعوات غير معروفة",
    "url": "https://www.un.org/technologybank/en/techbridge-building-sme-capacity-digital-transformation",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -606,7 +618,7 @@
    "deadline": "مشروع 2023–2027؛ دورات مرتين سنوياً حسب البلد",
    "url": "https://www.undp.org/sdg-accelerator/green-growth-and-jobs-accelerator",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -632,7 +644,7 @@
    "deadline": "تعبير اهتمام دوري؛ حالة فتح النموذج يجب التحقق منها",
    "url": null,
    "sources": [
-    "ChatGPT",
+    "research",
     "manual"
    ],
    "verification": {
@@ -659,7 +671,7 @@
    "deadline": "أغلقت 2 سبتمبر 2026؛ الدورة التالية غير معروفة",
    "url": "https://leap.leadersinternational.org/en",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -685,7 +697,7 @@
    "deadline": "الدورة 15 نوفمبر 2025–3 مارس 2027؛ الموعد القادم غير معروف",
    "url": "https://flat6labs.com/Programs/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -711,7 +723,7 @@
    "deadline": "الدورة تبدأ 17 يناير 2027؛ صفحة Flat6Labs تعرض موعداً قديماً 2 يناير 2026، لذا التقديم القادم غير واضح",
    "url": "https://flat6labs.com/Programs/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -737,7 +749,7 @@
    "deadline": "المشروع مستمر حتى 2028؛ نوافذ التقديم دورية وغير معلنة",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -760,16 +772,18 @@
     "unknown"
    ],
    "stage": "ما قبل التسريع",
-   "deadline": "البرنامج مستمر حتى 3 آذار 2027",
-   "url": "https://www.flat6labs.com/programs/",
+   "deadline": "أُغلق التقديم في 26 أيلول 2026؛ الدورة الحالية من 15 تشرين الثاني 2025 إلى 3 آذار 2027",
+   "url": "https://flat6labs.com/programs/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": null,
+   "application_status": "closed"
   },
   {
    "id": "orange-corners-palestinian-territories",
@@ -789,7 +803,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/palestinian-territories/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -816,7 +830,7 @@
    "deadline": "دورات موسمية",
    "url": "https://flow.ps/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -842,7 +856,7 @@
    "deadline": "دورات سنوية",
    "url": "https://bankofpalestine.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -868,7 +882,7 @@
    "deadline": "مفتوح على مدار العام حسب البرامج",
    "url": "https://picti.ps/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -894,7 +908,7 @@
    "deadline": "حسب إعلانات الحاضنة",
    "url": "https://ucasti.ps/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -921,7 +935,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://ibtikarfund.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -947,7 +961,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.siraj.ps/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -974,14 +988,15 @@
    "deadline": "البرنامج متوقف",
    "url": "https://flat6labs.com/locations/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). وانتهى برنامج StartMashreq الذي حلّ محله في الأردن ولبنان والعراق في كانون الأول 2025."
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). وانتهى برنامج StartMashreq الذي حلّ محله في الأردن ولبنان والعراق في كانون الأول 2025.",
+   "application_status": "paused"
   },
   {
    "id": "berytech-research-to-business-r2b",
@@ -1001,8 +1016,7 @@
    "deadline": "15 ديسمبر 2026 وفق صفحة الفرص؛ تحقق من حالة الإغلاق قبل التقديم",
    "url": "https://berytech.org/programs/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -1028,7 +1042,7 @@
    "deadline": "برنامج مستمر مدرج لدى Berytech؛ موعد الدورة غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1054,7 +1068,7 @@
    "deadline": "برنامج 42 شهراً؛ نافذة التسجيل قائمة دون موعد نهائي ظاهر",
    "url": "https://berytech.org/programs/lebanon-innovate/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1080,7 +1094,7 @@
    "deadline": "البرنامج مدرج ضمن البرامج الجارية؛ موعد التقديم غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1107,7 +1121,7 @@
    "deadline": "دورات سنوية",
    "url": "https://injaz-lebanon.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1133,7 +1147,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://im-ventures.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1160,7 +1174,7 @@
    "deadline": "مفتوح على مدار العام الدراسي",
    "url": "https://www.aub.edu.lb/osb/research/darwazah/Pages/default.aspx",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1187,7 +1201,7 @@
    "deadline": "دورات موسمية",
    "url": "https://speedlebanon.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1214,7 +1228,7 @@
    "deadline": "15 ديسمبر 2026 وفق صفحة الفرص؛ حالة الإغلاق يجب التحقق منها",
    "url": "https://berytech.org/programs/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1240,7 +1254,7 @@
    "deadline": "التقديم يفتح في 2027؛ قائمة انتظار متاحة",
    "url": "https://startupsyria.org/programs/catalyst",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1266,7 +1280,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/syria",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1292,7 +1306,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "http://www.scs.org.sy/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1318,7 +1332,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1344,7 +1358,7 @@
    "deadline": "دعوة تواصل مفتوحة بحسب إعلان الفرص؛ لا موعد نهائي منشور",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1370,7 +1384,7 @@
    "deadline": "التواصل مع الصندوق مستمر؛ موعد تقديم محدد غير منشور",
    "url": "https://www.iraqventurepartners.com/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1396,7 +1410,7 @@
    "deadline": "البرنامج ظاهر ضمن برامج IVP؛ الموعد القادم غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1422,7 +1436,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/Baghdad/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1450,7 +1464,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://the-station.iq/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1476,7 +1490,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.kapita.iq/angel-network",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1504,7 +1518,7 @@
    "deadline": "دورات موسمية",
    "url": "https://fiveonelabs.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1530,7 +1544,7 @@
    "deadline": "مفتوح حسب البرامج",
    "url": "https://kapita.iq/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1556,7 +1570,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://auis.edu.krd/aeic",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1583,7 +1597,7 @@
    "deadline": "دورات سنوية",
    "url": "https://www.techstars.com/accelerators/riyadh",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1611,7 +1625,7 @@
    "deadline": "التقديم مرة في السنة. أُغلق التقديم للدفعة العاشرة في حزيران 2026، ويُفتح عادةً في الربع الثاني من السنة",
    "url": "https://taqadam.kaust.edu.sa/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1638,7 +1652,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.pif.gov.sa/ar/our-investments/our-portfolio/saudi-arabian-investment-company/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -1665,14 +1679,15 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.aramco.com/en/what-we-do/commercial-ecosystems/waed-ventures",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "صندوق رأس مال جريء تابع لأرامكو بقيمة 500 مليون دولار. تحوّل سنة 2023 من مركز لريادة الأعمال إلى صندوق استثمار. يستثمر في الشركات التقنية السعودية والشركات العالمية التي توطّن تقنياتها في المملكة."
+   "notes": "صندوق رأس مال جريء تابع لأرامكو بقيمة 500 مليون دولار. تحوّل سنة 2023 من مركز لريادة الأعمال إلى صندوق استثمار. يستثمر في الشركات التقنية السعودية والشركات العالمية التي توطّن تقنياتها في المملكة.",
+   "application_status": "rolling"
   },
   {
    "id": "misk-accelerator",
@@ -1692,14 +1707,14 @@
    "deadline": "12 أسبوع",
    "url": "https://hub.misk.org.sa/programs/entrepreneurship/misk-accelerator/",
    "sources": [
-    "Claude",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الموقع الرسمي لمسك لا يفتح من خارج السعودية، فلم نتمكن من التحقق من الدورة الحالية (10 كانون الأول 2026)."
   },
   {
    "id": "misk-launchpad",
@@ -1719,13 +1734,14 @@
    "deadline": "البرنامج بالإنجليزية. كان التقديم الماضي من 14 حزيران إلى 31 تموز 2026",
    "url": "https://hub.misk.org.sa/programs/entrepreneurship/misk-launchpad/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الموقع الرسمي لمسك لا يفتح من خارج السعودية، فلم نتمكن من التحقق من الدورة الحالية (10 كانون الأول 2026)."
   },
   {
    "id": "sanabil-accelerator-by-500-global",
@@ -1735,23 +1751,25 @@
    "city": "الرياض، هجين",
    "type": null,
    "open_to_non_residents": "conditional",
-   "eligibility": "شركات تقنية بالمنطقة",
-   "relocation": "جزئياً، في مراحل عن بُعد",
+   "eligibility": "شركات تقنية لديها MVP وبدايات نمو، وتستهدف منطقة الشرق الأوسط وشمال أفريقيا",
+   "relocation": "نعم، 12 أسبوعاً في الرياض",
    "support": "مشروط الاستثمار: غير معروف",
    "support_kinds": [
     "unknown"
    ],
-   "stage": "يُشترط وجود نمو أولي",
-   "deadline": "12 أسبوع. الدفعة 12 خلصت 9 كانون الأول 2026",
+   "stage": "MVP مع بدايات نمو (early traction)",
+   "deadline": "الدفعة 12 كانت من 27 أيلول إلى 9 كانون الأول 2026، والتقديم للدفعة التالية مفتوح من صفحة البرنامج",
    "url": "https://500.co/founders/mena/seed-accelerator",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": null,
+   "application_status": "open"
   },
   {
    "id": "svc",
@@ -1763,22 +1781,22 @@
    "open_to_non_residents": "conditional",
    "eligibility": "أي جنسية (شركات ناشئة وصناديق تستثمر في السعودية)",
    "relocation": "لا",
-   "support": "استثمار مقابل حصة (استثمار مشترك مع المستثمرين الملائكيين والصناديق)",
+   "support": "صندوق صناديق حكومي: استثمر في 65 صندوقاً خاصاً (رأس مال جريء، وملكية خاصة، ودَين)، وهي التي تستثمر في الشركات",
    "support_kinds": [
     "equity"
    ],
    "stage": "MVP / لديها عملاء / نمو",
-   "deadline": "مفتوح على مدار العام",
+   "deadline": "لا يستقبل طلبات مباشرة من الشركات",
    "url": "https://svc.com.sa/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "الشركة السعودية للاستثمار الجريء، تابعة لبنك المنشآت الصغيرة والمتوسطة. تستثمر أساساً في صناديق رأس المال الجريء، وتشارك في الاستثمار المباشر مع مستثمرين آخرين. لا تقدّم برنامج احتضان، فالوصول إليها يكون عبر الصناديق الشريكة."
+   "notes": "للحصول على تمويل تقدّم إلى أحد الصناديق التي تدعمها SVC."
   },
   {
    "id": "fintech-saudi",
@@ -1798,14 +1816,14 @@
    "deadline": "دورات سنوية",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "مبادرة البنك المركزي السعودي لدعم التقنية المالية. لم تعد تدير مسرّعتها الخاصة (آخر دورة مع Flat6Labs انتهت سنة 2021)، لكنها تشارك في برامج أخرى، منها مسرّعة S60 لشركات التقنية المالية في مرحلة Seed (أُطلقت في أيلول 2025)، ويُشترط فيها العمل في السعودية أو نية التوسع إليها."
+   "notes": "مبادرة البنك المركزي السعودي لدعم التقنية المالية. لم تعد تدير مسرّعتها الخاصة (آخر دورة مع Flat6Labs انتهت سنة 2021)، لكنها تشارك في برامج أخرى، منها مسرّعة S60 لشركات التقنية المالية في مرحلة Seed (أُطلقت في أيلول 2025)، ويُشترط فيها العمل في السعودية أو نية التوسع إليها. لم يفتح موقعها الرسمي عند التحقق (10 كانون الأول 2026)."
   },
   {
    "id": "entrepreneurship-world-cup-monsha-at-gen",
@@ -1825,14 +1843,14 @@
    "deadline": "المسابقة مدرجة ضمن برامج 2026؛ موعد الدورة القادمة غير معروف",
    "url": "https://www.monshaat.gov.sa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "multi_source",
     "checked_at": null
    },
-   "notes": null
+   "notes": "هذه نسخة السعودية من المسابقة. للأردن نسخة منفصلة يديرها مركز الملكة رانيا للريادة."
   },
   {
    "id": "ntdp-mvplab",
@@ -1852,8 +1870,7 @@
    "deadline": "مواعيد التقديم حسب المبادرات؛ غير معروف",
    "url": "https://ntdp.mcit.gov.sa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -1879,8 +1896,7 @@
    "deadline": "التسجيل مستمر؛ لا موعد دفعة محدد",
    "url": "https://thegarage.sa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -1906,8 +1922,7 @@
    "deadline": "مواعيد الدفعات غير معروفة",
    "url": "https://inspireu.stc.com.sa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -1933,7 +1948,7 @@
    "deadline": "موعد الدفعة التالية غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -1956,16 +1971,18 @@
     "equity"
    ],
    "stage": "seed",
-   "deadline": null,
-   "url": "https://flat6labs.com/?p=23181",
+   "deadline": "الدورة السادسة كانت من 15 أيلول إلى 15 كانون الأول 2025، ولم تُعلن دورة جديدة",
+   "url": "https://flat6labs.com/Location/ksa/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "صفحة Flat6Labs للسعودية تصف البرنامج بأنه «Not Active»، وكان يوم العرض الأخير في 15 كانون الثاني 2026.",
+   "application_status": "closed"
   },
   {
    "id": "badir-program",
@@ -1985,7 +2002,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2012,14 +2029,14 @@
    "deadline": "دورات موسمية",
    "url": "https://startad.ae/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "مسرّعة في أبوظبي تابعة لجامعة نيويورك أبوظبي وبدعم من تمكين. تطلق برامج متعددة بالشراكة مع جهات حكومية وشركات (مثل برنامج Sprint ومسرّعة الذكاء الاصطناعي)، ولكل برنامج شروطه ومواعيده. كانت نشطة في 2026."
+   "notes": "منظمة تابعة لجامعة نيويورك أبوظبي تدير عدة برامج موسمية، والبرامج الحالية في صفحة Programs على موقعها."
   },
   {
    "id": "flat6labs-uae-ignite",
@@ -2036,17 +2053,18 @@
     "equity"
    ],
    "stage": "MVP / لديها عملاء / نمو",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://flat6labs.com/locations/",
+   "deadline": "البرنامج متوقف",
+   "url": "https://flat6labs.com/Location/uae/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "ما زال برنامج Ignite مدرجاً ضمن برامج Flat6Labs في الإمارات (صفحة المواقع، 10 كانون الأول 2026)، مع برنامجي The Catalyst ومسرّعة صحة المرأة. أُطلق في أبوظبي سنة 2021 بالشراكة مع DisruptAD التابعة لـADQ، ويقبل شركات من خارج الإمارات بشرط تأسيس نشاط في أبوظبي."
+   "notes": "صفحة Flat6Labs للإمارات تصف Ignite وThe Catalyst ومسرّعة صحة المرأة بأنها «Not Active» (تحقق في 10 كانون الأول 2026).",
+   "application_status": "paused"
   },
   {
    "id": "2071-area-2071",
@@ -2066,14 +2084,14 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://area2071.ae/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "منظومة ابتكار تابعة لمؤسسة دبي للمستقبل. تقدّم رخصة تجارية مدعومة بألف درهم سنوياً، ويُشترط الحصول على موافقة مبدئية من أحد برامج المؤسسة قبل التسجيل."
+   "notes": "رابط area2071.ae يحوّل الآن إلى الصفحة الرئيسية لمؤسسة دبي للمستقبل، ولم نجد صفحة خاصة بالبرنامج (10 كانون الأول 2026)."
   },
   {
    "id": "dubai-future-accelerators-dfa",
@@ -2094,7 +2112,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2121,7 +2139,7 @@
    "deadline": "لا توجد دورة عامة معلنة لسنة 2026. أُغلق مسار أفريقيا في 30 أيار 2026",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2138,23 +2156,26 @@
    "city": "دبي (الربيع) والرياض (الخريف)",
    "type": null,
    "open_to_non_residents": "conditional",
-   "eligibility": "أي جنسية، ويمكن التقديم حتى قبل وجود فكرة أو شريك",
-   "relocation": "نعم، 10 أسابيع دوام كامل حضوري",
-   "support": "استثمار يصل إلى 500 ألف دولار مقابل حصة",
+   "eligibility": "أي جنسية. يقبل المؤسس الفرد في الإقامة، لكنه لا يستثمر عادةً في مؤسس فرد بعد البرنامج",
+   "relocation": "نعم، 10 أسابيع دوام كامل وحضوري (دبي في الربيع والرياض في الخريف)",
+   "support": "180 ألف دولار مقابل 11% عبر SAFE، ويمكن الحصول على حتى 320 ألف دولار إضافية لاحقاً",
    "support_kinds": [
     "equity"
    ],
    "stage": "من قبل الفكرة حتى pre-seed",
-   "deadline": "يساعدون في أوراق التأشيرة عند القبول",
-   "url": "https://www.antler.co/residency/menap",
+   "deadline": "دورتان في السنة؛ المواعيد على antler.co/pitch",
+   "url": "https://menap.antler.co/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "لا رسوم للمشاركة. المؤسس مسؤول عن تأشيرته وسفره وسكنه، وتقدّم Antler رسالة دعم فقط ولا تكفل التأشيرة.",
+   "application_status": "rolling",
+   "relocation_costs_covered": "no"
   },
   {
    "id": "dubai-commercity-digital-commerce-incubator-in5",
@@ -2174,14 +2195,14 @@
    "deadline": "فُتح التقديم العالمي للدفعة الأولى في 10 آب 2026",
    "url": "https://in5.ae/",
    "sources": [
-    "Claude",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "حاضنة للتجارة الرقمية أطلقتها المنطقة الحرة Dubai CommerCity مع in5 سنة 2026، وتقبل شركات من خارج الإمارات. وأعلنت المنطقة الحرة أيضاً برنامج احتضان آخر مع NQuBator."
+   "notes": "حاضنة للتجارة الرقمية أطلقتها Dubai CommerCity مع in5 سنة 2026، وفُتح التقديم العالمي في 10 آب 2026 بحسب الأخبار. موقع in5 لم يفتح عند التحقق (10 كانون الأول 2026)."
   },
   {
    "id": "hub71-access-programme",
@@ -2192,25 +2213,25 @@
    "type": "مسرّعة",
    "open_to_non_residents": "conditional",
    "eligibility": "أي جنسية",
-   "relocation": "نعم، مؤسس واحد على الأقل",
-   "support": "250 ألف درهم نقداً مقابل نسبة، و250 ألف درهم خدمات",
+   "relocation": "نعم، مؤسس واحد على الأقل ينتقل إلى أبوظبي",
+   "support": "250 ألف درهم خدمات عينية، و250 ألف درهم نقداً مقابل حصة عبر SAFE، وحتى 250 ألف درهم إضافية مقابل حصة للشركات المتميزة",
    "support_kinds": [
     "equity"
    ],
    "stage": "من pre-seed إلى Series A",
-   "deadline": "12 شهراً. أُغلقت الجولة الأخيرة في 2 آب 2026 (وبحسب ChatGPT موعد الدفعة 21 في شباط 2027)",
-   "url": "https://www.hub71.com/",
+   "deadline": "برنامج مدته 12 شهراً؛ التقديم من صفحة البرنامج",
+   "url": "https://www.hub71.com/program/access-programme",
    "sources": [
-    "Claude",
-    "ChatGPT",
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "برنامج Hub71 الأساسي (Company Building Program) يقدّم حوافز تصل إلى 750 ألف درهم: 250 ألفاً خدمات عينية، و250 ألفاً نقداً مقابل حصة، و250 ألفاً إضافية مقابل حصة للشركات المتميزة."
+   "notes": "الخدمات العينية تشمل المكتب والتأمين الصحي والسكن ودعم الرخصة والتأشيرة، لذلك تغطي جزءاً من تكلفة الانتقال. يتضمن مساراً إرشادياً لثلاثة أشهر مع Techstars.",
+   "application_status": "rolling",
+   "relocation_costs_covered": "partial"
   },
   {
    "id": "hub71-initiate",
@@ -2220,24 +2241,26 @@
    "city": "أبوظبي",
    "type": null,
    "open_to_non_residents": "conditional",
-   "eligibility": "فكرة أو قبل الـMVP",
-   "relocation": null,
-   "support": "لا يقدّم المبلغ نفسه الذي يقدّمه برنامج Access",
+   "eligibility": "أي جنسية، في القطاعات ذات الأولوية: التقنية المالية والأصول الرقمية، والمناخ، وعلوم الحياة، والتعليم، والنقل واللوجستيات، والغذاء",
+   "relocation": "نعم، الانتقال إلى أبوظبي",
+   "support": "رخصة ومكتب مجانيان في Hub71 لمدة سنة، ودعم من شركة بناء مشاريع (venture builder) يختارها المؤسس. لا تمويل مباشر من Hub71",
    "support_kinds": [
-    "unknown"
+    "equity_free"
    ],
-   "stage": "فكرة",
+   "stage": "فكرة أو ما قبل الـMVP (pre-seed)",
    "deadline": "التقديم مفتوح على طول",
-   "url": "https://www.hub71.com/",
+   "url": "https://www.hub71.com/program/initiate",
    "sources": [
-    "Claude",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "برنامج أطلقته Hub71 سنة 2025 للمؤسسين في المراحل المبكرة، بالشراكة مع SC Ventures وVentureOne."
+   "notes": "Hub71 لا تأخذ حصة، لكن أغلب شركات بناء المشاريع الشريكة تأخذ حصة بشروطها الخاصة. بعد سنة يمكن التقديم على برنامج Access.",
+   "application_status": "rolling",
+   "relocation_costs_covered": "partial"
   },
   {
    "id": "sheraa-accelerator-incubator",
@@ -2257,8 +2280,7 @@
    "deadline": "مواعيد الدفعات غير معروفة",
    "url": "https://sheraa.ae/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2284,8 +2306,7 @@
    "deadline": "التقديم حسب المسار؛ موعد غير معروف",
    "url": "https://infive.ae/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2311,7 +2332,7 @@
    "deadline": "موعد التقديم غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2337,7 +2358,7 @@
    "deadline": "موعد الدفعة القادمة غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2363,13 +2384,13 @@
    "deadline": "16 أسبوعاً، لـ20 مؤسساً",
    "url": null,
    "sources": [
-    "Claude"
+    "research"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "لا يوجد رابط رسمي في البيانات، فلم نتحقق منه."
   },
   {
    "id": "dubai-sme",
@@ -2391,7 +2412,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://sme.ae/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2418,7 +2439,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.qdb.qa/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2445,14 +2466,14 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://tasmu.gov.qa/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "برنامج TASMU Accelerator من وزارة الاتصالات وتكنولوجيا المعلومات القطرية، مدته 6 أشهر للشركات في مرحلة النمو، ويقبل متقدمين من دول كثيرة (74 دولة في دورة 2024). تخرّجت دفعته الثالثة في كانون الثاني 2026، والبرنامج مستمر حتى 2030."
+   "notes": "موقع «تسمو» تحت الإنشاء (10 كانون الأول 2026)، فلم نتمكن من التحقق من البرنامج."
   },
   {
    "id": "qstp-incubation-programme",
@@ -2463,22 +2484,24 @@
    "type": null,
    "open_to_non_residents": "conditional",
    "eligibility": "محليين ودوليين (27 من 52 شركة بدورة خريف 2026 كانت دولية)",
-   "relocation": "غالباً حضوري في قطر",
+   "relocation": "نعم، Sprint برنامج حضوري مكثف في الدوحة",
    "support": null,
    "support_kinds": [
     "unknown"
    ],
    "stage": "مرحلة مبكرة",
-   "deadline": "16 أسبوع",
+   "deadline": "مرحلة Sprint تقبل الطلبات على مدار العام، وتبدأ دفعات جديدة ثلاث مرات في السنة",
    "url": "https://qstp.qa/programs/incubate/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "برنامج من مرحلتين: Sprint ثم الاحتضان، ولا ينتقل للاحتضان إلا من أكمل Sprint. لمؤسسي الشركات العلمية والتقنية.",
+   "application_status": "rolling"
   },
   {
    "id": "fintech-development-grant-qatar-fintech-hub",
@@ -2498,8 +2521,7 @@
    "deadline": "مواعيد التقديم غير معروفة",
    "url": "https://fintech.qa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2525,8 +2547,7 @@
    "deadline": "التقديم حسب الدفعات؛ الموعد غير معروف",
    "url": "https://qbic.qa/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2552,7 +2573,7 @@
    "deadline": "18 ديسمبر 2026",
    "url": "https://qstp.qa/programs/accelerate/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2578,7 +2599,7 @@
    "deadline": "التقديم عبر البوابة؛ موعد الإغلاق غير معروف",
    "url": "https://www.qdb.qa/en/financing-and-funding/equity-and-investment/startup-qatar-investment-program",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2594,7 +2615,7 @@
    "city": "قطر",
    "type": "حاضنة ومسرّعة وصندوق",
    "open_to_non_residents": "no",
-   "eligibility": "يُشترط أن يقيم الفريق كله في قطر",
+   "eligibility": "للمقيمين في قطر، بفريق يصل إلى خمسة أشخاص، ولا يقبل الشركات الخاصة القائمة",
    "relocation": "جزئياً",
    "support": "منحة غير مستردة (برامج إثبات المفهوم) أو استثمار مقابل حصة",
    "support_kinds": [
@@ -2602,17 +2623,18 @@
     "grant"
    ],
    "stage": "فكرة تقنية",
-   "deadline": "14 أسبوع",
-   "url": "https://qstp.org.qa/xlr8",
+   "deadline": "التقديم للدورة 15 مغلق حالياً",
+   "url": "https://qstp.qa/ar/xlr8/",
    "sources": [
-    "Claude",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": null,
+   "application_status": "closed"
   },
   {
    "id": "qu",
@@ -2633,7 +2655,7 @@
    "deadline": "مفتوح على مدار العام الدراسي",
    "url": "https://www.qu.edu.qa/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2656,17 +2678,17 @@
     "equity"
    ],
    "stage": "MVP / لديها عملاء / نمو",
-   "deadline": "مفتوح على مدار العام",
+   "deadline": "لا يستقبل طلبات مباشرة من الشركات",
    "url": "https://www.alwahafund.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "صندوق صناديق من بنك البحرين للتنمية بقيمة 100 مليون دولار، أُطلق سنة 2018 ويستثمر في صناديق رأس المال الجريء التي لها حضور في البحرين. لا يستقبل طلبات من المؤسسين، وكان مخططاً أن يُوزَّع رأسماله كاملاً بحلول 2022."
+   "notes": "صندوق صناديق. شهادة موقعه الرسمي منتهية الصلاحية (10 كانون الأول 2026)، فلم نتمكن من فتحه."
   },
   {
    "id": "startup-bahrain",
@@ -2676,25 +2698,27 @@
    "city": "المنامة",
    "type": "مسابقة وحاضنة",
    "open_to_non_residents": "conditional",
-   "eligibility": "فعاليات StartUp Bahrain Pitch للشركات البحرينية، والمنصة تساعد الشركات الأجنبية على التأسيس في البحرين",
+   "eligibility": "StartUp Bahrain Pitch: شركة مقرها البحرين بسجل تجاري بحريني، وفيها مؤسس بحريني واحد على الأقل، وMVP جاهز للعرض",
    "relocation": "لا",
-   "support": "دون حصة (مسابقات عرض مشاريع أسبوعية وشهرية وجوائز وتشبيك مع المستثمرين)",
+   "support": "معسكر تدريبي لأسبوعين عن جمع التمويل، ثم ليلة عرض، وجائزة نقدية للفائز تُصرف على مراحل",
    "support_kinds": [
     "equity_free",
     "grant"
    ],
    "stage": "فكرة / نموذج أولي / MVP",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://startupbahrain.com/",
+   "deadline": "تُراجَع الطلبات يدوياً، ولا يوجد موعد ثابت منشور",
+   "url": "https://startupbahrain.com/pitch",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "منصة وطنية مدعومة من تمكين. تنظّم جولات StartUp Bahrain Pitch بانتظام (عُقدت الجولة 28 في 2026)، وتعرض فيها الشركات مشاريعها على خبراء ومستثمرين."
+   "notes": "منصة وطنية لمنظومة الشركات الناشئة في البحرين. تساعد المنصة الشركات الأجنبية على التأسيس في البحرين، لكن مسابقة العرض للشركات البحرينية فقط.",
+   "local_registration_required": true,
+   "local_founder_required": true
   },
   {
    "id": "brinc-mena",
@@ -2714,13 +2738,14 @@
    "deadline": "المعلومات من 2021، ويلزم التأكد منها",
    "url": "https://brinc.io/founders",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "صفحة المؤسسين في Brinc لا تذكر برنامجاً للشرق الأوسط حالياً؛ البرامج المدرجة Rosewood Seeds وبرنامج هونغ كونغ للابتكار المالي ومسرّعة افتراضية (10 كانون الأول 2026)."
   },
   {
    "id": "flat6labs-bahrain",
@@ -2740,7 +2765,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://flat6labs.com/locations/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2767,8 +2792,7 @@
    "deadline": "برنامج نسائي Cohort 7 وبرنامج NBB Innovation موثقان في 2026؛ مواعيد جديدة غير معروفة",
    "url": "https://www.bahrainfintechbay.com/acceleration",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2794,8 +2818,7 @@
    "deadline": "برامج متنوعة؛ مواعيد حسب كل برنامج",
    "url": "https://tamkeen.bh/en/enterprise-programs/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2821,7 +2844,7 @@
    "deadline": "برنامج 2025 اختتم في فبراير 2026؛ دورة 2027 غير معلنة",
    "url": "https://nbbonline.com/news/27487/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2847,14 +2870,14 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.arzanvc.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "أول شركة رأس مال جريء خاصة في الكويت (تأسست 2013)، تابعة لمجموعة أرزان المالية، ولها مكاتب في الكويت والإمارات والسعودية والأردن وباكستان. ما زالت تستثمر (آخر صفقة معلنة في كانون الثاني 2026)."
+   "notes": "رابط arzanvc.com يحوّل الآن إلى موقع NBT Holdings (No Boring Tech)، ويبدو أنه الاسم الجديد. شركة رأس مال جريء كويتية تأسست 2013 وتستثمر في Seed وSeries A."
   },
   {
    "id": "faith-capital-holding",
@@ -2874,7 +2897,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.faithcapital.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -2901,8 +2924,7 @@
    "deadline": "موعد دورة 2026/2027 غير معروف",
    "url": "https://www.zaingreatidea.com/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -2928,7 +2950,7 @@
    "deadline": "متاحة من 1 يناير 2026 إلى 31 ديسمبر 2037 وفق نموذج التقديم",
    "url": "https://apply.kfas.org.kw/FormDetails/Index?Id=f75163e4-b3f6-f011-8406-6045bd6a4103",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2954,7 +2976,7 @@
    "deadline": "موعد التقديم غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -2980,7 +3002,7 @@
    "deadline": "التقديم والمنتجات متاحة عبر الصندوق؛ الموعد غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3006,7 +3028,7 @@
    "deadline": "دورات سنوية",
    "url": "https://www.nbk.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3032,7 +3054,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -3059,7 +3081,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -3086,8 +3108,7 @@
    "deadline": "التقديم حسب مسارات الصندوق؛ موعد غير معروف",
    "url": "https://futurefund.om/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -3113,8 +3134,7 @@
    "deadline": "9 يناير 2027؛ البرنامج 10 فبراير–12 أغسطس 2027",
    "url": "https://www.omantel.om/en/innovation-labs/accelerator",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -3140,7 +3160,7 @@
    "deadline": "التقديم معلن مفتوح؛ آخر موعد غير منشور",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3166,7 +3186,7 @@
    "deadline": "موعد الدفعة التالية غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3192,7 +3212,7 @@
    "deadline": "مفتوح على مدار العام الدراسي",
    "url": "https://www.squ.edu.om/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3218,7 +3238,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.mtcit.gov.om/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3245,7 +3265,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.sme.gov.om/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3271,7 +3291,7 @@
    "deadline": "المشروع يتضمن خمس دفعات؛ مواعيد فتح الدفعة التالية غير معروفة",
    "url": "https://www.wathba.ventures/accelerator",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3297,7 +3317,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.giz.de/en/worldwide/379.html",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3323,7 +3343,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/yemen",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3349,7 +3369,7 @@
    "deadline": "دورات موسمية",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -3376,7 +3396,7 @@
    "deadline": "دورات سنوية",
    "url": "https://rowad.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3386,7 +3406,7 @@
   },
   {
    "id": "cairo-angels",
-   "name": "شبكة كايرو إنجلز (Cairo Angels)",
+   "name": "Acasia Angels (سابقاً Cairo Angels)",
    "scope": "arab",
    "country": "مصر",
    "city": "القاهرة",
@@ -3400,16 +3420,16 @@
    ],
    "stage": "MVP / لديها عملاء / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.cairoangels.com/",
+   "url": "https://acasia.group/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "أول شبكة مستثمرين ملائكيين رسمية في مصر (تأسست 2012). تعقد جولات استثمار دورية تعرض فيها الشركات المختارة على المستثمرين، ولها صندوق مشترك للشركات قبل جولة Series A في الشرق الأوسط وأفريقيا."
+   "notes": "تغيّر اسم Cairo Angels إلى Acasia Group سنة 2022، واستحوذت عليها Sultan Ventures الأمريكية في أيلول 2024. أما Acasia Ventures فانفصلت وبقيت شركة رأس مال جريء مستقلة. موقع المجموعة الحالي لا يعرض برامج أو طريقة تقديم."
   },
   {
    "id": "edventures",
@@ -3427,16 +3447,17 @@
    ],
    "stage": "نموذج أولي / MVP / لديها عملاء",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://edventures.vc/",
+   "url": "https://www.nmedventures.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "ذراع الاستثمار التابعة لمجموعة نهضة مصر، متخصصة في تقنيات التعليم. تدير برنامج EdTech Venture Studio، وتنفّذ في مصر زمالة مؤسسة ماستركارد لتقنيات التعليم (بدأت دفعة 2026 بـ13 شركة). فازت بلقب أفضل مستثمر عالمي في جوائز Global Startup Awards 2026."
+   "notes": "ذراع الاستثمار التابعة لمجموعة نهضة مصر، متخصصة في تقنيات التعليم. تدير برنامج EdTech Venture Studio، وتنفّذ في مصر زمالة مؤسسة ماستركارد لتقنيات التعليم (بدأت دفعة 2026 بـ13 شركة). فازت بلقب أفضل مستثمر عالمي في جوائز Global Startup Awards 2026.",
+   "application_status": "rolling"
   },
   {
    "id": "egypt-ventures",
@@ -3456,14 +3477,14 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://egyptventures.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "شركة استثمار مدعومة من وزارة التعاون الدولي المصرية منذ 2017. استثمرت في 22 شركة حتى 2026 بحسب تقرير ITIDA، وتعمل أيضاً عبر مسرّعات شريكة مثل Falak Startups وFlat6Labs."
+   "notes": "شركة استثمار مدعومة من وزارة التعاون الدولي المصرية منذ 2017، واستثمرت في 22 شركة بحسب تقرير ITIDA لسنة 2026. موقعها الرسمي يعرض خطأ تقنياً (10 كانون الأول 2026)."
   },
   {
    "id": "tiec-startit-incubation-program",
@@ -3483,8 +3504,7 @@
    "deadline": "التقديم متاح على مدار العام؛ توجد مواعيد دورية للمنافسة",
    "url": "https://tiec.gov.eg/English/Programs/Start-IT/Pages/default.aspx",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -3510,7 +3530,7 @@
    "deadline": "إعلان الجولة الخامسة 9 نوفمبر 2026؛ موعد إغلاق التقديم غير ظاهر في الإعلان",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3536,7 +3556,7 @@
    "deadline": "أغلقت 15 أكتوبر 2026؛ عرض نهائي متوقع أبريل 2027",
    "url": "https://www.undp.org/egypt/press-releases/reefs-business-incubator-launches-back-ventures-protect-red-seas-coral-reefs",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3562,7 +3582,7 @@
    "deadline": "التسجيل معلن مفتوح؛ آخر موعد غير منشور",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3588,7 +3608,7 @@
    "deadline": "البرنامج 1 سبتمبر–15 ديسمبر 2026؛ موعد دورة لاحقة غير معروف",
    "url": "https://flat6labs.com/Programs/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3612,16 +3632,16 @@
    ],
    "stage": "مرحلة مبكرة، وفيها نمو",
    "deadline": "دورتان في السنة. دورة ربيع 2027: من 1 شباط إلى 15 حزيران",
-   "url": "https://business.aucegypt.edu/centers/vlab/programs",
+   "url": "https://business.aucegypt.edu/research/centers/vlab/programs",
    "sources": [
-    "Claude",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "يدير مسرّعة عامة ومسرّعة للتقنية المالية (أربعة أشهر لكل منهما، والتقديم مفتوح من الصفحة)، وبرنامج Startup Launchpad لأصحاب الأفكار، وشبكة AUC Angels."
   },
   {
    "id": "falak-startups",
@@ -3639,10 +3659,10 @@
    ],
    "stage": "seed",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://falakstartups.com/",
+   "url": "https://www.falakstartups.com/",
    "sources": [
-    "Claude",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
@@ -3668,15 +3688,15 @@
    "deadline": "البرنامج متوقف",
    "url": "https://flat6labs.com/locations/",
    "sources": [
-    "Claude",
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر برنامج القاهرة للتمويل الأولي ضمن برامج مصر (صفحة المواقع، 10 كانون الأول 2026)."
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر برنامج القاهرة للتمويل الأولي ضمن برامج مصر (صفحة المواقع، 10 كانون الأول 2026).",
+   "application_status": "paused"
   },
   {
    "id": "orange-corners-egypt",
@@ -3696,7 +3716,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/egypt/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3722,7 +3742,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://np.eg/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3748,7 +3768,7 @@
    "deadline": "دورات موسمية",
    "url": "https://mint-incubator.com/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -3775,7 +3795,7 @@
    "deadline": "المشروع أغسطس 2026–ديسمبر 2027؛ آخر موعد للدعوة الوطنية غير واضح في المصدر",
    "url": "https://igad.int/national-call-for-applications-in-the-sudan/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3801,7 +3821,7 @@
    "deadline": "حسب البرامج المتاحة",
    "url": "https://249startups.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3827,7 +3847,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/sudan/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3853,7 +3873,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/sudan",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3880,7 +3900,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://savannah.sd/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3906,7 +3926,7 @@
    "deadline": "مركز تقديم المشاريع متاح؛ موعد إغلاق غير منشور",
    "url": "https://stmll.gov.ly/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3932,7 +3952,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/libya",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3958,7 +3978,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -3984,7 +4004,7 @@
    "deadline": "حسب البرامج المعلنة",
    "url": "https://tatweerresearch.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4010,7 +4030,7 @@
    "deadline": "دورات موسمية",
    "url": "https://stream.ly/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4036,14 +4056,15 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://startup.gov.tn/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "إطار «قانون الشركات الناشئة» (Startup Act) التونسي، والتقديم على العلامة إلكتروني بالكامل. يجري العمل على نسخة جديدة (Startup Act 2.0) في 2026."
+   "notes": "إطار «قانون الشركات الناشئة» (Startup Act) التونسي، والتقديم على العلامة إلكتروني بالكامل. يجري العمل على نسخة جديدة (Startup Act 2.0) في 2026.",
+   "application_status": "rolling"
   },
   {
    "id": "flat6labs-tunis",
@@ -4061,16 +4082,16 @@
    ],
    "stage": "MVP / لديها عملاء",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://flat6labs.com/locations/",
+   "url": "https://flat6labs.com/Location/tunisia/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": "برامج Flat6Labs الحالية في تونس بحسب موقعها الرسمي (10 كانون الأول 2026): Ignite Tunisia، وEbda'Y Tunisia، وGreen4Youth، وGGJAP، وCRC Tunisia Innovation Champions. لكل برنامج شروطه ومواعيده."
+   "notes": "في تونس، البرنامج النشط الوحيد على صفحة Flat6Labs هو GGJAP للنمو الأخضر. أما Ignite Tunisia وEbda'Y وGreen4Youth وCRC فموصوفة بأنها «Not Active»."
   },
   {
    "id": "air-startup-tunisia",
@@ -4090,7 +4111,7 @@
    "deadline": "البرنامج نشط؛ موعد التقديم حسب جلسات Startup Act وغير محدد هنا",
    "url": "https://startup.gov.tn/startup_ecosystem/flywheel/air",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4116,7 +4137,7 @@
    "deadline": "البرنامج مصنف نشط؛ موعد التقديم غير معروف",
    "url": "https://startup.gov.tn/en/programs",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4142,7 +4163,7 @@
    "deadline": "أغلقت 15 أكتوبر 2026؛ موعد 2027 غير معروف",
    "url": "https://leap.leadersinternational.org/en/calls/digital-tourism-upgrade-grant",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4168,7 +4189,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/tunisia/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4194,7 +4215,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -4221,7 +4242,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.orangedigitalcenters.com/country/TN/home",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4247,7 +4268,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://thedot.tn/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4273,8 +4294,7 @@
    "deadline": "التقديم/طلب التمويل عبر الموقع؛ المدة تختلف حسب الملف",
    "url": "https://asf.dz/ar",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -4300,7 +4320,7 @@
    "deadline": "بوابة التقديم موجودة؛ موعد الدفعة غير معروف",
    "url": "https://www.aventure.dz/?page_id=1399",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4326,7 +4346,7 @@
    "deadline": "المشروع 1 أبريل 2026–30 سبتمبر 2027؛ مواعيد الدفعات غير معروفة",
    "url": "https://enpact.org/ecosystem-builders-algeria/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4352,7 +4372,7 @@
    "deadline": "الجولة الثالثة مدرجة في 2026؛ الموعد الدقيق غير معروف",
    "url": null,
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4378,7 +4398,7 @@
    "deadline": "مفتوح على مدار العام الدراسي",
    "url": "https://www.mesrs.dz/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4404,7 +4424,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://sylabs-dz.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4430,7 +4450,7 @@
    "deadline": "دورات موسمية",
    "url": "https://leancubator.co/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4456,7 +4476,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://aventure.dz/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4482,14 +4502,14 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://startgate.ma/",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "حرم الشركات الناشئة التابع لجامعة محمد السادس متعددة التخصصات التقنية، في بنجرير والرباط. برامجه في 2026: صندوق UM6P Explorer للابتكار (تمويل دون حصة يصل إلى 250 ألف درهم، وأُغلق التقديم في 31 آب 2026)، وحاضنة التقنية الزراعية والغذائية (أُغلقت في 13 أيلول 2026)، وبرنامج Launch Space في Station F بباريس، ومسرّعة THE FORGE."
+   "notes": "حرم الشركات الناشئة التابع لجامعة محمد السادس متعددة التخصصات التقنية، في بنجرير والرباط، وله برامج متعددة نشطة في 2026. شهادة موقعه الرسمي منتهية الصلاحية (10 كانون الأول 2026)، فلم نتمكن من فتحه."
   },
   {
    "id": "innov-invest-fund-tamwilcom",
@@ -4509,8 +4529,7 @@
    "deadline": "البرنامج مستمر؛ مواعيد حسب الصناديق والوسطاء",
    "url": "https://www.tamwilcom.ma/en/nos-solutions/startups",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -4536,7 +4555,7 @@
    "deadline": "البرنامج قائم؛ موعد تقديم محدد غير منشور",
    "url": "https://marocpme.gov.ma/tatwir-startup/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4560,15 +4579,16 @@
    ],
    "stage": "مرحلة مبكرة",
    "deadline": "أُغلق التقديم الماضي في 30 تموز 2026",
-   "url": "https://flat6labs.com/program/ignite-morocco/",
+   "url": "https://flat6labs.com/Location/morocco/",
    "sources": [
-    "Claude"
+    "research",
+    "manual"
    ],
    "verification": {
     "status": "verified",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "موصوف بأنه «Active» على صفحة Flat6Labs للمغرب منذ 24 حزيران 2026. يموّله قطاع الانتقال الرقمي وتديره Tamwilcom."
   },
   {
    "id": "orange-corners-morocco",
@@ -4588,7 +4608,7 @@
    "deadline": "دورات موسمية",
    "url": "https://www.orangecorners.com/country/morocco/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4614,7 +4634,7 @@
    "deadline": "دورات موسمية",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -4641,7 +4661,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.technopark.ma/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4667,7 +4687,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.mnf.ma/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4693,7 +4713,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.orangedigitalcenters.com/country/MA/home",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4719,7 +4739,7 @@
    "deadline": "دورات سنوية",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -4747,7 +4767,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://hadinarimtic.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4773,7 +4793,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/mauritania",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4800,7 +4820,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://irisehub.so/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4826,7 +4846,7 @@
    "deadline": "مفتوح على مدار العام الدراسي",
    "url": "https://ilab.simad.edu.so/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4852,7 +4872,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/somalia",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4878,7 +4898,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://harhub.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4904,7 +4924,7 @@
    "deadline": "المشروع أغسطس 2026–ديسمبر 2027؛ موعد الدعوة الوطنية غير معروف",
    "url": "https://igad.int/national-call-for-applications-in-the-sudan/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4930,7 +4950,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/djibouti",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -4956,7 +4976,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -4984,7 +5004,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": null,
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5010,7 +5030,7 @@
    "deadline": "حسب الدعوات المعلنة",
    "url": "https://www.undp.org/comoros",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5037,8 +5057,7 @@
    "deadline": "التقديم مستمر عبر I-941؛ لا يوجد موعد دفعة",
    "url": "https://www.uscis.gov/working-in-the-united-states/international-entrepreneur-rule",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5064,8 +5083,7 @@
    "deadline": "التقديم مستمر؛ لا يوجد موعد إغلاق",
    "url": "https://www.nvidia.com/en-us/startups/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5091,8 +5109,7 @@
    "deadline": "دفعات 2027؛ المواعيد التفصيلية حسب صفحة التقديم",
    "url": "https://www.ycombinator.com/apply/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5118,8 +5135,7 @@
    "deadline": "مواعيد متعددة في 2027؛ راجع صفحة الفصول المتاحة",
    "url": "https://fi.co/enrolling",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5146,7 +5162,7 @@
    "deadline": "سنوي (يفتح التقديم في الربيع والصيف 2026 و2027)",
    "url": "https://www.cartierwomensinitiative.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5172,7 +5188,7 @@
    "deadline": "الدفعة 30 نوفمبر 2026 – 9 أبريل 2027؛ موعد إغلاق التقديم غير واضح في الصفحة",
    "url": "https://500.co/founders/flagship",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5198,7 +5214,7 @@
    "deadline": "الموعد النهائي 2 مارس 2027؛ البداية 17 مارس 2027",
    "url": "https://fi.co/program/silicon_valley",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5224,7 +5240,7 @@
    "deadline": "آخر موعد 18 نوفمبر 2026 (انتهى)؛ بداية البرنامج 8 مارس 2027",
    "url": "https://www.techstars.com/accelerators/anywhere",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5250,7 +5266,7 @@
    "deadline": "مفتوح على مدار العام لدفعات 2026 و2027",
    "url": "https://500.co/accelerators/flagship",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5276,7 +5292,7 @@
    "deadline": "دورات مستمرة مرتين سنوياً (2026-2027)",
    "url": "https://www.alchemistaccelerator.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5302,7 +5318,7 @@
    "deadline": "دورات موسمية مرتين سنوياً (ربيع وخريف 2026/2027)",
    "url": "https://www.plugandplaytechcenter.com/startups",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5328,7 +5344,7 @@
    "deadline": "دورتان سنوياً (الربيع والخريف - 2026 و2027)",
    "url": "https://skydeck.berkeley.edu/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5355,7 +5371,7 @@
    "deadline": "سنوي (التقديم في الربيع والصيف 2026/2027)",
    "url": "https://techcrunch.com/startup-battlefield/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5381,7 +5397,7 @@
    "deadline": "مفتوح على مدار العام حسب مواعيد كل مدينة (2026-2027)",
    "url": "https://www.techstars.com/accelerators",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5408,7 +5424,7 @@
    "deadline": "دورات سنوية في الربيع والصيف (2026-2027)",
    "url": "https://masschallenge.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5436,7 +5452,7 @@
    "deadline": "دورات مرتين سنوياً (2026 و2027)",
    "url": "https://startupchile.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5462,7 +5478,7 @@
    "deadline": "قبول متجدد في بعض المواقع؛ مواعيد 2027 تختلف حسب المدينة",
    "url": "https://www.antler.co/cohort-start-dates",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5488,7 +5504,7 @@
    "deadline": "مفتوح على مدار العام في 2026 و2027",
    "url": "https://dmz.torontomu.ca/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5514,7 +5530,7 @@
    "deadline": "مفتوح على مدار العام في 2026 و2027",
    "url": "https://spring.is/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5541,7 +5557,7 @@
    "deadline": "سنوي (التقديم في الربيع والصيف 2026/2027)",
    "url": "https://creativedestructionlab.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5557,25 +5573,26 @@
    "city": "أونلاين",
    "type": "منحة / أرصدة تقنية",
    "open_to_non_residents": "conditional",
-   "eligibility": "نعم بشروط: شركة ناشئة خاصة، عمرها أقل من 10 سنوات، وضمن البلدان/المتطلبات المدعومة؛ بعض المستويات تتطلب جهة شريكة",
+   "eligibility": "شركة قبل جولة Series B، عمرها أقل من 10 سنوات، ولها حساب AWS بخطة مدفوعة",
    "relocation": "لا",
-   "support": "أرصدة AWS غير النقدية: حتى 5,000 دولار للمستوى الذاتي وحتى 200,000 دولار عبر مزود معتمد، وفق الأهلية",
+   "support": "رصيد AWS: حتى 5,000 دولار للمؤسسين الممولين ذاتياً (يبدأ بألف دولار)، وحتى 200,000 دولار عبر مسرّعة أو مستثمر شريك (Activate Provider)",
    "support_kinds": [
     "credits",
     "grant"
    ],
-   "stage": "من التأسيس إلى ما قبل Series B حسب المستوى",
+   "stage": "من مرحلة الفكرة إلى ما قبل Series B، حسب المستوى",
    "deadline": "التقديم مستمر؛ لا يوجد موعد إغلاق عام",
    "url": "https://aws.amazon.com/startups/credits/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "multi_source",
-    "checked_at": null
+    "status": "verified",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "للمستوى الأعلى تحتاج رمز Org ID من مسرّعة أو مستثمر من شبكة Activate Providers. الرد خلال 5 إلى 10 أيام عمل.",
+   "application_status": "rolling"
   },
   {
    "id": "microsoft-for-startups",
@@ -5587,7 +5604,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم بشروط: شركة خاصة وربحية تطور منتجاً برمجياً، في بلد مدعوم، وتستوفي شروط المرحلة والتمويل",
    "relocation": "لا",
-   "support": "أرصدة Azure ومزايا تقنية؛ قد تصل الأرصدة إلى 150,000 دولار عبر شبكة المستثمرين المؤهلين؛ ليست منحة نقدية",
+   "support": "رصيد Azure يصل إلى 150 ألف دولار، مع أدوات ودعم تقني وطريق للبيع عبر Microsoft Marketplace",
    "support_kinds": [
     "credits",
     "grant"
@@ -5596,13 +5613,15 @@
    "deadline": "التقديم مستمر؛ مراجعة الطلب عادة خلال أيام عمل",
    "url": "https://www.microsoft.com/en-us/startups",
    "sources": [
-    "ChatGPT"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "verified",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "يبدأ الرصيد بمبلغ صغير ويزيد مع نمو الاستخدام. ليست منحة نقدية.",
+   "application_status": "rolling"
   },
   {
    "id": "quebec-entrepreneur-program-stream-1",
@@ -5623,7 +5642,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.quebec.ca/en/immigration/permanent/immigrate-business/entrepreneurs/entrepreneur-program-innovative-business",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -5651,7 +5670,7 @@
    "deadline": "مفتوح على مدار العام (مع سقوف سنوية لكل جهة داعمة في 2026/2027)",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5677,7 +5696,7 @@
    "deadline": "مواعيد 2027 لم تُعلن بعد؛ التسجيل للاهتمام متاح",
    "url": "https://startup.google.com/programs/accelerator/canada/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5705,7 +5724,7 @@
    "deadline": "آخر موعد 16 نوفمبر 2026؛ البرنامج من فبراير إلى يونيو 2027",
    "url": "https://masschallenge.org/2026-2027-challenge-cycle/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5732,8 +5751,7 @@
    "deadline": "التقديم مستمر؛ لا يوجد موعد دفعة",
    "url": "https://www.gov.uk/innovator-founder-visa",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5759,8 +5777,7 @@
    "deadline": "آخر موعد 18 نوفمبر 2026 (انتهى)؛ بداية البرنامج 8 مارس 2027",
    "url": "https://www.techstars.com/accelerators/london",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5786,8 +5803,7 @@
    "deadline": "التقديم مستمر؛ لا يوجد موعد دفعة",
    "url": "https://welcome.businessfrance.fr/en/setting-up-a-business/recruiting-international-talent/visas-and-residence-permits/status-of-foreign-company-directors/french-tech-visa-for-founders/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5813,8 +5829,7 @@
    "deadline": "التقديم مستمر عبر IND؛ لا يوجد موعد دفعة",
    "url": "https://ind.nl/en/residence-permits/work/start-up",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -5840,7 +5855,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://apx.vc/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5866,7 +5881,7 @@
    "deadline": "دورات مرتين سنوياً (2026 و2027)",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -5894,7 +5909,7 @@
    "deadline": "دورتان سنوياً (مارس وسبتمبر 2026/2027)",
    "url": "https://www.spinlab.co/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5920,7 +5935,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://demium.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5947,7 +5962,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.exteriores.gob.es/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -5974,7 +5989,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://startupdenmark.info/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6000,7 +6015,7 @@
    "deadline": "10 يناير 2027",
    "url": "https://apply.joinef.com/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6026,7 +6041,7 @@
    "deadline": "دورات موسمية مرتين سنوياً (2026 و2027)",
    "url": "https://www.joinef.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6052,7 +6067,7 @@
    "deadline": "مفتوح حسب التحديات المعلنة",
    "url": "https://www.wayra.uk/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6079,7 +6094,7 @@
    "deadline": "سنوي (التقديم في الربيع 2026 و2027)",
    "url": "https://masschallenge.org/programs-switzerland/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6105,7 +6120,7 @@
    "deadline": "دفعتان سنوياً؛ دفعة يناير–أبريل 2027، والتقديم عبر توصية",
    "url": "https://stationf.co/news/get-into-f-ai",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6131,7 +6146,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://stationf.co/programs",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -6159,7 +6174,7 @@
    "deadline": "دورات سنوية",
    "url": "https://stationf.co/programs",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -6187,7 +6202,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.businessfinland.fi/en/do-business-with-finland/startup-in-finland/startup-permit",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6214,7 +6229,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://startuplatvia.eu/startup-visa",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -6241,7 +6256,7 @@
    "deadline": "دورات سنوية حسب القطاع (2026 و2027)",
    "url": "https://rockstart.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6267,7 +6282,7 @@
    "deadline": "دورات موسمية في 2026 و2027",
    "url": "https://www.startupbootcamp.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6294,8 +6309,7 @@
    "deadline": "التقديم مستمر عبر السفارة/سلطات الأجانب",
    "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/self-employment",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -6321,8 +6335,7 @@
    "deadline": "التقديم مستمر؛ تقييم لجنة الشركات الناشئة خلال 10 أيام عمل",
    "url": "https://startupestonia.ee/startup-visa/foreign-founder/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -6349,8 +6362,7 @@
    "deadline": "التقديم الإلكتروني مستمر؛ تقييم الطلبات كل ثلاثة أشهر",
    "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-options-for-working-in-ireland/coming-to-work-for-more-than-90-days/start-up-entrepreneur-programme-step/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -6376,8 +6388,7 @@
    "deadline": "استقبال الفرص عبر عملية تواصل مستمرة؛ لا يوجد موعد دفعة معلن",
    "url": "https://seedcamp.com/",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -6404,7 +6415,7 @@
    "deadline": "15 يناير 2027",
    "url": "https://startup.google.com/programs/accelerator/sovereign-ai/europe-israel/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6430,7 +6441,7 @@
    "deadline": "التقديم مستمر؛ لا يوجد موعد دفعة",
    "url": "https://ciudadaniaexterior.inclusion.gob.es/en/web/unidadgrandesempresas/emprendedores",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6456,7 +6467,7 @@
    "deadline": "دورات سنوية في 2026 و2027",
    "url": "https://www.ndrc.ie/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6483,7 +6494,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://italiastartupvisa.mise.gov.it/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6510,7 +6521,7 @@
    "deadline": "التقديم الإلكتروني مستمر؛ لا يوجد موعد دفعة",
    "url": "https://www.iapmei.pt/pt/paginas/startup-visa-en/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6537,7 +6548,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.iapmei.pt/Produtos-e-Servicos/Empreendedorismo-e-Inovacao/Empreendedorismo/StartUP-Visa.aspx",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -6566,7 +6577,7 @@
    "deadline": "سنوي (2026 و2027)",
    "url": "https://viennabusinessagency.at/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6592,7 +6603,7 @@
    "deadline": "31 يناير 2027",
    "url": "https://sbcgeorgia.com/programs/dare-to-build",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6618,7 +6629,7 @@
    "deadline": "23 مايو 2027",
    "url": "https://sbcgeorgia.com/programs/dare-to-grow",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6645,7 +6656,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://startupvisalithuania.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6671,7 +6682,7 @@
    "deadline": "مواعيد 2027: 20 يناير، 17 مارس، 1 سبتمبر، 4 نوفمبر",
    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6697,7 +6708,7 @@
    "deadline": "11 ديسمبر 2026 للدفعة الثانية؛ الموعد قريب وقد يتغير",
    "url": "https://www.plugandplaytechcenter.com/innovation-services/our-programs/georgia-accelerator",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6724,7 +6735,7 @@
    "deadline": "مفتوح شهرياً على مدار العام",
    "url": "https://www.venturekick.ch/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6750,8 +6761,7 @@
    "deadline": "التقديم مستمر؛ لا يوجد موعد دفعة",
    "url": "https://www.mdec.my/programmes/mtep",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -6778,7 +6788,7 @@
    "deadline": "مفتوح على مدار العام (بنظام الدعوة EOI)",
    "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/visas-for-innovation/national-innovation-visa",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -6805,7 +6815,7 @@
    "deadline": "14 ديسمبر 2026",
    "url": "https://apply.joinef.com/app/winter-27-ai-infra-bangalore/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6831,7 +6841,7 @@
    "deadline": "4 يناير 2027",
    "url": "https://apply.joinef.com/app/bangalore-winter/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6858,7 +6868,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.jetro.go.jp/en/invest/setting_up/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6885,7 +6895,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://shibuya-startup-support.jp/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6911,7 +6921,7 @@
    "deadline": "دورتان سنوياً (مارس وأغسطس 2026/2027)",
    "url": "https://appworks.tw/accelerator/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6937,7 +6947,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.startupterrace.tw/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6964,7 +6974,7 @@
    "deadline": "دورات نصف سنوية (2026 و2027)",
    "url": "https://loncagirisim.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -6991,7 +7001,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.invest.gov.tr/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7017,7 +7027,7 @@
    "deadline": "سنوي (2026 و2027)",
    "url": "https://startupistanbul.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7043,7 +7053,7 @@
    "deadline": "دورتان سنوياً (2026 و2027)",
    "url": "https://workup.ist/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7069,7 +7079,7 @@
    "deadline": "التقديم على أساس متجدد؛ دفعة 5 أكتوبر 2026 معلنة، والدفعة التالية غير محددة بدقة",
    "url": "https://www.antler.co/location/singapore",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7095,7 +7105,7 @@
    "deadline": "التقديم/التواصل مستمر؛ لا يوجد موعد إغلاق منشور",
    "url": "https://www.edb.gov.sg/en/global-founder-programme.html",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7121,7 +7131,7 @@
    "deadline": "دورات مستمرة في 2026 و2027",
    "url": "https://www.antler.co/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7148,7 +7158,7 @@
    "deadline": "سنوي (التقديم في الربيع والصيف 2026/2027)",
    "url": "https://slingshot.agorize.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7175,7 +7185,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.startmeup.hk/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7201,7 +7211,7 @@
    "deadline": "التقديم عبر الجهات المحلية المعتمدة؛ المواعيد تختلف حسب المدينة",
    "url": "https://www.moj.go.jp/isa/applications/resources/03_00070.html",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7228,7 +7238,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.meti.go.jp/english/policy/economy/startup/index.html",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7255,7 +7265,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.boca.gov.tw/cp-166-282-15133-2.html",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7282,7 +7292,7 @@
    "deadline": "مفتوح على مدار العام (والنهائيات في نهاية كل سنة)",
    "url": "https://itucekirdek.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7309,7 +7319,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.mom.gov.sg/passes-and-permits/entrepass",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7335,7 +7345,7 @@
    "deadline": "دورات سنوية",
    "url": "https://innovationlabs.sunway.edu.my/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7361,7 +7371,7 @@
    "deadline": "دورات سنوية",
    "url": "https://www.nexea.co/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7388,7 +7398,7 @@
    "deadline": "3 دورات سنوياً (أبريل، أغسطس، ديسمبر 2026/2027)",
    "url": "https://www.cyberport.hk/en/about_cyberport/cyberport_youth/cyberport_incubation_programme",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7414,7 +7424,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.hkstp.org/programmes/incubation",
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -7441,7 +7451,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.norrsken.org/eastafrica",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7468,7 +7478,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://ihub.co.ke/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7495,8 +7505,7 @@
    "deadline": "تقديم 2026 انتهى؛ البرنامج يمتد من يوليو 2026 إلى أبريل 2027",
    "url": "https://ksgc.global/grand-challenge",
    "sources": [
-    "ChatGPT",
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "multi_source",
@@ -7523,7 +7532,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://www.edbmauritius.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7549,7 +7558,7 @@
    "deadline": "تسجيل الاهتمام/الطلبات المبكرة مفتوح؛ الموعد النهائي غير معروف",
    "url": "https://accelerator-programme.afreximbank.com/",
    "sources": [
-    "ChatGPT"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7575,7 +7584,7 @@
    "deadline": "دورات سنوية",
    "url": "https://www.grindstonexl.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7602,7 +7611,7 @@
    "deadline": "سنوي (يفتح التقديم في الربيع والصيف 2026 و2027)",
    "url": "https://africabusinessheroes.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7629,7 +7638,7 @@
    "deadline": "مفتوح على مدار العام",
    "url": "https://digital-africa.co/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7656,7 +7665,7 @@
    "deadline": "سنوي (يفتح التقديم في النصف الثاني من كل عام 2026 و2027)",
    "url": "https://anzishaprize.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7682,7 +7691,7 @@
    "deadline": "سنوي (يفتح التقديم عادةً في يناير من كل عام 2026 و2027)",
    "url": "https://www.tonyelumelufoundation.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7708,7 +7717,7 @@
    "deadline": "سنوي (2026 و2027)",
    "url": "https://meltwater.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7736,7 +7745,7 @@
    "deadline": "مفتوح على مدار العام في 2026 و2027",
    "url": "https://stripe.com/atlas",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7752,9 +7761,9 @@
    "city": "أونلاين",
    "type": "منحة ودعم تقني",
    "open_to_non_residents": "yes",
-   "eligibility": "نعم من أي دولة (تُستثنى الدول الخاضعة لعقوبات أمريكية شاملة)",
+   "eligibility": "للمستوى الأعلى: شركات بتمويل من Pre-Seed إلى Series A، عمرها 3 إلى 5 سنوات على الأكثر. ولمن ليس لديه تمويل: وصول فوري إلى AI Studio لبناء الـMVP",
    "relocation": "لا",
-   "support": "دون حصة (رصيد Google Cloud يصل إلى 200,000 دولار وتصل إلى 350,000 دولار لشركات الذكاء الاصطناعي)",
+   "support": "رصيد Google Cloud يصل إلى 350 ألف دولار على سنتين، وسنة مجانية من Google Workspace Business Plus",
    "support_kinds": [
     "credits",
     "equity_free",
@@ -7764,13 +7773,15 @@
    "deadline": "مفتوح على مدار العام في 2026 و2027",
    "url": "https://cloud.google.com/startup",
    "sources": [
-    "Gemini"
+    "research",
+    "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "verified",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "دون حصة.",
+   "application_status": "rolling"
   },
   {
    "id": "visa-everywhere-initiative",
@@ -7791,7 +7802,7 @@
    "deadline": "سنوي (التقديم في الربيع والصيف 2026 و2027)",
    "url": null,
    "sources": [
-    "Gemini",
+    "research",
     "manual"
    ],
    "verification": {
@@ -7818,7 +7829,7 @@
    "deadline": "مفتوح شهرياً على مدار العام",
    "url": "https://pioneer.app/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7845,7 +7856,7 @@
    "deadline": "سنوي (يفتح التقديم في الخريف والشتاء لكل عام دراسي 2026/2027)",
    "url": "https://www.hultprize.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7872,34 +7883,7 @@
    "deadline": "سنوي (يفتح التقديم في الربيع والصيف 2026 و2027)",
    "url": "https://www.entrepreneurshipworldcup.com/",
    "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
-   "id": "microsoft-for-startups-founders-hub",
-   "name": "مايكروسوفت فاوندرز هاب (Microsoft for Startups Founders Hub)",
-   "scope": "international",
-   "country": "أونلاين (Global Online)",
-   "city": "أونلاين",
-   "type": "حاضنة ودعم تقني",
-   "open_to_non_residents": "yes",
-   "eligibility": "نعم من أي دولة (تُستثنى الدول الخاضعة لعقوبات أمريكية شاملة مثل سوريا)",
-   "relocation": "لا",
-   "support": "دون حصة (رصيد سحابي Azure يصل إلى 150,000 دولار + أدوات OpenAI وGitHub مجانية)",
-   "support_kinds": [
-    "credits",
-    "equity_free"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP / نمو",
-   "deadline": "مفتوح على مدار العام في 2026 و2027",
-   "url": "https://www.microsoft.com/en-us/startups",
-   "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7925,7 +7909,7 @@
    "deadline": "دورات موسمية في 2026 و2027",
    "url": "https://orangefab.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7952,7 +7936,7 @@
    "deadline": "سنوي (التصفيات في الخريف والشتاء 2026/2027)",
    "url": "https://gsea.org/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -7979,7 +7963,7 @@
    "deadline": "سنوي (التقديم في الربيع 2026 و2027)",
    "url": "https://www.cbnet.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -8005,7 +7989,7 @@
    "deadline": "سنوي (يفتح الترشيح والتقديم في الربيع والصيف 2026 و2027)",
    "url": "https://www.norrsken.org/impact100",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -8031,7 +8015,7 @@
    "deadline": "سنوي (2026 و2027)",
    "url": "https://www.seedstars.com/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -8058,7 +8042,7 @@
    "deadline": "سنوي (2026 و2027)",
    "url": "https://www.livewire.shell/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
@@ -8085,13 +8069,70 @@
    "deadline": "سنوي (يفتح التقديم في الربيع من كل عام 2026 و2027)",
    "url": "https://startup.google.com/programs/accelerator/africa/",
    "sources": [
-    "Gemini"
+    "research"
    ],
    "verification": {
     "status": "unverified",
     "checked_at": null
    },
    "notes": null
+  },
+  {
+   "id": "entrepreneurship-world-cup-jordan-qrce",
+   "name": "كأس العالم للريادة – الأردن (Entrepreneurship World Cup Jordan)",
+   "scope": "arab",
+   "country": "الأردن",
+   "city": "عمّان",
+   "type": "مسابقة",
+   "open_to_non_residents": "no",
+   "eligibility": "روّاد الأعمال والشركات في الأردن، من مرحلة الفكرة حتى النمو",
+   "relocation": "لا، التصفيات الوطنية في عمّان",
+   "support": "مسابقة عرض مشاريع؛ الفائزون في التصفيات الوطنية يتأهلون للمسابقة العالمية التي تبلغ جوائزها مليون دولار. التقديم مجاني",
+   "support_kinds": [
+    "grant",
+    "equity_free"
+   ],
+   "stage": "فكرة / نموذج أولي / عملاء أوائل / نمو",
+   "deadline": "التقديم مفتوح طوال السنة",
+   "url": "https://qrce.org/en/programs/awareness-recognition/entrepreneurship-world-cup",
+   "sources": [
+    "manual"
+   ],
+   "verification": {
+    "status": "verified",
+    "checked_at": "2026-12-10"
+   },
+   "notes": "يديرها مركز الملكة رانيا للريادة بالشراكة مع GEN ومؤسسة مسك وزين.",
+   "application_status": "rolling"
+  },
+  {
+   "id": "microsoft-imagine-cup-2027",
+   "name": "Microsoft Imagine Cup 2027",
+   "scope": "international",
+   "country": "عالمي",
+   "city": null,
+   "type": "مسابقة",
+   "open_to_non_residents": "conditional",
+   "eligibility": "شركات ناشئة مسجّلة قانونياً تأسست في 2 تشرين الثاني 2024 أو بعده، تبني منتجاً برمجياً، بفريق حتى أربعة أشخاص. لم تعد للطلاب فقط. بعض الدول مستثناة بسبب العقوبات الأمريكية",
+   "relocation": "لا، والنهائي العالمي في أيار أو حزيران 2027",
+   "support": "جوائز نقدية دون حصة: 250 ألف دولار ومليون دولار رصيد Azure للمركز الأول، و50 ألف دولار للثاني، و25 ألف دولار للثالث ولأفضل شركة طلابية",
+   "support_kinds": [
+    "grant",
+    "credits",
+    "equity_free"
+   ],
+   "stage": "مرحلة مبكرة",
+   "deadline": "الموعد النهائي بين كانون الثاني وآذار 2027 بحسب مصادر مختلفة؛ تأكد من الموقع الرسمي",
+   "url": "https://imaginecup.microsoft.com/",
+   "sources": [
+    "research"
+   ],
+   "verification": {
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
+   },
+   "notes": "الموقع الرسمي حجب الفحص الآلي، والمعلومات من صفحة الأسئلة الشائعة ومن مواقع إعلانات الفرص. يُشترط استخدام عدة خدمات من Azure قبل الموعد.",
+   "application_status": "open"
   }
  ]
 }
