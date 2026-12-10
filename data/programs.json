@@ -974,8 +974,8 @@
     "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "link_dead",
+    "checked_at": "2026-12-10"
    },
    "notes": null
   },
@@ -3672,7 +3672,7 @@
     "manual"
    ],
    "verification": {
-    "status": "verified",
+    "status": "link_dead",
     "checked_at": "2026-12-10"
    },
    "notes": null
@@ -6186,7 +6186,7 @@
     "manual"
    ],
    "verification": {
-    "status": "needs_review",
+    "status": "link_dead",
     "checked_at": "2026-12-10"
    },
    "notes": "صفحة الأسئلة الشائعة بستيشن إف بتقول إنه Founders Program 2.0 موقوف حالياً (currently on pause). تأكد قبل التقديم."
