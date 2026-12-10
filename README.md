@@ -1,74 +1,75 @@
 # الخِرِّيت · Khirreet
 
-> **الخِرِّيت:** الدليل الماهر اللي بيعرف الطرق الخفية بالصحراء. ورد بقصة الهجرة: "هادياً خِرِّيتاً".
+> **الخِرِّيت:** الدليل الماهر بالطرق. ورد في حديث الهجرة: «واستأجر رسول الله ﷺ وأبو بكر رجلاً من بني الدِّيل هادياً خِرِّيتاً».
 
-**الخِرِّيت بيدلّك على برامج دعم مشروعك**، من حاضنات ومسرّعات ومنح وصناديق ومسابقات وفيز رواد أعمال، بالدول العربية والعالم. وبيكون صادق معك بالشي اللي ما بيناسبك وليش. بعدها بيساعدك تفحص الشروط وتجهّز طلبك.
+الخِرِّيت إضافة لـClaude تدلّ روّاد الأعمال على برامج دعم المشاريع الناشئة في الدول العربية وخارجها: الحاضنات والمسرّعات والمنح والصناديق والمسابقات وتأشيرات روّاد الأعمال. ويبيّن للمستخدم أيضاً البرامج التي لا تناسبه وسبب ذلك. ثم يساعده في فحص الشروط وتجهيز طلب التقديم.
 
 [English below](#english)
 
 ---
 
-## شو بيعمل
+## ماذا يفعل
 
-| السكل | لما تحكي | بيعمل |
+| المهارة | مثال على الطلب | ما تقوم به |
 |---|---|---|
-| **find-programs** | "وين أقدّم مشروعي؟" | بيسألك عن مشروعك، وبيطابقه مع أكتر من 300 برنامج، وبيقسمهم: 🟢 قدّم هلّق · 🟡 بعد خطوة · ⚪ بدها تحقق · 🔴 مش إلك، وليش |
-| **check-eligibility** | "هل أنا مؤهل لـ...؟" | بيفحص الشروط شرط شرط من المصدر الرسمي (✓ △ ✗ ?)، وبيعطيك قائمة الوثائق والموعد |
-| **prepare-application** | "ساعدني أكتب الطلب" | بيكتب أجوبة النموذج حسب معايير البرنامج، والعرض التقديمي، والصفحة الواحدة، وخطة العمل، وبيحضّرك للمقابلة |
+| **find-programs** | «أين أقدّم مشروعي؟» | تسأل عن المشروع، وتطابقه مع أكثر من 300 برنامج، ثم تقسّم النتائج إلى: 🟢 قدّم الآن · 🟡 بعد خطوة · ⚪ تحتاج تحققاً · 🔴 لا تناسبك، مع ذكر السبب |
+| **check-eligibility** | «هل أنا مؤهل لهذا البرنامج؟» | تفحص الشروط شرطاً شرطاً من المصدر الرسمي (✓ △ ✗ ?)، وتعطي قائمة الوثائق المطلوبة والموعد |
+| **prepare-application** | «ساعدني في كتابة الطلب» | تكتب إجابات نموذج التقديم وفق معايير البرنامج، وتجهّز العرض التقديمي والصفحة الواحدة وخطة العمل، وتدرّب على المقابلة |
 
-**وكل أسبوع**، GitHub Actions بيفحص صفحات البرامج، وبيفتح Issue فيه شو تغيّر: صفحات جديدة، ومواعيد، وروابط ماتت.
+وتتكلم المهارات مع المستخدم بلهجته، سواء كتب بالعامية أو بالفصحى أو بالإنجليزية.
 
-## التركيب
+### الفحص الأسبوعي
 
-### Claude Code
+كل يوم أحد يفتح GitHub Actions صفحات البرامج، ويقارنها بالأسبوع السابق، ثم يفتح Issue بما تغيّر: صفحات جديدة، ومواعيد ظهرت، وروابط توقفت.
+
+## التثبيت
+
+**في Claude Code:**
 
 ```
 /plugin marketplace add alhareth/khirreet
 /plugin install khirreet@khirreet
 ```
 
-### Claude (الموقع أو التطبيق)
+**في تطبيق Claude أو موقعه:** نزّل مجلد المهارة التي تريدها من `skills/` (مثل `skills/find-programs`)، واضغطه بصيغة zip، ثم ارفعه من Settings ← Capabilities ← Skills.
 
-نزّل مجلد السكل اللي بدك ياه من `skills/` (مثلاً `skills/find-programs`)، واضغطه zip، وارفعه من Settings ← Capabilities ← Skills.
-
-### أي أداة بتدعم Agent Skills
-
-انسخ مجلدات `skills/` لمجلد السكلات بأداتك.
+**في أي أداة تدعم Agent Skills:** انسخ مجلدات `skills/` إلى مجلد المهارات في الأداة.
 
 ## جرّبه
 
 ```
-بدي أقدّم مشروعي على حاضنة. أنا بالأردن، والمشروع تطبيق للمزارعين، وعندي نسخة أولية شغالة.
+أريد التقديم بمشروعي على حاضنة. أنا في الأردن، والمشروع تطبيق للمزارعين، ولديّ نسخة أولية تعمل.
 ```
 
 ## حالة البيانات
 
 | | العدد |
 |---|---|
-| البرامج | 307 (192 عربي، 115 دولي) |
-| 🟢 متحقق منه | 23 |
-| 🟡 من مصدرين | 34 |
-| 🔍 بدها مراجعة | 19 |
-| ⚪ غير متحقق منه | 231 |
+| البرامج | 304 (189 عربياً، و115 دولياً) |
+| 🟢 متحقق منها | 22 |
+| 🟡 وردت في مصدرين | 34 |
+| 🔍 تحتاج مراجعة | 21 |
+| ⚪ لم يُتحقق منها | 227 |
 
-البيانات بـ [`data/programs.json`](data/programs.json)، وشكلها بـ [`data/schema.json`](data/schema.json).
-**أغلب البرامج لسا غير متحقق منها.** جمعناها من بحث آلي، وبنتحقق منها شوي شوي. لهيك السكل بيطلب من Claude يفتح الصفحة الرسمية قبل ما ينصح بأي برنامج.
+البيانات في [`data/programs.json`](data/programs.json)، وبنيتها في [`data/schema.json`](data/schema.json).
+
+جُمعت أغلب البرامج ببحث آلي، ونتحقق منها تدريجياً. لذلك تطلب المهارات من Claude أن يفتح الصفحة الرسمية لأي برنامج قبل أن يرشّحه.
 
 ## القروض
 
-القائمة ما فيها قروض. أي برنامج دعمه قرض بيضل برّا لحد ما نتأكد من نوعه (بفايدة، أو قرض حسن، أو تمويل إسلامي) وصاحب المشروع يقرر فيه.
+لا تضم القائمة أي قرض. يبقى كل برنامج يقدّم قرضاً خارج القائمة حتى يُعرف نوع القرض (بفائدة، أو قرض حسن، أو تمويل إسلامي) ويقرر صاحب المشروع فيه.
 
-## ⚠️ تنبيه
+## تنبيه
 
-الخِرِّيت أداة مساعدة، مش جهة رسمية. ما بنضمن القبول، ولازم تتأكد من كل معلومة من المصدر الرسمي. ومش استشارة مالية أو قانونية. التفاصيل بـ [NOTICE.md](NOTICE.md).
+الخِرِّيت أداة مساعدة، وليس جهة رسمية. لا يضمن القبول في أي برنامج، ولا يغني عن التأكد من كل معلومة في مصدرها الرسمي، ولا يقدّم استشارة مالية أو قانونية. التفاصيل في [NOTICE.md](NOTICE.md).
 
-## ساهم
+## المساهمة
 
-لقيت معلومة غلط؟ أو برنامج مش موجود؟ افتح Issue، أو شوف [CONTRIBUTING.md](CONTRIBUTING.md).
+إذا وجدت معلومة خاطئة أو برنامجاً ناقصاً، افتح Issue أو اقرأ [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## كيف مبني
+## البنية
 
-شوف [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). الفكرة مأخوذة من أحسن ما شفناه بمشاريع شبيهة بكوريا (ir-search) واليابان (saita-kun وsubsidy-agent-skills) وألمانيا (Fördermittelkompass) وأمريكا (legends-grant)، وعدّلناها على وضعنا بالبلاد العربية.
+الشرح الكامل في [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). استفدنا من مشاريع مشابهة في كوريا (ir-search) واليابان (saita-kun وsubsidy-agent-skills) وألمانيا (Fördermittelkompass) والولايات المتحدة (legends-grant)، وعدّلنا ما أخذناه ليناسب البلاد العربية.
 
 ---
 
@@ -78,11 +79,11 @@
 
 Khirreet (Arabic *al-khirrīt*, the desert guide who knows the hidden routes) helps founders in the Arab world find incubators, accelerators, grants, funds, competitions and founder visas, at home and abroad. It checks eligibility against each program's official page and helps write the application without inventing numbers.
 
-The plugin has three skills. `find-programs` matches a project against the program list and sorts the results into apply now, apply after one step, needs checking, and not a fit, with the reason for each. `check-eligibility` goes through one program's criteria and quotes the official source for each. `prepare-application` drafts form answers around the program's own criteria, plus a pitch deck outline, a one-pager and interview prep.
+The plugin has three skills. `find-programs` matches a project against the program list and sorts the results into apply now, apply after one step, needs checking, and not a fit, with the reason for each. `check-eligibility` goes through one program's criteria and quotes the official source for each. `prepare-application` drafts form answers around the program's own criteria, plus a pitch deck outline, a one-pager and interview prep. The skills reply in whatever dialect or language the user writes in.
 
 Every Sunday a GitHub Actions job fetches each program page, compares it with the previous week and opens an issue listing changed pages, new dates and dead links. A page that fails to load once is not treated as closed; it is reported only after two failed weeks.
 
-`data/programs.json` lists 307 programs. 23 are verified, 34 appeared in two independent sources, 19 need a second look, and 231 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
+`data/programs.json` lists 304 programs. 22 are verified, 34 appeared in two independent sources, 21 need a second look, and 227 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
 
 Install in Claude Code with `/plugin marketplace add alhareth/khirreet`, then `/plugin install khirreet@khirreet`.
 

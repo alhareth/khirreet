@@ -36,4 +36,5 @@ def test_every_skill_has_frontmatter():
 
 def test_no_loan_programs():
     feed = load_feed()
-    assert not [p.id for p in feed.programs if "loan" in p.support_kinds]
+    assert not [p.id for p in feed.programs if "loan" in p.support_kinds
+                or any(w in (p.support or "").lower() for w in ("قرض", "قروض", "loan"))]

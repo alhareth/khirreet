@@ -23,7 +23,9 @@ def main() -> int:
         print(f"programs.json is invalid: {e}", file=sys.stderr)
         return 1
     ps = feed.programs
-    loans = [p.id for p in ps if "loan" in p.support_kinds]
+    loan_words = ("قرض", "قروض", "loan")
+    loans = [p.id for p in ps if "loan" in p.support_kinds
+             or any(w in (p.support or "").lower() for w in loan_words)]
     if loans:
         print("Loan programs are kept out of the list until the owner reviews them "
               "(see CONTRIBUTING.md):", ", ".join(loans), file=sys.stderr)

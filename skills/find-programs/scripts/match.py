@@ -46,16 +46,16 @@ NEEDS = {
     "credits": ["credits"],
 }
 SUPPORT_AR = {
-    "grant": "منحة/جائزة", "loan": "قرض", "equity": "استثمار مقابل نسبة",
-    "equity_free": "بدون نسبة", "visa": "فيزا/إقامة", "credits": "رصيد تقني",
-    "fee": "⚠️ برسوم", "unknown": "غير معروف",
+    "grant": "منحة/جائزة", "loan": "قرض", "equity": "استثمار مقابل حصة",
+    "equity_free": "دون حصة", "visa": "تأشيرة/إقامة", "credits": "رصيد تقني",
+    "fee": "⚠️ برسوم يدفعها المؤسس", "unknown": "غير معروف",
 }
 STATUS_AR = {
-    "verified": "🟢 متحقق منه", "multi_source": "🟡 مصدرين", "unverified": "⚪ غير متحقق",
-    "needs_review": "🟠 بده مراجعة", "link_dead": "⚫ الرابط ميت",
+    "verified": "🟢 متحقق منه", "multi_source": "🟡 ورد في مصدرين", "unverified": "⚪ غير متحقق منه",
+    "needs_review": "🟠 يحتاج مراجعة", "link_dead": "⚫ الرابط متوقف",
 }
-RELOCATE_YES = re.compile(r"^(نعم|لازم)|نعم[،,]| لازم تكون| مؤسس واحد|حضوري|relocat", re.I)
-PAST_DEADLINE = re.compile(r"سكّ?رت|انتهى|أغلقت|مسكّ?ر|closed|\(انتهى\)", re.I)
+RELOCATE_YES = re.compile(r"^(نعم|لازم|يلزم|يُشترط الوجود)|نعم[،,]| لازم تكون|يلزم الوجود| مؤسس واحد|حضوري|relocat", re.I)
+PAST_DEADLINE = re.compile(r"سكّ?رت|انتهى|أغلقت|أُغلق|مغلق|مسكّ?ر|closed|\(انتهى\)", re.I)
 
 
 def load_programs(path: Path | None) -> list[dict]:
@@ -80,34 +80,34 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
     regional = p["country"] == "إقليمي"
 
     if p["verification"]["status"] == "link_dead":
-        return "D", ["رابطه ميت حسب آخر فحص"]
+        return "D", ["رابطه متوقف بحسب آخر فحص"]
     if p["open_to_non_residents"] == "no" and not local:
-        return "D", ["للمواطنين أو المقيمين بـ" + p["country"] + " بس"]
+        return "D", ["للمواطنين أو المقيمين في " + p["country"] + " فقط"]
     if prof["equity"] == "no" and "equity" in kinds and not kinds & {"grant", "equity_free", "visa", "credits"}:
-        return "D", ["بياخد نسبة من شركتك، وإنت ما بدك"]
+        return "D", ["يأخذ حصة من شركتك، وأنت لا تريد ذلك"]
     if prof["needs"]:
         wanted = set().union(*(NEEDS.get(n, []) for n in prof["needs"]))
         if kinds - {"unknown", "fee"} and not kinds & wanted:
-            reasons.append("نوع الدعم ممكن ما يطابق احتياجك")
+            reasons.append("قد لا يطابق نوع الدعم احتياجك")
 
     group = "A"
     if p["open_to_non_residents"] in ("unclear",) and not local:
         group = "C"
-        reasons.append("مش واضح إذا بيقبل من برّا " + p["country"])
+        reasons.append("غير واضح إن كان يقبل متقدمين من خارج " + p["country"])
     if not local and not regional and p["open_to_non_residents"] == "conditional":
         group = max(group, "B")
-        reasons.append("بشروط: " + (p.get("eligibility") or "اقرأ الشروط"))
+        reasons.append("بشروط: " + (p.get("eligibility") or "راجع الشروط"))
     if prof["relocate"] == "no" and p.get("relocation") and RELOCATE_YES.search(p["relocation"]):
         group = max(group, "B")
-        reasons.append("بده انتقال أو حضور: " + p["relocation"])
+        reasons.append("يتطلب الانتقال أو الحضور: " + p["relocation"])
     if p.get("deadline") and PAST_DEADLINE.search(p["deadline"]):
         group = max(group, "B")
-        reasons.append("الدورة الماضية سكّرت، استنى الجاية")
+        reasons.append("أُغلقت الدورة السابقة، فانتظر الدورة القادمة")
     fit = stage_fits(p.get("stage"), prof["stage"])
     if fit is None and prof["stage"] and p.get("stage"):
         reasons.append("المرحلة المطلوبة: " + p["stage"])
     if "fee" in kinds:
-        reasons.append("⚠️ ممكن تدفع إنت رسوم")
+        reasons.append("⚠️ قد تدفع أنت رسوماً")
     if p["verification"]["status"] in ("unverified", "needs_review"):
         group = "C" if group == "A" else group
         reasons.append("المعلومات غير متحقق منها")
@@ -138,10 +138,10 @@ def run(args: argparse.Namespace) -> dict:
 
 
 TITLES = {
-    "A": "🟢 A · بتقدر تقدّم هلّق",
-    "B": "🟡 B · بتفتحلك بعد خطوة",
-    "C": "⚪ C · ممكن، بس بدها تحقق",
-    "D": "🔴 D · مش إلك، وليش",
+    "A": "🟢 A · يمكنك التقديم الآن",
+    "B": "🟡 B · متاح بعد خطوة",
+    "C": "⚪ C · محتمل، لكنه يحتاج تحققاً",
+    "D": "🔴 D · لا يناسبك، والسبب",
 }
 
 
@@ -161,7 +161,7 @@ def to_markdown(res: dict, top: int) -> str:
                 line += "\n  - " + "؛ ".join(r["why"])
             out.append(line)
         if len(rows) > top:
-            out.append(f"- … و{len(rows) - top} غيرهم")
+            out.append(f"- … و{len(rows) - top} برنامجاً آخر")
         out.append("")
     return "\n".join(out)
 

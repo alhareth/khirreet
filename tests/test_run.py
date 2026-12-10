@@ -38,5 +38,5 @@ def test_dry_run_end_to_end(monkeypatch, tmp_path):
 
     report, events = runmod.run(dry_run=True, fetcher=fetcher, today=date(2026, 12, 13))
     assert [e.kind for e in events] == ["baseline"]
-    assert "فحصنا **2** صفحة، وانفتحت **1** منها." in report
-    assert "تأكد دايماً من الموقع الرسمي" in report
+    assert "فُحصت **2** صفحة، وفُتحت منها **1**." in report
+    assert "تأكد دائماً من الموقع الرسمي" in report

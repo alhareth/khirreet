@@ -32,7 +32,7 @@ def test_nationals_only_abroad_is_excluded_with_reason():
 
 def test_equity_only_when_founder_refuses_equity():
     g, why = match.classify(prog(support_kinds=["equity"]), PROFILE)
-    assert g == "D" and "نسبة" in why[0]
+    assert g == "D" and "حصة" in why[0]
 
 
 def test_relocation_needed_is_after_a_step():

@@ -3345,48 +3345,6 @@
    "failure_streak": 0,
    "dead_streak": 0
   },
-  "rowad-bdb": {
-   "last": {
-    "program_id": "rowad-bdb",
-    "url": "https://www.bdb-bh.com/",
-    "fetched_at": "2026-12-10T16:06:04+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.bdb-bh.com/",
-    "content_hash": "2586576905f2f08b996de6d11acfa42779b6384d8ad4b8f9e145a8cc9bf1df0f",
-    "title": "Bahrain Development Bank",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": [
-      "23 Nov 2026"
-     ]
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "last_ok": {
-    "program_id": "rowad-bdb",
-    "url": "https://www.bdb-bh.com/",
-    "fetched_at": "2026-12-10T16:06:04+00:00",
-    "ok": true,
-    "http_status": 200,
-    "final_url": "https://www.bdb-bh.com/",
-    "content_hash": "2586576905f2f08b996de6d11acfa42779b6384d8ad4b8f9e145a8cc9bf1df0f",
-    "title": "Bahrain Development Bank",
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": [
-      "23 Nov 2026"
-     ]
-    },
-    "error": null,
-    "skipped_reason": null
-   },
-   "failure_streak": 0,
-   "dead_streak": 0
-  },
   "arzan-venture-capital": {
    "last": {
     "program_id": "arzan-venture-capital",
@@ -4685,28 +4643,6 @@
    "failure_streak": 2,
    "dead_streak": 0
   },
-  "libya-enterprise": {
-   "last": {
-    "program_id": "libya-enterprise",
-    "url": "https://www.le.ly/",
-    "fetched_at": "2026-12-10T15:42:33+00:00",
-    "ok": false,
-    "http_status": null,
-    "final_url": null,
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "ConnectError: [Errno -3] Temporary failure in name resolution",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
-   "dead_streak": 0
-  },
   "startup-tunisia-smart-capital": {
    "last": {
     "program_id": "startup-tunisia-smart-capital",
@@ -5937,28 +5873,6 @@
      "dates": []
     },
     "error": "ConnectError: [Errno -2] Name or service not known",
-    "skipped_reason": null
-   },
-   "last_ok": null,
-   "failure_streak": 1,
-   "dead_streak": 0
-  },
-  "cle-centre-de-leadership-et-d-entrepreneuriat": {
-   "last": {
-    "program_id": "cle-centre-de-leadership-et-d-entrepreneuriat",
-    "url": "https://cle.dj/",
-    "fetched_at": "2026-12-10T15:42:50+00:00",
-    "ok": false,
-    "http_status": null,
-    "final_url": null,
-    "content_hash": null,
-    "title": null,
-    "signals": {
-     "open_words": [],
-     "closed_words": [],
-     "dates": []
-    },
-    "error": "ConnectError: [Errno -5] No address associated with hostname",
     "skipped_reason": null
    },
    "last_ok": null,

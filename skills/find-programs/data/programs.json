@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_at": "2026-12-10",
- "count": 307,
+ "count": 304,
  "programs": [
   {
    "id": "accelerate-with-jedco",
@@ -18,7 +18,7 @@
     "unknown"
    ],
    "stage": "شركات عندها نمو سريع",
-   "deadline": "مسكّر هلّق (آخر تحديث 22 شباط 2026)",
+   "deadline": "مغلق حالياً (آخر تحديث 22 شباط 2026)",
    "url": "https://www.jedco.gov.jo/EN/ListDetails/JEDCO_Programs/50/10",
    "sources": [
     "Claude"
@@ -37,15 +37,15 @@
    "city": "عمّان",
    "type": "مسرّعة وصندوق",
    "open_to_non_residents": "yes",
-   "eligibility": "شركات شغالة بالأردن. دورة 7 كانت مفتوحة كمان لفلسطين والعراق ولبنان",
-   "relocation": "لازم تكون بعمّان 4 شهور",
-   "support": "استثمار مقابل نسبة. دورة 7: 115 ألف دولار مقابل لحد 10%",
+   "eligibility": "شركات تعمل في الأردن. وكانت الدورة السابعة مفتوحة أيضاً لفلسطين والعراق ولبنان",
+   "relocation": "يلزم الوجود في عمّان 4 أشهر",
+   "support": "استثمار مقابل حصة. الدورة السابعة: 115 ألف دولار مقابل حصة تصل إلى 10%",
    "support_kinds": [
     "equity"
    ],
    "stage": "pre-seed وseed، والأفضل يكون عندك MVP",
-   "deadline": "بتقدر تقدّم على أكتر من برنامج لـFlat6Labs",
-   "url": "https://www.flat6labs.com/?p=5323",
+   "deadline": "يمكن التقديم على أكثر من برنامج لـFlat6Labs",
+   "url": "https://flat6labs.com/locations/",
    "sources": [
     "Claude",
     "Gemini",
@@ -55,7 +55,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). برنامج Flat6Labs الحالي في الأردن ولبنان هو StartMashreq."
   },
   {
    "id": "oasis500",
@@ -65,7 +65,7 @@
    "city": "عمّان",
    "type": "مسرّعة وصندوق",
    "open_to_non_residents": "yes",
-   "eligibility": "بيركز على الشباب والشركات الأردنية",
+   "eligibility": "يركّز على الشباب والشركات الأردنية",
    "relocation": "جزئياً",
    "support": "استثمار مقابل نسبة، مع تدريب",
    "support_kinds": [
@@ -304,9 +304,9 @@
    "city": "جميع المحافظات",
    "type": "حاضنة ومنحة حكومية",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تدريب ومنح تأسيسية صغيرة)",
+   "support": "منحة غير مستردة (تدريب ومنح تأسيسية صغيرة)",
    "support_kinds": [
     "grant"
    ],
@@ -330,7 +330,7 @@
    "city": "عمّان والمحافظات",
    "type": "برنامج تدريبي وريادي",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تأهيل وريادة أعمال)",
    "support_kinds": [
@@ -358,7 +358,7 @@
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل أولي وخدمات تأسيس)",
+   "support": "منحة غير مستردة (تمويل أولي وخدمات تأسيس)",
    "support_kinds": [
     "grant"
    ],
@@ -410,7 +410,7 @@
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين",
    "relocation": "لا",
-   "support": "منحة ما بترجع (تصل إلى 15,000 دينار أردني في بعض المسارات) + مساحات عمل",
+   "support": "منحة غير مستردة (تصل إلى 15,000 دينار أردني في بعض المسارات) + مساحات عمل",
    "support_kinds": [
     "grant"
    ],
@@ -467,7 +467,7 @@
     "credits",
     "equity_free"
    ],
-   "stage": "Seed لـSeries A، لازم يكون عندك نمو وعملاء",
+   "stage": "من Seed إلى Series A، ويُشترط وجود عملاء ونمو",
    "deadline": "10 أسابيع. دورة 2026 سكّرت التقديم 31 آب 2026، استنى الدورة الجاية",
    "url": "https://startup.google.com/programs/accelerator/middle-east-north-africa-turkey/",
    "sources": [
@@ -487,7 +487,7 @@
    "city": "إقليمي، مسابقة",
    "type": null,
    "open_to_non_residents": "yes",
-   "eligibility": "الشركة مسجّلة بدولة عربية أو شغالة فيها",
+   "eligibility": "الشركة مسجّلة في دولة عربية أو تعمل فيها",
    "relocation": "لا",
    "support": "جوائز مالية بدون نسبة",
    "support_kinds": [
@@ -530,7 +530,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "مفتوح لهالدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا"
+   "notes": "مفتوح لهذه الدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا"
   },
   {
    "id": "leap-fund-founders-first-grant",
@@ -556,7 +556,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "مفتوح لهالدول: الأردن، فلسطين"
+   "notes": "مفتوح لهذه الدول: الأردن، فلسطين"
   },
   {
    "id": "techbridge-un-technology-bank",
@@ -582,7 +582,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "مفتوح لهالدول: السودان، الصومال، اليمن، جزر القمر، جيبوتي، موريتانيا"
+   "notes": "مفتوح لهذه الدول: السودان، الصومال، اليمن، جزر القمر، جيبوتي، موريتانيا"
   },
   {
    "id": "undp-green-growth-and-jobs-accelerator",
@@ -608,7 +608,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "مفتوح لهالدول: الجزائر، المغرب، تونس"
+   "notes": "مفتوح لهذه الدول: الجزائر، المغرب، تونس"
   },
   {
    "id": "rich-hub-climate-ai-innovation",
@@ -635,7 +635,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "مفتوح لهالدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا | نداء 2026 لقيناه بس بمواقع تجميع، وفي منها بيقول إنه سكّر 30 تشرين الأول 2026. ما لقينا صفحة رسمية."
+   "notes": "مفتوح لهذه الدول: الجزائر، السودان، الصومال، المغرب، تونس، جزر القمر، جيبوتي، ليبيا، مصر، موريتانيا | لم نجد نداء 2026 إلا في مواقع تجميع، وبعضها يذكر أنه أُغلق في 30 تشرين الأول 2026. لم نجد صفحة رسمية."
   },
   {
    "id": "leap-agri-value-chain-growth-fund",
@@ -756,7 +756,7 @@
     "unknown"
    ],
    "stage": "ما قبل التسريع",
-   "deadline": "البرنامج شغال لـ3 آذار 2027",
+   "deadline": "البرنامج مستمر حتى 3 آذار 2027",
    "url": "https://www.flat6labs.com/programs/",
    "sources": [
     "Claude"
@@ -775,9 +775,9 @@
    "city": "رام الله وغزة",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تغطية تكاليف ومنح تطوير)",
+   "support": "منحة غير مستردة (تغطية تكاليف ومنح تطوير)",
    "support_kinds": [
     "grant"
    ],
@@ -801,9 +801,9 @@
    "city": "رام الله",
    "type": "مسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تصل إلى 15,000 - 20,000 يورو في بعض البرامج) أو بدون نسبة",
+   "support": "منحة غير مستردة (تصل إلى 15,000 - 20,000 يورو في بعض البرامج) أو بدون نسبة",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -828,7 +828,7 @@
    "city": "رام الله",
    "type": "مسرّعة وحاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
    "support": "بدون نسبة (تدريب وتشبيك وتمويل)",
    "support_kinds": [
@@ -854,9 +854,9 @@
    "city": "رام الله وغزة",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل أولي وخدمات احتضان)",
+   "support": "منحة غير مستردة (تمويل أولي وخدمات احتضان)",
    "support_kinds": [
     "grant"
    ],
@@ -880,9 +880,9 @@
    "city": "غزة (تعمل عن بُعد حالياً)",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (تدريب ومنح تأسيسية)",
+   "support": "منحة غير مستردة (تدريب ومنح تأسيسية)",
    "support_kinds": [
     "grant"
    ],
@@ -897,7 +897,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "مقرّ الحاضنة بغزة تدمّر بالحرب، وبحسب الجزيرة (حزيران 2026) رجعت تشتغل من مكان مستأجر."
+   "notes": "دُمّر مقر الحاضنة في غزة خلال الحرب، وعادت للعمل من مقر مستأجر بحسب الجزيرة (حزيران 2026)."
   },
   {
    "id": "ibtikar-fund",
@@ -907,7 +907,7 @@
    "city": "رام الله",
    "type": "صندوق",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات فلسطينية)",
+   "eligibility": "للمواطنين فقط (شركات فلسطينية)",
    "relocation": "لا",
    "support": "استثمار مقابل نسبة (50,000 إلى 500,000 دولار)",
    "support_kinds": [
@@ -933,7 +933,7 @@
    "city": "رام الله",
    "type": "صندوق",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات فلسطينية)",
+   "eligibility": "للمواطنين فقط (شركات فلسطينية)",
    "relocation": "لا",
    "support": "استثمار مقابل نسبة",
    "support_kinds": [
@@ -947,10 +947,10 @@
     "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الموقع لا يفتح، لا من خوادم GitHub ولا من متصفح عادي (10 كانون الأول 2026)."
   },
   {
    "id": "flat6labs-beirut",
@@ -968,16 +968,16 @@
    ],
    "stage": "MVP / عندها عملاء",
    "deadline": "دورات موسمية",
-   "url": "https://www.flat6labs.com/?p=2913",
+   "url": "https://flat6labs.com/locations/",
    "sources": [
     "Gemini",
     "manual"
    ],
    "verification": {
-    "status": "link_dead",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر هذا البرنامج (صفحة المواقع، 10 كانون الأول 2026). برنامج Flat6Labs الحالي في الأردن ولبنان هو StartMashreq."
   },
   {
    "id": "berytech-research-to-business-r2b",
@@ -1187,10 +1187,10 @@
     "manual"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "needs_review",
+    "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "الموقع لا يفتح، لا من خوادم GitHub ولا من متصفح عادي (10 كانون الأول 2026). وآخر تمويل معلن للمسرّعة كان سنة 2019 ولثلاث سنوات."
   },
   {
    "id": "research-to-business-r2b-berytech",
@@ -1252,9 +1252,9 @@
    "city": "دمشق والمحافظات",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (معدات وتدريب ومنح صغيرة)",
+   "support": "منحة غير مستردة (معدات وتدريب ومنح صغيرة)",
    "support_kinds": [
     "grant"
    ],
@@ -1278,7 +1278,7 @@
    "city": "دمشق، حلب، حمص، اللاذقية",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "نعم (حضور وجاهي في المحافظات)",
    "support": "بدون نسبة (مساحات عمل، تدريب، استشارات قانونية وتقنية)",
    "support_kinds": [
@@ -1304,7 +1304,7 @@
    "city": "دمشق",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "نعم",
    "support": "بدون نسبة (ورش عمل ومعدات وتدريب)",
    "support_kinds": [
@@ -1408,9 +1408,9 @@
    "city": "بغداد وأربيل",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تصل إلى 5,000 - 10,000 يورو حسب المرحلة والتكاليف)",
+   "support": "منحة غير مستردة (تصل إلى 5,000 - 10,000 يورو حسب المرحلة والتكاليف)",
    "support_kinds": [
     "grant"
    ],
@@ -1437,7 +1437,7 @@
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (عبر برامج شراكة دولية مثل أورانج كورنرز) أو بدون نسبة",
+   "support": "منحة غير مستردة (عبر برامج شراكة دولية مثل أورانج كورنرز) أو بدون نسبة",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -1462,7 +1462,7 @@
    "city": "بغداد وأربيل",
    "type": "صندوق وشبكة استثمار",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات عراقية)",
+   "eligibility": "للمواطنين فقط (شركات عراقية)",
    "relocation": "لا",
    "support": "استثمار مقابل نسبة (25,000 إلى 150,000 دولار)",
    "support_kinds": [
@@ -1491,7 +1491,7 @@
    "open_to_non_residents": "no",
    "eligibility": "مواطنين ومقيمين (بما في ذلك اللاجئون والنازحون)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل أولي) وبدون نسبة",
+   "support": "منحة غير مستردة (تمويل أولي) وبدون نسبة",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -1516,7 +1516,7 @@
    "city": "بغداد",
    "type": "حاضنة ومسرّعة وصندوق",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات عراقية)",
+   "eligibility": "للمواطنين فقط (شركات عراقية)",
    "relocation": "جزئياً",
    "support": "استثمار مقابل نسبة (برنامج ScaleUp) أو بدون نسبة (برامج التدريب)",
    "support_kinds": [
@@ -1559,7 +1559,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "تصحيح: تكوين تابعة للجامعة الأمريكية بالسليمانية، مش أربيل."
+   "notes": "تصحيح: تتبع مسرّعة تكوين الجامعة الأمريكية في السليمانية، وليس أربيل."
   },
   {
    "id": "techstars-riyadh",
@@ -1585,7 +1585,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "kaust-innovation-ventures-taqadam",
@@ -1597,7 +1597,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "أي جنسية (خاصة رواد الأعمال والباحثين)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تصل إلى 40,000 دولار في مسرعة \"تقدم\" + فرصة 100,000 دولار) واستثمار مقابل نسبة",
+   "support": "منحة غير مستردة (تصل إلى 40,000 دولار في مسرعة \"تقدم\" + فرصة 100,000 دولار) واستثمار مقابل نسبة",
    "support_kinds": [
     "equity",
     "grant"
@@ -1674,8 +1674,8 @@
    "city": "السعودية، هجين",
    "type": "مسرّعة",
    "open_to_non_residents": "conditional",
-   "eligibility": "كل الجنسيات من أي بلد، بس لازم تشتغل أو بدك تتوسع بالسعودية",
-   "relocation": "لازم تشتغل بالسوق السعودي",
+   "eligibility": "جميع الجنسيات، بشرط العمل في السعودية أو نية التوسع فيها",
+   "relocation": "يُشترط العمل في السوق السعودية",
    "support": "بدون نسبة",
    "support_kinds": [
     "equity_free"
@@ -1733,7 +1733,7 @@
    "support_kinds": [
     "unknown"
    ],
-   "stage": "لازم يكون عندك نمو أولي",
+   "stage": "يُشترط وجود نمو أولي",
    "deadline": "12 أسبوع. الدفعة 12 خلصت 9 كانون الأول 2026",
    "url": "https://500.co/founders/mena/seed-accelerator",
    "sources": [
@@ -1796,7 +1796,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "الدومين fintechsaudi.com ما فتح من سيرفرات GitHub. بدها تأكيد."
+   "notes": "لم يفتح النطاق fintechsaudi.com من خوادم GitHub، ويحتاج إلى تأكيد."
   },
   {
    "id": "entrepreneurship-world-cup-monsha-at-gen",
@@ -1940,7 +1940,7 @@
    "city": "الرياض",
    "type": null,
    "open_to_non_residents": "no",
-   "eligibility": "لازم تكون مقيم بالسعودية",
+   "eligibility": "يُشترط الإقامة في السعودية",
    "relocation": "نعم",
    "support": "استثمار مقابل نسبة",
    "support_kinds": [
@@ -1983,7 +1983,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "الدومين badir.com.sa ما عاد شغال، وما لقينا موقع رسمي جديد."
+   "notes": "توقف النطاق badir.com.sa، ولم نجد موقعاً رسمياً بديلاً."
   },
   {
    "id": "startad",
@@ -2115,7 +2115,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "البرنامج صار اسمه DIFC Innovation Hub FinTech Accelerator Programme. الدومين القديم ميت."
+   "notes": "أصبح اسم البرنامج DIFC Innovation Hub FinTech Accelerator Programme، والنطاق القديم متوقف."
   },
   {
    "id": "antler-menap-residency",
@@ -2125,14 +2125,14 @@
    "city": "دبي (الربيع) والرياض (الخريف)",
    "type": null,
    "open_to_non_residents": "conditional",
-   "eligibility": "أي جنسية، وبتقدر تقدّم حتى لو لسا ما عندك فكرة أو شريك",
+   "eligibility": "أي جنسية، ويمكن التقديم حتى قبل وجود فكرة أو شريك",
    "relocation": "نعم، 10 أسابيع دوام كامل حضوري",
-   "support": "استثمار لحد 500 ألف دولار مقابل نسبة",
+   "support": "استثمار يصل إلى 500 ألف دولار مقابل حصة",
    "support_kinds": [
     "equity"
    ],
    "stage": "من قبل الفكرة لـpre-seed",
-   "deadline": "بيساعدوا بأوراق الفيزا إذا انقبلت",
+   "deadline": "يساعدون في أوراق التأشيرة عند القبول",
    "url": "https://www.antler.co/residency/menap",
    "sources": [
     "Claude"
@@ -2152,7 +2152,7 @@
    "type": null,
    "open_to_non_residents": "conditional",
    "eligibility": "مؤسسين من كل العالم، بمجال التجارة الإلكترونية",
-   "relocation": "بدك تبني أو تتوسع من دبي",
+   "relocation": "يُشترط بناء الشركة أو التوسع انطلاقاً من دبي",
    "support": "إرشاد، وتجارب مع شركات، ووصول لمستثمرين",
    "support_kinds": [
     "unknown"
@@ -2207,7 +2207,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "فكرة أو قبل الـMVP",
    "relocation": null,
-   "support": "ما بيعطي نفس المبلغ اللي بيعطيه Access",
+   "support": "لا يقدّم المبلغ نفسه الذي يقدّمه برنامج Access",
    "support_kinds": [
     "unknown"
    ],
@@ -2337,7 +2337,7 @@
    "city": "دبي",
    "type": null,
    "open_to_non_residents": "no",
-   "eligibility": "للإماراتيين بس",
+   "eligibility": "للإماراتيين فقط",
    "relocation": null,
    "support": null,
    "support_kinds": [
@@ -2363,7 +2363,7 @@
    "city": "دبي",
    "type": "حاضنة ومنحة حكومية",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (مواطنو الإمارات ودول الخليج)",
+   "eligibility": "للمواطنين فقط (مواطنو الإمارات ودول الخليج)",
    "relocation": "جزئياً",
    "support": "بدون نسبة (إعفاءات رسوم، مساحات عمل، وتسهيلات تمويلية)",
    "support_kinds": [
@@ -2576,9 +2576,9 @@
    "city": "قطر",
    "type": "حاضنة ومسرّعة وصندوق",
    "open_to_non_residents": "no",
-   "eligibility": "كل الفريق لازم يكون مقيم بقطر",
+   "eligibility": "يُشترط أن يقيم الفريق كله في قطر",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (برامج إثبات المفهوم) أو استثمار مقابل نسبة",
+   "support": "منحة غير مستردة (برامج إثبات المفهوم) أو استثمار مقابل نسبة",
    "support_kinds": [
     "equity",
     "grant"
@@ -2691,7 +2691,7 @@
     "unknown"
    ],
    "stage": "إثبات الفكرة (POC)",
-   "deadline": "المعلومات من 2021، لازم تتأكد منها",
+   "deadline": "المعلومات من 2021، ويلزم التأكد منها",
    "url": "https://brinc.io/founders",
    "sources": [
     "Claude"
@@ -2809,32 +2809,6 @@
    "notes": null
   },
   {
-   "id": "rowad-bdb",
-   "name": "بنك البحرين للتنمية - حاضنة ومسرعة رواد (Rowad - BDB)",
-   "scope": "arab",
-   "country": "البحرين",
-   "city": "المنامة",
-   "type": "حاضنة ومسرّعة وصندوق",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "جزئياً",
-   "support": "استثمار مقابل نسبة أو قروض ميسرة + تدريب",
-   "support_kinds": [
-    "equity"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP",
-   "deadline": "مفتوح على مدار العام",
-   "url": "https://www.bdb-bh.com/",
-   "sources": [
-    "Gemini"
-   ],
-   "verification": {
-    "status": "unverified",
-    "checked_at": null
-   },
-   "notes": null
-  },
-  {
    "id": "arzan-venture-capital",
    "name": "شركة أرزان فنتشر كابيتال (Arzan Venture Capital)",
    "scope": "arab",
@@ -2884,7 +2858,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "zain-great-idea-zgi",
@@ -2999,7 +2973,7 @@
    "city": "مدينة الكويت",
    "type": "مسابقة وحاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (الشباب)",
+   "eligibility": "للمواطنين فقط (الشباب)",
    "relocation": "لا",
    "support": "بدون نسبة (تدريب وتوجيه)",
    "support_kinds": [
@@ -3042,7 +3016,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "ما لقينا أي مصدر بيأكد وجود حاضنة بهالاسم. ممكن تكون غلط من المصدر الآلي."
+   "notes": "لم نجد أي مصدر يؤكد وجود حاضنة بهذا الاسم، وقد تكون خطأ من المصدر الآلي."
   },
   {
    "id": "idrak-omani-venture-capital",
@@ -3236,7 +3210,7 @@
    "city": "مسقط وجميع المحافظات",
    "type": "حاضنة ومنحة حكومية",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (حاضنات أعمال في المحافظات، إعفاءات، وتسهيلات تمويلية)",
    "support_kinds": [
@@ -3289,9 +3263,9 @@
    "city": "صنعاء وعدن والمحافظات",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (تمويل عيني ونقدي وتدريب)",
+   "support": "منحة غير مستردة (تمويل عيني ونقدي وتدريب)",
    "support_kinds": [
     "grant"
    ],
@@ -3315,9 +3289,9 @@
    "city": "عدن، صنعاء، والمحافظات",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (معدات وتدريب ومنح مالية صغيرة)",
+   "support": "منحة غير مستردة (معدات وتدريب ومنح مالية صغيرة)",
    "support_kinds": [
     "grant"
    ],
@@ -3341,9 +3315,9 @@
    "city": "صنعاء وعدن",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تدريب ومساحات عمل ومنح صغيرة بالشراكة مع منظمات دولية)",
+   "support": "منحة غير مستردة (تدريب ومساحات عمل ومنح صغيرة بالشراكة مع منظمات دولية)",
    "support_kinds": [
     "grant"
    ],
@@ -3358,7 +3332,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "آخر ذكر لقيناه للحاضنة (تابعة لمؤسسة رواد) قديم (2016)."
+   "notes": "آخر ذكر وجدناه للحاضنة (التابعة لمؤسسة رواد) قديم ويعود إلى 2016."
   },
   {
    "id": "rowad-foundation-for-entrepreneurship",
@@ -3368,9 +3342,9 @@
    "city": "صنعاء، عدن، تعز، حضرموت",
    "type": "حاضنة ومسابقة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (جوائز مالية ومنح تأسيسية وتدريب)",
+   "support": "منحة غير مستردة (جوائز مالية ومنح تأسيسية وتدريب)",
    "support_kinds": [
     "grant"
    ],
@@ -3657,7 +3631,7 @@
    "city": "القاهرة",
    "type": "مسرّعة وصندوق",
    "open_to_non_residents": "no",
-   "eligibility": "لازم تكون بالقاهرة طول البرنامج",
+   "eligibility": "يلزم الوجود في القاهرة طوال البرنامج",
    "relocation": "نعم",
    "support": "استثمار مقابل نسبة",
    "support_kinds": [
@@ -3665,17 +3639,17 @@
    ],
    "stage": "pre-seed وseed",
    "deadline": "الدورة 22 سكّرت 28 حزيران 2026",
-   "url": "https://www.flat6labs.com/?p=2890",
+   "url": "https://flat6labs.com/locations/",
    "sources": [
     "Claude",
     "Gemini",
     "manual"
    ],
    "verification": {
-    "status": "link_dead",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": null
+   "notes": "لم يعد موقع Flat6Labs الرسمي يذكر برنامج القاهرة للتمويل الأولي ضمن برامج مصر (صفحة المواقع، 10 كانون الأول 2026)."
   },
   {
    "id": "orange-corners-egypt",
@@ -3685,9 +3659,9 @@
    "city": "القاهرة وصعيد مصر",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تغطية تكاليف وتدريب ومنح مالية)",
+   "support": "منحة غير مستردة (تغطية تكاليف وتدريب ومنح مالية)",
    "support_kinds": [
     "grant"
    ],
@@ -3711,7 +3685,7 @@
    "city": "القاهرة والمحافظات",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (احتضان، دعم تصنيع، استشارات مالية وفنية)",
    "support_kinds": [
@@ -3737,7 +3711,7 @@
    "city": "القاهرة",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (الشباب)",
+   "eligibility": "للمواطنين فقط (الشباب)",
    "relocation": "لا",
    "support": "بدون نسبة (تدريب، توجيه، وخدمات مصرفية)",
    "support_kinds": [
@@ -3754,7 +3728,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "تصحيح: الحاضنة تابعة لبنك EGBank (المصري الخليجي) بالشراكة مع Cairo Angels، مش لبنك تنمية الصادرات. بدون نسبة من الشركة، والمؤسس الرئيسي عمره 16-35."
+   "notes": "تصحيح: تتبع الحاضنة بنك EGBank (المصري الخليجي) بالشراكة مع Cairo Angels، وليس بنك تنمية الصادرات. لا تأخذ حصة من الشركة، ويُشترط أن يكون عمر المؤسس الرئيسي بين 16 و35 سنة."
   },
   {
    "id": "igad-eidfr-national-youth-entrepreneurship-innov",
@@ -3790,7 +3764,7 @@
    "city": "بورتسودان وعن بُعد",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
    "support": "بدون نسبة (تدريب وتوجيه وتشبيك)",
    "support_kinds": [
@@ -3816,9 +3790,9 @@
    "city": "بورتسودان وعن بُعد",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (تدريب ومنح مالية لدعم استمرارية المشاريع)",
+   "support": "منحة غير مستردة (تدريب ومنح مالية لدعم استمرارية المشاريع)",
    "support_kinds": [
     "grant"
    ],
@@ -3842,9 +3816,9 @@
    "city": "بورتسودان والولايات الآمنة",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (معدات ومنح مالية صغيرة)",
+   "support": "منحة غير مستردة (معدات ومنح مالية صغيرة)",
    "support_kinds": [
     "grant"
    ],
@@ -3868,9 +3842,9 @@
    "city": "الخرطوم (تعمل عبر الشبكات الإقليمية والإنترنت حالياً)",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (عبر برامج دولية) أو بدون نسبة",
+   "support": "منحة غير مستردة (عبر برامج دولية) أو بدون نسبة",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -3885,7 +3859,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "financial-facilities-fund",
@@ -3921,9 +3895,9 @@
    "city": "طرابلس، بنغازي، الجنوب",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (منح مالية وتدريب للشباب والنساء)",
+   "support": "منحة غير مستردة (منح مالية وتدريب للشباب والنساء)",
    "support_kinds": [
     "grant"
    ],
@@ -3973,7 +3947,7 @@
    "city": "بنغازي",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، توجيه، ومساحات عمل)",
    "support_kinds": [
@@ -3999,9 +3973,9 @@
    "city": "طرابلس، بنغازي، سبها",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل أولي وتدريب ومساحات عمل)",
+   "support": "منحة غير مستردة (تمويل أولي وتدريب ومساحات عمل)",
    "support_kinds": [
     "grant"
    ],
@@ -4018,34 +3992,6 @@
    "notes": null
   },
   {
-   "id": "libya-enterprise",
-   "name": "ليبيا إنتربرايز (Libya Enterprise - البرنامج الوطني للمشروعات الصغرى والمتوسطة)",
-   "scope": "arab",
-   "country": "ليبيا",
-   "city": "طرابلس وبنغازي",
-   "type": "حاضنة ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "جزئياً",
-   "support": "بدون نسبة (احتضان، تدريب، وتسهيلات قروض)",
-   "support_kinds": [
-    "equity_free",
-    "grant"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP",
-   "deadline": "مفتوح على مدار العام",
-   "url": null,
-   "sources": [
-    "Gemini",
-    "manual"
-   ],
-   "verification": {
-    "status": "needs_review",
-    "checked_at": "2026-12-10"
-   },
-   "notes": "البرنامج الوطني للمشروعات الصغرى والمتوسطة موجود، بس موقع le.ly ما بيفتح."
-  },
-  {
    "id": "startup-tunisia-smart-capital",
    "name": "ستارت أب تونس (Startup Tunisia - Smart Capital)",
    "scope": "arab",
@@ -4055,7 +4001,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "أي جنسية (شركات حاصلة على علامة Startup Act التونسية)",
    "relocation": "لا",
-   "support": "منحة ما بترجع (منحة العيش للمؤسسين لمدة سنة + تغطية تكاليف براءات الاختراع) واستثمار عبر صندوق Anava",
+   "support": "منحة غير مستردة (منحة العيش للمؤسسين لمدة سنة + تغطية تكاليف براءات الاختراع) واستثمار عبر صندوق Anava",
    "support_kinds": [
     "grant"
    ],
@@ -4183,9 +4129,9 @@
    "city": "تونس العاصمة والجهات",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تدريب ومنح مالية أولية)",
+   "support": "منحة غير مستردة (تدريب ومنح مالية أولية)",
    "support_kinds": [
     "grant"
    ],
@@ -4209,7 +4155,7 @@
    "city": "تونس العاصمة",
    "type": "صندوق وشبكة استثمار",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات تونسية)",
+   "eligibility": "للمواطنين فقط (شركات تونسية)",
    "relocation": "لا",
    "support": "استثمار مقابل نسبة",
    "support_kinds": [
@@ -4226,7 +4172,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "الجمعية موجودة (انتخبت مجلس إدارة 2023)، بس موقعها cba.tn ما عاد شغال."
+   "notes": "الجمعية قائمة (انتخبت مجلس إدارة جديداً سنة 2023)، لكن موقعها cba.tn متوقف."
   },
   {
    "id": "orange-digital-center-tunisia",
@@ -4278,7 +4224,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "algerian-startup-fund-asf",
@@ -4393,7 +4339,7 @@
    "city": "جميع الجامعات الجزائرية",
    "type": "برنامج جامعة وحاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (طلبة الجامعات)",
+   "eligibility": "للمواطنين فقط (طلبة الجامعات)",
    "relocation": "نعم",
    "support": "بدون نسبة (تحويل مذكرات التخرج إلى مؤسسات ناشئة وبراءات اختراع)",
    "support_kinds": [
@@ -4435,7 +4381,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "leancubator",
@@ -4445,7 +4391,7 @@
    "city": "الجزائر العاصمة",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (احتضان وتوجيه في الابتكار الأخضر والتكنولوجي)",
    "support_kinds": [
@@ -4461,7 +4407,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "algeria-venture",
@@ -4471,7 +4417,7 @@
    "city": "الجزائر العاصمة",
    "type": "مسرّعة حكومية",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (شركات حاصلة على علامة \"مؤسسة ناشئة\" Label)",
+   "eligibility": "للمواطنين فقط (شركات حاصلة على علامة \"مؤسسة ناشئة\" Label)",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، توجيه، مساحات عمل، وربط بالصندوق الجزائري للمؤسسات الناشئة)",
    "support_kinds": [
@@ -4602,9 +4548,9 @@
    "city": "الدار البيضاء، طنجة، وجهات أخرى",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تدريب ومنح مالية لتطوير المشاريع)",
+   "support": "منحة غير مستردة (تدريب ومنح مالية لتطوير المشاريع)",
    "support_kinds": [
     "grant"
    ],
@@ -4628,9 +4574,9 @@
    "city": "الرباط والجهات",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (منح مالية وتدريب للمشاريع الاجتماعية والبيئية)",
+   "support": "منحة غير مستردة (منح مالية وتدريب للمشاريع الاجتماعية والبيئية)",
    "support_kinds": [
     "grant"
    ],
@@ -4645,7 +4591,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "المركز موجود، بس الموقع ما فتح."
+   "notes": "المركز قائم، لكن موقعه لم يفتح."
   },
   {
    "id": "technopark-morocco",
@@ -4697,7 +4643,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "orange-digital-center-morocco",
@@ -4733,9 +4679,9 @@
    "city": "نواكشوط",
    "type": "مسرّعة ومسابقة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل أولي وتدريب في قطاع الزراعة والأغذية والتقنية)",
+   "support": "منحة غير مستردة (تمويل أولي وتدريب في قطاع الزراعة والأغذية والتقنية)",
    "support_kinds": [
     "grant"
    ],
@@ -4750,7 +4696,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "موقعه ميت، وشركة DAI اللي كانت تديره بتذكر إنه المشروع امتد 2018-2025. ممكن يكون انتهى."
+   "notes": "موقعه متوقف، وتذكر شركة DAI التي كانت تديره أن المشروع امتد من 2018 إلى 2025، فقد يكون انتهى."
   },
   {
    "id": "hadina-rimtic",
@@ -4760,7 +4706,7 @@
    "city": "نواكشوط",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، مساحات عمل، ومنح صغيرة عبر الشركاء الدوليين)",
    "support_kinds": [
@@ -4787,9 +4733,9 @@
    "city": "نواكشوط والولايات",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (تمويل أولي وتدريب للشباب والنساء)",
+   "support": "منحة غير مستردة (تمويل أولي وتدريب للشباب والنساء)",
    "support_kinds": [
     "grant"
    ],
@@ -4813,9 +4759,9 @@
    "city": "مقديشو",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (عبر برامج شراكة دولية) وبدون نسبة (مساحات عمل وتوجيه)",
+   "support": "منحة غير مستردة (عبر برامج شراكة دولية) وبدون نسبة (مساحات عمل وتوجيه)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -4840,7 +4786,7 @@
    "city": "مقديشو",
    "type": "برنامج جامعة وحاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس (طلبة الجامعة والشباب)",
+   "eligibility": "للمواطنين فقط (طلبة الجامعة والشباب)",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، مختبرات، ومسابقات ريادة أعمال)",
    "support_kinds": [
@@ -4866,9 +4812,9 @@
    "city": "مقديشو والمناطق",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (منح مالية لدعم الشركات الناشئة والصغيرة)",
+   "support": "منحة غير مستردة (منح مالية لدعم الشركات الناشئة والصغيرة)",
    "support_kinds": [
     "grant"
    ],
@@ -4892,7 +4838,7 @@
    "city": "هرجيسا",
    "type": "حاضنة ومسرّعة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، مساحات عمل، وتوجيه)",
    "support_kinds": [
@@ -4944,9 +4890,9 @@
    "city": "مدينة جيبوتي والمناطق",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (منح صغيرة وتدريب مهني وريادي)",
+   "support": "منحة غير مستردة (منح صغيرة وتدريب مهني وريادي)",
    "support_kinds": [
     "grant"
    ],
@@ -4970,7 +4916,7 @@
    "city": "مدينة جيبوتي",
    "type": "حاضنة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، مساحات عمل، ودعم تقني)",
    "support_kinds": [
@@ -4987,34 +4933,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "الموقع ميت وما لقينا مصدر حديث."
-  },
-  {
-   "id": "cle-centre-de-leadership-et-d-entrepreneuriat",
-   "name": "مركز القيادة وريادة الأعمال في جيبوتي (CLE - Centre de Leadership et d'Entrepreneuriat)",
-   "scope": "arab",
-   "country": "جيبوتي",
-   "city": "مدينة جيبوتي",
-   "type": "حاضنة ومسرّعة ومنحة حكومية",
-   "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
-   "relocation": "جزئياً",
-   "support": "منحة ما بترجع وقروض شرف (تدريب، مساحات عمل، وتمويل أولي)",
-   "support_kinds": [
-    "grant"
-   ],
-   "stage": "فكرة / نموذج أولي / MVP",
-   "deadline": "مفتوح على مدار العام",
-   "url": null,
-   "sources": [
-    "Gemini",
-    "manual"
-   ],
-   "verification": {
-    "status": "needs_review",
-    "checked_at": "2026-12-10"
-   },
-   "notes": "المركز شغال (تقرير البنك الدولي حزيران 2026)، بس موقعه ما بيفتح."
+   "notes": "الموقع متوقف، ولم نجد مصدراً حديثاً."
   },
   {
    "id": "maison-de-l-entreprise-des-comores",
@@ -5024,7 +4943,7 @@
    "city": "موروني",
    "type": "حاضنة ومنحة حكومية",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "جزئياً",
    "support": "بدون نسبة (تدريب، استشارات تأسيس، وتسهيل الوصول للتمويل)",
    "support_kinds": [
@@ -5051,9 +4970,9 @@
    "city": "موروني والجزر الثلاث",
    "type": "منحة",
    "open_to_non_residents": "no",
-   "eligibility": "مواطنين بس",
+   "eligibility": "للمواطنين فقط",
    "relocation": "لا",
-   "support": "منحة ما بترجع (منح مالية ومعدات وتدريب)",
+   "support": "منحة غير مستردة (منح مالية ومعدات وتدريب)",
    "support_kinds": [
     "grant"
    ],
@@ -5188,7 +5107,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (مخصصة لرائدات الأعمال اللواتي يقدن مشاريع ذات أثر مجتمعي أو بيئي، مع فئة مخصصة لمنطقة الشرق الأوسط وشمال أفريقيا)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (100,000 دولار للفائزة الأولى في كل منطقة و60,000 دولار للثانية و30,000 دولار للثالثة بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (100,000 دولار للفائزة الأولى في كل منطقة و60,000 دولار للثانية و30,000 دولار للثالثة بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -5203,7 +5122,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "500-fellowship-500-global",
@@ -5333,7 +5252,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "plug-and-play-tech-center",
@@ -5397,7 +5316,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
    "relocation": "نعم (حضور مؤتمر TechCrunch Disrupt)",
-   "support": "منحة ما بترجع (جائزة نقدية 100,000 دولار بدون أخذ أي نسبة)",
+   "support": "منحة غير مستردة (جائزة نقدية 100,000 دولار بدون أخذ أي نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -5450,7 +5369,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (يُستثنى الخاضعون لعقوبات أمريكية شاملة)",
    "relocation": "جزئياً (مسارات أونلاين ومسارات حضورية)",
-   "support": "بدون نسبة + منحة ما بترجع (جوائز نقدية تصل إلى مليون دولار إجمالاً)",
+   "support": "بدون نسبة + منحة غير مستردة (جوائز نقدية تصل إلى مليون دولار إجمالاً)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -5477,7 +5396,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
    "relocation": "نعم (في تشيلي)",
-   "support": "منحة ما بترجع (من 15,000 إلى 80,000 دولار أمريكي بدون أخذ أسهم + فيزا إقامة سنة مجانية)",
+   "support": "منحة غير مستردة (من 15,000 إلى 80,000 دولار أمريكي بدون أخذ أسهم + فيزا إقامة سنة مجانية)",
    "support_kinds": [
     "equity_free",
     "grant",
@@ -5681,7 +5600,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "بيشترط فرنسي محكي مستوى 7 على الأقل."
+   "notes": "يُشترط مستوى 7 على الأقل في الفرنسية المحكية."
   },
   {
    "id": "canada-start-up-visa-program-suv",
@@ -5924,7 +5843,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "تصحيح: Startup Autobahn مقرّها شتوتغارت مش فرانكفورت. الرابط القديم ميت وما لقينا صفحة رسمية بديلة."
+   "notes": "تصحيح: مقر Startup Autobahn في شتوتغارت وليس فرانكفورت. الرابط القديم متوقف، ولم نجد صفحة رسمية بديلة."
   },
   {
    "id": "spinlab-the-hhl-accelerator",
@@ -5977,7 +5896,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "spain-entrepreneur-visa-ley-de-startups",
@@ -6121,7 +6040,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
    "relocation": "جزئياً (هجين مع حضور في سويسرا)",
-   "support": "بدون نسبة + منحة ما بترجع (جوائز تصل إلى مليون فرنك سويسري بدون أخذ أسهم)",
+   "support": "بدون نسبة + منحة غير مستردة (جوائز تصل إلى مليون فرنك سويسري بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -6180,16 +6099,16 @@
    ],
    "stage": "فكرة / نموذج أولي / MVP / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://stationf.co/apply",
+   "url": "https://stationf.co/programs",
    "sources": [
     "Gemini",
     "manual"
    ],
    "verification": {
-    "status": "link_dead",
+    "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "صفحة الأسئلة الشائعة بستيشن إف بتقول إنه Founders Program 2.0 موقوف حالياً (currently on pause). تأكد قبل التقديم."
+   "notes": "البرنامج ظاهر في صفحة البرامج الرسمية مع زر الانضمام (10 كانون الأول 2026)، لكن صفحة الأسئلة الشائعة تقول إنه متوقف. تأكد قبل التقديم."
   },
   {
    "id": "station-f-fighters-program",
@@ -6607,7 +6526,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم من أي دولة (برنامج مخصص لجذب الشركات الناشئة الدولية إلى فيينا)",
    "relocation": "نعم (إقامة لمدة شهرين في فيينا)",
-   "support": "منحة ما بترجع (تغطية السفر، الإقامة، مساحات العمل، والتدريب مجاناً بدون نسبة)",
+   "support": "منحة غير مستردة (تغطية السفر، الإقامة، مساحات العمل، والتدريب مجاناً بدون نسبة)",
    "support_kinds": [
     "equity_free",
     "grant",
@@ -6766,7 +6685,7 @@
    "open_to_non_residents": "unclear",
    "eligibility": "بشروط (يشترط الرغبة في تأسيس الشركة في سويسرا أو ارتباطها بالبحث العلمي السويسري)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تصل إلى 150,000 فرنك سويسري على 3 مراحل بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (تصل إلى 150,000 فرنك سويسري على 3 مراحل بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -6836,7 +6755,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "فيزا دائمة بالدعوة فقط، للمواهب الاستثنائية (حلّت محل Global Talent من 7 كانون الأول 2024)."
+   "notes": "تأشيرة دائمة بالدعوة فقط، للمواهب الاستثنائية، وحلّت محل Global Talent منذ 7 كانون الأول 2024."
   },
   {
    "id": "entrepreneurs-first-bangalore-ai-infra-winter-20",
@@ -6942,7 +6861,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "appworks-accelerator",
@@ -6980,7 +6899,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
    "relocation": "نعم (في تايوان)",
-   "support": "منحة ما بترجع (دعم مالي للإيجار والتشغيل يصل إلى مليون دولار تايواني جديد + مكاتب)",
+   "support": "منحة غير مستردة (دعم مالي للإيجار والتشغيل يصل إلى مليون دولار تايواني جديد + مكاتب)",
    "support_kinds": [
     "grant"
    ],
@@ -7006,7 +6925,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (يرحب برواد الأعمال العرب والأجانب في تركيا)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (منح مالية بدون نسبة + مساحات عمل مجانية وخدمات مصرفية)",
+   "support": "منحة غير مستردة (منح مالية بدون نسبة + مساحات عمل مجانية وخدمات مصرفية)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7021,7 +6940,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "t-rkiye-tech-visa",
@@ -7074,7 +6993,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "workup-entrepreneurship-program-bankas",
@@ -7190,7 +7109,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة",
    "relocation": "نعم (للمتأهلين للنهائيات في أسبوع الابتكار SWITCH بسنغافورة)",
-   "support": "منحة ما بترجع (جوائز ومنح تصل إلى 1.2 مليون دولار سنغافوري بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (جوائز ومنح تصل إلى 1.2 مليون دولار سنغافوري بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7324,7 +7243,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم من أي دولة (شركات تقنية تؤسس أو تعمل في تركيا)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (جوائز ومنح من الشركاء في مسابقة Big Bang تصل لملايين الليرات بدون نسبة)",
+   "support": "منحة غير مستردة (جوائز ومنح من الشركاء في مسابقة Big Bang تصل لملايين الليرات بدون نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7418,7 +7337,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "cyberport-incubation-programme",
@@ -7430,7 +7349,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم من أي دولة (يشترط تسجيل الشركة في هونغ كونغ)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (تمويل يصل إلى 500,000 دولار هونغ كونغي بدون أخذ نسبة)",
+   "support": "منحة غير مستردة (تمويل يصل إلى 500,000 دولار هونغ كونغي بدون أخذ نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7457,7 +7376,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم من أي دولة (يشترط تسجيل الشركة في هونغ كونغ)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (من 100,000 إلى 1.29 مليون دولار هونغ كونغي حسب البرنامج)",
+   "support": "منحة غير مستردة (من 100,000 إلى 1.29 مليون دولار هونغ كونغي حسب البرنامج)",
    "support_kinds": [
     "grant"
    ],
@@ -7498,7 +7417,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "ihub-nairobi-co-creation-hub",
@@ -7632,7 +7551,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "africa-s-business-heroes-abh",
@@ -7644,7 +7563,7 @@
    "open_to_non_residents": "no",
    "eligibility": "بشروط (مخصصة لرواد الأعمال من جميع الدول الأفريقية الـ 54؛ تشمل مصر، المغرب، تونس، الجزائر)",
    "relocation": "جزئياً (النهائيات في كيغالي)",
-   "support": "منحة ما بترجع (جوائز مالية إجمالية بقيمة 1.5 مليون دولار موزعة على أفضل 10 مشاريع بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (جوائز مالية إجمالية بقيمة 1.5 مليون دولار موزعة على أفضل 10 مشاريع بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7671,7 +7590,7 @@
    "open_to_non_residents": "no",
    "eligibility": "بشروط (مخصص للشركات الناشئة الأفريقية الناطقة بالفرنسية والإنجليزية؛ يشمل المغرب، تونس، الجزائر، مصر)",
    "relocation": "لا",
-   "support": "منحة ما بترجع أو استثمار مقابل نسبة (تمويل من 20,000 إلى 500,000 يورو)",
+   "support": "منحة غير مستردة أو استثمار مقابل نسبة (تمويل من 20,000 إلى 500,000 يورو)",
    "support_kinds": [
     "equity",
     "grant"
@@ -7698,7 +7617,7 @@
    "open_to_non_residents": "no",
    "eligibility": "بشروط (مخصص للشباب الأفارقة من سن 15 إلى 22 عاماً؛ يشمل مصر، المغرب، تونس، الجزائر، وباقي الدول العربية الأفريقية)",
    "relocation": "لا (أونلاين مع معسكر تدريبي)",
-   "support": "منحة ما بترجع (جوائز ومنح مالية تصل إلى 100,000 دولار إجمالاً بدون أخذ نسبة)",
+   "support": "منحة غير مستردة (جوائز ومنح مالية تصل إلى 100,000 دولار إجمالاً بدون أخذ نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7725,7 +7644,7 @@
    "open_to_non_residents": "no",
    "eligibility": "بشروط (مخصصة لمواطني الدول الأفريقية الـ 54؛ تشمل المؤسسين من الدول العربية الأفريقية: مصر، السودان، ليبيا، تونس، الجزائر، المغرب، موريتانيا، الصومال، جيبوتي، جزر القمر)",
    "relocation": "لا (أونلاين بالكامل)",
-   "support": "منحة ما بترجع (5,000 دولار أمريكي كرأس مال تأسيسي غير مسترد + تدريب)",
+   "support": "منحة غير مستردة (5,000 دولار أمريكي كرأس مال تأسيسي غير مسترد + تدريب)",
    "support_kinds": [
     "grant"
    ],
@@ -7765,7 +7684,7 @@
     "status": "unverified",
     "checked_at": null
    },
-   "notes": "الاسم أو الجهة ممكن يكون فيها خلط، لازم تتأكد"
+   "notes": "قد يكون في الاسم أو الجهة خلط، فيلزم التأكد"
   },
   {
    "id": "stripe-atlas",
@@ -7833,7 +7752,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (مخصصة لشركات التكنولوجيا المالية FinTech)",
    "relocation": "لا",
-   "support": "منحة ما بترجع (جوائز نقدية تصل إلى 100,000 دولار بدون أخذ نسبة + شراكة مع Visa)",
+   "support": "منحة غير مستردة (جوائز نقدية تصل إلى 100,000 دولار بدون أخذ نسبة + شراكة مع Visa)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7849,7 +7768,7 @@
     "status": "needs_review",
     "checked_at": "2026-12-10"
    },
-   "notes": "الصفحة القديمة ميتة، وما لقينا أي دورة للمسابقة بـ2026."
+   "notes": "الصفحة القديمة متوقفة، ولم نجد أي دورة للمسابقة في 2026."
   },
   {
    "id": "pioneer",
@@ -7887,7 +7806,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (مخصصة لطلاب الجامعات حول العالم)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (جائزة مليون دولار أمريكي كرأس مال تأسيسي للمشروع الفائز بدون أخذ نسبة)",
+   "support": "منحة غير مستردة (جائزة مليون دولار أمريكي كرأس مال تأسيسي للمشروع الفائز بدون أخذ نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7914,7 +7833,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (توجد تصفيات وطنية في معظم الدول العربية وتصفيات عالمية)",
    "relocation": "جزئياً (النهائيات حضورية)",
-   "support": "منحة ما بترجع (جوائز نقدية تصل إلى مليون دولار إجمالاً بدون أخذ أي نسبة)",
+   "support": "منحة غير مستردة (جوائز نقدية تصل إلى مليون دولار إجمالاً بدون أخذ أي نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -7994,7 +7913,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (مخصصة لطلاب الجامعات الذين يملكون ويديرون شركة قائمة)",
    "relocation": "جزئياً",
-   "support": "منحة ما بترجع (جوائز نقدية تصل إلى 100,000 دولار إجمالاً بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (جوائز نقدية تصل إلى 100,000 دولار إجمالاً بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -8021,7 +7940,7 @@
    "open_to_non_residents": "yes",
    "eligibility": "نعم من أي دولة (مخصصة للشركات في الصناعات الإبداعية والتصميم والتقنية الإبداعية)",
    "relocation": "جزئياً (النهائيات في كوبنهاغن)",
-   "support": "منحة ما بترجع (جوائز نقدية وخدمات عالمية بدون أخذ أسهم)",
+   "support": "منحة غير مستردة (جوائز نقدية وخدمات عالمية بدون أخذ أسهم)",
    "support_kinds": [
     "equity_free",
     "grant"
@@ -8100,7 +8019,7 @@
    "open_to_non_residents": "conditional",
    "eligibility": "نعم من أي دولة (تعمل في الدول التي تنشط فيها برامج LiveWIRE ومنها دول عربية)",
    "relocation": "لا",
-   "support": "منحة ما بترجع (جوائز تصل إلى 20,000 دولار بدون أخذ نسبة)",
+   "support": "منحة غير مستردة (جوائز تصل إلى 20,000 دولار بدون أخذ نسبة)",
    "support_kinds": [
     "equity_free",
     "grant"
