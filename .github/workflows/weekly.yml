@@ -1,0 +1,83 @@
+name: Weekly check
+
+on:
+  schedule:
+    # Every Sunday at 05:17 UTC (08:17 Amman). An odd minute avoids the busy top of the hour.
+    - cron: "17 5 * * 0"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Check only the first N pages (empty = all)"
+        required: false
+      only:
+        description: "Comma-separated program ids (empty = all)"
+        required: false
+
+permissions:
+  contents: write   # commit data/state.json and the report
+  issues: write     # open the weekly report issue
+
+concurrency:
+  group: weekly-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Validate data
+        run: python -m pipeline.validate
+
+      - name: Run checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IN_LIMIT: ${{ inputs.limit }}
+          IN_ONLY: ${{ inputs.only }}
+        run: |
+          ARGS=()
+          if [[ "$IN_LIMIT" =~ ^[0-9]+$ ]]; then ARGS+=(--limit "$IN_LIMIT"); fi
+          if [[ "$IN_ONLY" =~ ^[a-z0-9,-]+$ ]]; then ARGS+=(--only "$IN_ONLY"); fi
+          python -m pipeline.run "${ARGS[@]}" > /dev/null
+
+      - name: Copy the feed into the skill
+        run: python -m pipeline.sync_skill_data
+
+      - name: Ensure the report label exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh label create weekly-report --color 0E8A16 --description "تقرير الخِرِّيت الأسبوعي" 2>/dev/null || true
+
+      - name: Commit results
+        run: |
+          git config user.name "khirreet-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ reports/ skills/find-programs/data/
+          git diff --cached --quiet || git commit -m "Weekly check $(date -u +%F)"
+          git push
+
+  notify-on-failure:
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue when the weekly run itself fails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "الفحص الأسبوعي فشل $(date -u +%F)" \
+            --body "التشغيل الأسبوعي ما كمّل. التفاصيل: $RUN_URL"

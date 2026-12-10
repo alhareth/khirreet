@@ -1,0 +1,23 @@
+{
+  "name": "khirreet",
+  "version": "0.1.0",
+  "description": "الخِرِّيت: بيلاقيلك الحاضنات والمسرّعات والمنح اللي بتناسب مشروعك بالدول العربية والعالم، وبيفحص إذا إنت مؤهل، وبيساعدك تجهّز الطلب.",
+  "author": {
+    "name": "alhareth"
+  },
+  "homepage": "https://github.com/alhareth/khirreet",
+  "repository": "https://github.com/alhareth/khirreet",
+  "license": "MIT",
+  "keywords": [
+    "arabic",
+    "startups",
+    "incubators",
+    "accelerators",
+    "grants",
+    "funding",
+    "jordan",
+    "mena",
+    "claude-skills",
+    "agent-skills"
+  ]
+}

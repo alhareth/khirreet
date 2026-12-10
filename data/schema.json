@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alhareth/khirreet/data/schema.json",
+  "title": "Khirreet programs feed",
+  "description": "The data contract between the weekly pipeline (writer) and the skills (readers). Values are in Arabic where they are shown to users; keys and enums are in English.",
+  "type": "object",
+  "required": ["version", "generated_at", "count", "programs"],
+  "properties": {
+    "version": {"const": 1},
+    "generated_at": {"type": "string", "format": "date"},
+    "count": {"type": "integer", "minimum": 0},
+    "programs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "scope", "country", "open_to_non_residents", "support_kinds", "sources", "verification"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "Stable slug. Never reused for another program."},
+          "name": {"type": "string"},
+          "scope": {"enum": ["arab", "international"]},
+          "country": {"type": "string", "description": "Country of the program, or إقليمي for regional programs."},
+          "city": {"type": ["string", "null"]},
+          "type": {"type": ["string", "null"], "description": "حاضنة، مسرّعة، صندوق، منحة، مسابقة، فيزا..."},
+          "open_to_non_residents": {"enum": ["yes", "conditional", "no", "unclear"], "description": "Arab scope: open to people outside the program's country. International scope: accepts Arab founders."},
+          "eligibility": {"type": ["string", "null"]},
+          "relocation": {"type": ["string", "null"]},
+          "support": {"type": ["string", "null"], "description": "Free text: what is given and on what terms."},
+          "support_kinds": {
+            "type": "array",
+            "items": {"enum": ["grant", "loan", "equity", "equity_free", "visa", "credits", "fee", "unknown"]},
+            "description": "Derived tags. equity = takes a share of the company. fee = the founder pays."
+          },
+          "stage": {"type": ["string", "null"]},
+          "deadline": {"type": ["string", "null"], "description": "Free text as published; may be a past date."},
+          "url": {"type": ["string", "null"], "format": "uri"},
+          "sources": {"type": "array", "items": {"enum": ["Claude", "ChatGPT", "Gemini", "pipeline", "manual"]}},
+          "verification": {
+            "type": "object",
+            "required": ["status", "checked_at"],
+            "properties": {
+              "status": {"enum": ["verified", "multi_source", "unverified", "link_dead", "needs_review"]},
+              "checked_at": {"type": ["string", "null"], "format": "date"}
+            }
+          },
+          "notes": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

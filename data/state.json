@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pages": {
+  "accelerate-with-jedco": {
+   "last": {
+    "program_id": "accelerate-with-jedco",
+    "url": "https://www.jedco.gov.jo/EN/ListDetails/JEDCO_Programs/50/10",
+    "fetched_at": "2026-12-10T14:43:08+00:00",
+    "ok": false,
+    "http_status": null,
+    "final_url": null,
+    "content_hash": null,
+    "title": null,
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": "ConnectTimeout: timed out",
+    "skipped_reason": null
+   },
+   "last_ok": null,
+   "failure_streak": 1,
+   "dead_streak": 0
+  },
+  "flat6labs-amman-seed-program": {
+   "last": {
+    "program_id": "flat6labs-amman-seed-program",
+    "url": "https://www.flat6labs.com/programs-type/seed-programs/",
+    "fetched_at": "2026-12-10T14:44:36+00:00",
+    "ok": false,
+    "http_status": 404,
+    "final_url": "https://flat6labs.com/programs-type/seed-programs/",
+    "content_hash": null,
+    "title": null,
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": "HTTP 404",
+    "skipped_reason": null
+   },
+   "last_ok": null,
+   "failure_streak": 1,
+   "dead_streak": 1
+  },
+  "oasis500": {
+   "last": {
+    "program_id": "oasis500",
+    "url": "https://oasis500.com/",
+    "fetched_at": "2026-12-10T14:44:40+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://oasis500.com/",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "title": "Oasis500 - From Jordan To The World",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "oasis500",
+    "url": "https://oasis500.com/",
+    "fetched_at": "2026-12-10T14:44:40+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://oasis500.com/",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "title": "Oasis500 - From Jordan To The World",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "orange-corners-jordan": {
+   "last": {
+    "program_id": "orange-corners-jordan",
+    "url": "https://qrce.org/en/projects/qrnec-ocj-2026",
+    "fetched_at": "2026-12-10T14:44:43+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://qrce.org/en/projects/qrnec-ocj-2026",
+    "content_hash": "e85848ec1a91adbd50d56fff13ca54d09ac88817c7fdd3eb13c8e0035ebb4c9b",
+    "title": "QRCE, Shaping the future entrepreneurs of Jordan",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "orange-corners-jordan",
+    "url": "https://qrce.org/en/projects/qrnec-ocj-2026",
+    "fetched_at": "2026-12-10T14:44:43+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://qrce.org/en/projects/qrnec-ocj-2026",
+    "content_hash": "e85848ec1a91adbd50d56fff13ca54d09ac88817c7fdd3eb13c8e0035ebb4c9b",
+    "title": "QRCE, Shaping the future entrepreneurs of Jordan",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "ahli-fintech": {
+   "last": {
+    "program_id": "ahli-fintech",
+    "url": "https://ahlifintech.com/",
+    "fetched_at": "2026-12-10T14:44:47+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://ahlifintech.com/",
+    "content_hash": "9a254eeb862e219b9f0b57f299da23d884d4c2685084ac9f249fd10845ce6585",
+    "title": "Home - AHLI FINTECH",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "ahli-fintech",
+    "url": "https://ahlifintech.com/",
+    "fetched_at": "2026-12-10T14:44:47+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://ahlifintech.com/",
+    "content_hash": "9a254eeb862e219b9f0b57f299da23d884d4c2685084ac9f249fd10845ce6585",
+    "title": "Home - AHLI FINTECH",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "issf": {
+   "last": {
+    "program_id": "issf",
+    "url": "https://issfjo.com/",
+    "fetched_at": "2026-12-10T14:44:50+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://issfjo.com/",
+    "content_hash": "87dd57deeb5f43895594d8bd093c229fffe6f73857e5937c140f6a1ad6c763a4",
+    "title": "Home - ISSF",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "issf",
+    "url": "https://issfjo.com/",
+    "fetched_at": "2026-12-10T14:44:50+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://issfjo.com/",
+    "content_hash": "87dd57deeb5f43895594d8bd093c229fffe6f73857e5937c140f6a1ad6c763a4",
+    "title": "Home - ISSF",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "big-by-orange": {
+   "last": {
+    "program_id": "big-by-orange",
+    "url": "https://orange.jo/en/corporate/csr/big-by-orange",
+    "fetched_at": "2026-12-10T14:44:53+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://orange.jo/en/corporate/csr/big-by-orange",
+    "content_hash": "6e5ed173a5d932289b9f01ba40ed6098b1db7559dd4b2d833769d37e6dc7c484",
+    "title": "BIG By Orange Jordan entrepreneurship support",
+    "signals": {
+     "open_words": [
+      "Apply Now"
+     ],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "big-by-orange",
+    "url": "https://orange.jo/en/corporate/csr/big-by-orange",
+    "fetched_at": "2026-12-10T14:44:53+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://orange.jo/en/corporate/csr/big-by-orange",
+    "content_hash": "6e5ed173a5d932289b9f01ba40ed6098b1db7559dd4b2d833769d37e6dc7c484",
+    "title": "BIG By Orange Jordan entrepreneurship support",
+    "signals": {
+     "open_words": [
+      "Apply Now"
+     ],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "ipark-incubators": {
+   "last": {
+    "program_id": "ipark-incubators",
+    "url": "https://www.ipark.jo/",
+    "fetched_at": "2026-12-10T14:44:58+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://www.ipark.jo/",
+    "content_hash": "6216431b62cc1cbc0ebe3946b1593b9b191042810d524960283839465d59cb42",
+    "title": "iPARK - Jordan’s Innovation Catalyst - Startups, Entrepreneurs, Innovation",
+    "signals": {
+     "open_words": [
+      "Apply Now"
+     ],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "ipark-incubators",
+    "url": "https://www.ipark.jo/",
+    "fetched_at": "2026-12-10T14:44:58+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://www.ipark.jo/",
+    "content_hash": "6216431b62cc1cbc0ebe3946b1593b9b191042810d524960283839465d59cb42",
+    "title": "iPARK - Jordan’s Innovation Catalyst - Startups, Entrepreneurs, Innovation",
+    "signals": {
+     "open_words": [
+      "Apply Now"
+     ],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  },
+  "jedco-commercialization-program": {
+   "last": {
+    "program_id": "jedco-commercialization-program",
+    "url": "https://jedco.gov.jo/EN/ListDetails/JEDCO_Programs/50/9",
+    "fetched_at": "2026-12-10T14:45:03+00:00",
+    "ok": false,
+    "http_status": null,
+    "final_url": null,
+    "content_hash": null,
+    "title": null,
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": "ConnectTimeout: timed out",
+    "skipped_reason": null
+   },
+   "last_ok": null,
+   "failure_streak": 1,
+   "dead_streak": 0
+  },
+  "leap-digital-tourism-upgrade-grant": {
+   "last": {
+    "program_id": "leap-digital-tourism-upgrade-grant",
+    "url": "https://leap.leadersinternational.org/en/calls/digital-tourism-upgrade-grant",
+    "fetched_at": "2026-12-10T14:46:33+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://snap-line.cloudflareaccess.com/cdn-cgi/access/login/leap.leadersinternational.org?kid=5271976721d2729a6f431a65cc88ea387c146d46ab1f0618c4e3256da1748bd5&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjczZDZhZTQ5MGIxYWQ4NjkzYWNmOGVkYTNlNzJmMDA1Mzk0ZDQzM2JmZDVkMjc5MGE0N2QwNWU1MzA0NmZmZjYifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjUyNzE5NzY3MjFkMjcyOWE2ZjQzMWE2NWNjODhlYTM4N2MxNDZkNDZhYjFmMDYxOGM0ZTMyNTZkYTE3NDhiZDUiLCJob3N0bmFtZSI6ImxlYXAubGVhZGVyc2ludGVybmF0aW9uYWwub3JnIiwicmVkaXJlY3RfdXJsIjoiL2VuL2NhbGxzL2RpZ2l0YWwtdG91cmlzbS11cGdyYWRlLWdyYW50Iiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5NjkxNDI5NiwibmJmIjoxNzk2OTEzOTk2LCJpYXQiOjE3OTY5MTM5OTYsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiIwYzg2NzliMTgzZTQ2ZTU4MTliYmQ1MGM4MzEyODJhYTUxOTM2MWRlODI5OGY0OTVlMzlkNWIzNTYzY2U2ZDFmIn0.HmDiWTPVZhOLWU6JyLJslGS6KH2Ted6LoDkRzwNrvuQv63zJfZQzJodXFSqS3Q4z5-x5-RJxABq8ifKgPVGZSvHX2-AZhpQzCgwHzmIPqZaaCDwnYZj131UhB9Ff3pDZcQpfNhaXFh7EjCO8cAt9o0avalfBrh7t1YkcLiIKa3GVxpQhSS0wyBiQ1mmoW498c-a1o_Vnvow0CdVTEWFvobcrvl2FG2USN81n2HsjTrnS3CG3-VgBI6x2tVCy3Rb5PTyB50Nt4Qeex9CRTB4lVrJp0KbrM6hmf4S2lQS_S_M6ypF_D0IB5HUcFaOf61CyYc_kwriVZVBTRBsiY3f6Fw&redirect_url=%2Fen%2Fcalls%2Fdigital-tourism-upgrade-grant",
+    "content_hash": "943006b39f67cd1cb98f77e7c60de816dfdc95700729ad2a8f72f8d54efe6eb2",
+    "title": "Sign in ・ Cloudflare Access",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "last_ok": {
+    "program_id": "leap-digital-tourism-upgrade-grant",
+    "url": "https://leap.leadersinternational.org/en/calls/digital-tourism-upgrade-grant",
+    "fetched_at": "2026-12-10T14:46:33+00:00",
+    "ok": true,
+    "http_status": 200,
+    "final_url": "https://snap-line.cloudflareaccess.com/cdn-cgi/access/login/leap.leadersinternational.org?kid=5271976721d2729a6f431a65cc88ea387c146d46ab1f0618c4e3256da1748bd5&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjczZDZhZTQ5MGIxYWQ4NjkzYWNmOGVkYTNlNzJmMDA1Mzk0ZDQzM2JmZDVkMjc5MGE0N2QwNWU1MzA0NmZmZjYifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjUyNzE5NzY3MjFkMjcyOWE2ZjQzMWE2NWNjODhlYTM4N2MxNDZkNDZhYjFmMDYxOGM0ZTMyNTZkYTE3NDhiZDUiLCJob3N0bmFtZSI6ImxlYXAubGVhZGVyc2ludGVybmF0aW9uYWwub3JnIiwicmVkaXJlY3RfdXJsIjoiL2VuL2NhbGxzL2RpZ2l0YWwtdG91cmlzbS11cGdyYWRlLWdyYW50Iiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5NjkxNDI5NiwibmJmIjoxNzk2OTEzOTk2LCJpYXQiOjE3OTY5MTM5OTYsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiIwYzg2NzliMTgzZTQ2ZTU4MTliYmQ1MGM4MzEyODJhYTUxOTM2MWRlODI5OGY0OTVlMzlkNWIzNTYzY2U2ZDFmIn0.HmDiWTPVZhOLWU6JyLJslGS6KH2Ted6LoDkRzwNrvuQv63zJfZQzJodXFSqS3Q4z5-x5-RJxABq8ifKgPVGZSvHX2-AZhpQzCgwHzmIPqZaaCDwnYZj131UhB9Ff3pDZcQpfNhaXFh7EjCO8cAt9o0avalfBrh7t1YkcLiIKa3GVxpQhSS0wyBiQ1mmoW498c-a1o_Vnvow0CdVTEWFvobcrvl2FG2USN81n2HsjTrnS3CG3-VgBI6x2tVCy3Rb5PTyB50Nt4Qeex9CRTB4lVrJp0KbrM6hmf4S2lQS_S_M6ypF_D0IB5HUcFaOf61CyYc_kwriVZVBTRBsiY3f6Fw&redirect_url=%2Fen%2Fcalls%2Fdigital-tourism-upgrade-grant",
+    "content_hash": "943006b39f67cd1cb98f77e7c60de816dfdc95700729ad2a8f72f8d54efe6eb2",
+    "title": "Sign in ・ Cloudflare Access",
+    "signals": {
+     "open_words": [],
+     "closed_words": [],
+     "dates": []
+    },
+    "error": null,
+    "skipped_reason": null
+   },
+   "failure_streak": 0,
+   "dead_streak": 0
+  }
+ }
+}

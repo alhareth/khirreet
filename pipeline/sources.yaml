@@ -1,0 +1,25 @@
+# What the weekly pipeline checks, and how.
+#
+# By default every program in data/programs.json that has a url is checked
+# with the generic extractor. This file only holds settings and exceptions.
+
+settings:
+  user_agent: "KhirreetBot/0.1 (+https://github.com/alhareth/khirreet)"
+  timeout_seconds: 20
+  delay_between_requests_seconds: 3   # per host, to be polite
+  max_retries: 2
+  respect_robots_txt: true
+  # Report a page as broken only after this many weeks in a row.
+  failure_streak_to_report: 2
+  dead_streak_to_mark: 2
+
+# Per-program exceptions, keyed by program id.
+#   extractor: name of a module in pipeline/extractors (default: generic)
+#   skip: true to stop checking a page (give a reason)
+#   url: override the page that is checked (e.g. the "apply" page)
+overrides: {}
+  # flat6labs-amman-seed-program:
+  #   extractor: flat6labs
+  # some-program:
+  #   skip: true
+  #   reason: "page needs a login"
