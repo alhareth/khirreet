@@ -45,8 +45,11 @@ class PoliteFetcher:
         self._clock = clock
         self._last_hit: dict[str, float] = {}
         self._robots: dict[str, Optional[urllib.robotparser.RobotFileParser]] = {}
+        # Hosts whose robots.txt request could not even connect. The page itself
+        # will not answer either, so skip it instead of waiting out more timeouts.
+        self._unreachable: dict[str, str] = {}
         self.client = client or httpx.Client(
-            timeout=timeout,
+            timeout=httpx.Timeout(timeout, connect=min(10.0, timeout)),
             follow_redirects=True,
             headers={
                 "User-Agent": user_agent,
@@ -76,8 +79,10 @@ class PoliteFetcher:
                 if r.status_code == 200:
                     parser = urllib.robotparser.RobotFileParser()
                     parser.parse(r.text.splitlines())
+            except (httpx.ConnectError, httpx.ConnectTimeout) as e:
+                self._unreachable[parts.netloc] = f"{type(e).__name__}: {e}"
             except httpx.HTTPError:
-                parser = None  # no robots.txt reachable: treat as allowed
+                parser = None  # robots.txt failed some other way: treat as allowed
             self._robots[base] = parser
         parser = self._robots[base]
         return True if parser is None else parser.can_fetch(self.user_agent, url)
@@ -86,11 +91,16 @@ class PoliteFetcher:
         if not self._allowed(url):
             return FetchResult(url=url, ok=False, error="robots.txt disallows this page", disallowed=True)
         host = urlsplit(url).netloc
+        if host in self._unreachable:
+            return FetchResult(url=url, ok=False, error=self._unreachable[host])
         last_error: Optional[str] = None
         for attempt in range(self.max_retries + 1):
             self._wait_for_host(host)
             try:
                 r = self.client.get(url)
+            except httpx.TimeoutException as e:
+                # A page that timed out once will almost always time out again.
+                return FetchResult(url=url, ok=False, error=f"{type(e).__name__}: {e}")
             except httpx.HTTPError as e:
                 last_error = f"{type(e).__name__}: {e}"
             else:

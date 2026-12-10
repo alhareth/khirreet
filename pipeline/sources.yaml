@@ -5,9 +5,10 @@
 
 settings:
   user_agent: "KhirreetBot/0.1 (+https://github.com/alhareth/khirreet)"
-  timeout_seconds: 20
+  timeout_seconds: 15
   delay_between_requests_seconds: 3   # per host, to be polite
   max_retries: 2
+  parallel_sites: 8                   # different sites checked at the same time
   respect_robots_txt: true
   # Report a page as broken only after this many weeks in a row.
   failure_streak_to_report: 2

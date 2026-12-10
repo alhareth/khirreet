@@ -11,6 +11,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import sys
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlsplit
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -88,9 +90,26 @@ def run(limit: Optional[int] = None, only: Optional[list[str]] = None, dry_run: 
     events: list[Event] = []
     ok = 0
     feed_changed = False
-    try:
-        for i, program in enumerate(targets, 1):
+    # Pages on the same site are fetched one after another (with the polite delay);
+    # different sites are fetched in parallel.
+    by_host: dict[str, list[Program]] = {}
+    for p in targets:
+        url = cfg["overrides"].get(p.id, {}).get("url") or p.url
+        by_host.setdefault(urlsplit(url).netloc.lower(), []).append(p)
+
+    snaps: dict[str, Snapshot] = {}
+
+    def check_host(group: list[Program]) -> None:
+        for program in group:
             snap = snapshot_program(program, fetcher, cfg["overrides"].get(program.id, {}))
+            snaps[program.id] = snap
+            print(f"{'ok ' if snap.ok else 'ERR'} {program.id}", file=sys.stderr, flush=True)
+
+    try:
+        with ThreadPoolExecutor(max_workers=s.get("parallel_sites", 8)) as pool:
+            list(pool.map(check_host, by_host.values()))
+        for program in targets:
+            snap = snaps[program.id]
             ok += int(snap.ok)
             new_state, evs = compare(
                 program.id, state.pages.get(program.id), snap,
@@ -108,7 +127,6 @@ def run(limit: Optional[int] = None, only: Optional[list[str]] = None, dry_run: 
                     program.verification.status = "needs_review"
                     program.verification.checked_at = today
                     feed_changed = True
-            print(f"[{i}/{len(targets)}] {'ok ' if snap.ok else 'ERR'} {program.id}", file=sys.stderr)
     finally:
         fetcher.close()
 

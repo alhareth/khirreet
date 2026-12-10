@@ -70,3 +70,29 @@ def test_waits_between_requests_to_same_host():
     f.get("https://example.org/a")
     f.get("https://example.org/b")
     assert slept and all(s == 3 for s in slept)
+
+
+def test_timeout_is_not_retried():
+    calls = {"n": 0}
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        calls["n"] += 1
+        raise httpx.ReadTimeout("slow", request=req)
+
+    f, _ = make(handler)
+    res = f.get("https://slow.example/page")
+    assert not res.ok and "ReadTimeout" in res.error and calls["n"] == 1
+
+
+def test_unreachable_host_is_skipped():
+    calls = {"n": 0}
+
+    def handler(req):
+        calls["n"] += 1
+        raise httpx.ConnectError("no route", request=req)
+
+    f, _ = make(handler)
+    res = f.get("https://down.example/page")
+    assert not res.ok and "ConnectError" in res.error and calls["n"] == 1
