@@ -166,3 +166,8 @@ def test_regional_local_only_goes_to_c():
 def test_early_stage_covers_prototype():
     assert match.stage_fits("مرحلة مبكرة، وفيها نمو", "prototype") is True
     assert match.stage_fits("مرحلة مبكرة", "mvp") is True
+
+
+def test_unclear_status_is_not_apply_now():
+    g, why = match.classify(prog(application_status="unknown"), PROFILE)
+    assert g == "B" and any("غير واضح" in w for w in why)

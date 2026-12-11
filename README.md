@@ -14,7 +14,7 @@
 |---|---|---|
 | **find-programs** | «أين أقدّم مشروعي؟» | تسأل عن المشروع، وتطابقه مع أكثر من 300 برنامج، ثم تقسّم النتائج إلى: 🟢 قدّم الآن · 🟡 بعد خطوة · ⚪ تحتاج تحققاً · 🔴 لا تناسبك، مع ذكر السبب |
 | **check-eligibility** | «هل أنا مؤهل لهذا البرنامج؟» | تفحص الشروط شرطاً شرطاً من المصدر الرسمي (✓ △ ✗ ?)، وتعطي قائمة الوثائق المطلوبة والموعد |
-| **prepare-application** | «ساعدني في كتابة الطلب» | تبني بنك إجابات واحداً للمشروع، وتكتب منه إجابات نموذج التقديم وفق معايير البرنامج، وتجهّز العرض التقديمي والصفحة الواحدة وخطة العمل، وتدرّب على المقابلة |
+| **prepare-application** | «ساعدني في كتابة الطلب» | تبني بنك إجابات واحداً للمشروع، وتكتب منه إجابات جاهزة للنسخ وفق معايير البرنامج (يقدّم المؤسس بنفسه، والأداة لا تملأ النماذج)، وتجهّز العرض التقديمي والصفحة الواحدة وخطة العمل، وتدرّب على المقابلة |
 
 وتتكلم المهارات مع المستخدم بلهجته، سواء كتب بالعامية أو بالفصحى أو بالإنجليزية.
 
@@ -46,10 +46,10 @@
 | | العدد |
 |---|---|
 | البرامج | 305 (190 عربياً، و115 دولياً) |
-| 🟢 متحقق منها | 39 |
+| 🟢 متحقق منها | 40 |
 | 🟡 وردت في أكثر من قائمة بحث | 33 |
 | 🔍 تحتاج مراجعة | 37 |
-| ⚪ لم يُتحقق منها | 196 |
+| ⚪ لم يُتحقق منها | 195 |
 
 البيانات في [`data/programs.json`](data/programs.json)، وبنيتها في [`data/schema.json`](data/schema.json).
 
@@ -79,11 +79,11 @@
 
 Khirreet (Arabic *al-khirrīt*, the desert guide who knows the hidden routes) helps founders in the Arab world find incubators, accelerators, grants, funds, competitions and founder visas, at home and abroad. It checks eligibility against each program's official page and helps write the application without inventing numbers.
 
-The plugin has three skills. `find-programs` matches a project against the program list and sorts the results into apply now, apply after one step, needs checking, and not a fit, with the reason for each. `check-eligibility` goes through one program's criteria and quotes the official source for each. `prepare-application` keeps one answers file per project and drafts each form from it around the program's own criteria, plus a pitch deck outline, a one-pager and interview prep. The skills reply in whatever dialect or language the user writes in.
+The plugin has three skills. `find-programs` matches a project against the program list and sorts the results into apply now, apply after one step, needs checking, and not a fit, with the reason for each. `check-eligibility` goes through one program's criteria and quotes the official source for each. `prepare-application` keeps one answers file per project and drafts copy-ready answers from it around the program's own criteria (the founder submits; the plugin never fills in forms), plus a pitch deck outline, a one-pager and interview prep. The skills reply in whatever dialect or language the user writes in.
 
 Every Sunday a GitHub Actions job fetches each program page, compares it with the previous week and opens an issue listing changed pages, new dates and dead links. A page that fails to load once is not treated as closed; it is reported only after two failed weeks.
 
-`data/programs.json` lists 305 programs. 39 are verified, 33 appeared in more than one research list, 37 need a second look, and 196 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
+`data/programs.json` lists 305 programs. 40 are verified, 33 appeared in more than one research list, 37 need a second look, and 195 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
 
 Install in Claude Code with `/plugin marketplace add alhareth/khirreet`, then `/plugin install khirreet@khirreet`.
 

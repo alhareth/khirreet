@@ -168,6 +168,9 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
             group = max(group, "B")
             reasons.append("يشترط شركة مسجّلة")
     status = p.get("application_status")
+    if status == "unknown":
+        group = max(group, "B")
+        reasons.append("موعد التقديم غير واضح في الصفحة الرسمية؛ اسأل البرنامج")
     if status == "closed" or (status is None and p.get("deadline") and PAST_DEADLINE.search(p["deadline"])):
         group = max(group, "B")
         reasons.append("التقديم مغلق حالياً، فانتظر الدورة القادمة")

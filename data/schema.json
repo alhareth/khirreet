@@ -43,7 +43,7 @@
             }
           },
           "notes": {"type": ["string", "null"]},
-          "application_status": {"enum": ["open", "rolling", "closed", "paused", "unknown"], "description": "Set only after opening the official page. open = a dated call is open now; rolling = accepts applications all year; closed = waiting for the next round; paused = the program has stopped."},
+          "application_status": {"enum": ["open", "rolling", "closed", "paused", "unknown"], "description": "Set only after opening the official page. open = a dated call is open now; rolling = accepts applications all year; closed = waiting for the next round; paused = the program has stopped; unknown = the official page is unclear or contradicts itself."},
           "min_team_size": {"type": "integer", "minimum": 1, "description": "Smallest founding team the program accepts. 2 means solo founders cannot apply."},
           "local_registration_required": {"type": "boolean", "description": "The company must be registered in the program's country."},
           "local_founder_required": {"type": "boolean", "description": "At least one founder must be a citizen of the program's country."},
