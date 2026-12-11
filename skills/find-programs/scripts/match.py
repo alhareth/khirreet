@@ -105,9 +105,15 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
     if p.get("local_founder_required") and not local:
         return "D", ["يشترط أن يكون أحد المؤسسين من مواطني " + p["country"]]
     if p["open_to_non_residents"] == "no" and not local:
-        return "D", ["للمواطنين أو المقيمين في " + p["country"] + " فقط"]
+        why = "لا يقبل متقدمين من خارج " + p["country"]
+        if p.get("eligibility"):
+            why += ": " + p["eligibility"]
+        return "D", [why]
     if prof["equity"] == "no" and "equity" in kinds and not kinds & {"grant", "equity_free", "visa", "credits"}:
         return "D", ["يأخذ حصة من شركتك، وأنت لا تريد ذلك"]
+    if prof["needs"] and kinds == {"visa"} and "visa" not in prof["needs"]:
+        return "D", ["يقدّم تأشيرة فقط، وأنت لم تطلب تأشيرة"]
+    mixed_equity = prof["equity"] == "no" and "equity" in kinds
     if prof["needs"]:
         wanted = set().union(*(NEEDS.get(n, []) for n in prof["needs"]))
         if kinds - {"unknown", "fee"} and not kinds & wanted:
@@ -120,6 +126,12 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
     if not local and not regional and p["open_to_non_residents"] == "conditional":
         group = max(group, "B")
         reasons.append("بشروط: " + (p.get("eligibility") or "راجع الشروط"))
+    if mixed_equity:
+        group = max(group, "B")
+        reasons.append("جزء من الدعم مقابل حصة؛ تأكد أي جزء يُقدَّم دون حصة")
+    if not kinds or kinds <= {"unknown", "fee"}:
+        group = "C" if group == "A" else group
+        reasons.append("نوع الدعم غير معروف")
     if prof["relocate"] == "no" and not local and needs_move(p):
         group = max(group, "B")
         reasons.append("يتطلب الانتقال أو الحضور: " + p["relocation"])
@@ -179,6 +191,7 @@ def run(args: argparse.Namespace) -> dict:
                           "support": p.get("support"), "kinds": p.get("support_kinds"),
                           "deadline": p.get("deadline"), "url": p.get("url"),
                           "status": p["verification"]["status"],
+                          "checked": p["verification"].get("checked_at"),
                           "app": p.get("application_status"),
                           "fit": stage_fits(p.get("stage"), prof["stage"]), "why": why})
     order = {"verified": 0, "multi_source": 1, "needs_review": 2, "unverified": 3, "link_dead": 4}
@@ -204,6 +217,8 @@ def to_markdown(res: dict, top: int) -> str:
         for r in rows[: (top if g != "D" else min(top, 10))]:
             kinds = "، ".join(SUPPORT_AR.get(k, k) for k in r["kinds"] or [])
             line = f"- **{r['name']}** ({r['country']}) · {kinds} · {STATUS_AR.get(r['status'], r['status'])}"
+            if r.get("checked"):
+                line += f" (آخر تحقق: {r['checked']})"
             if r["app"] in APP_AR:
                 line += f" · {APP_AR[r['app']]}"
             if r["deadline"]:

@@ -120,3 +120,19 @@ def test_local_program_needs_no_move():
 def test_stage_range_covers_middle():
     assert match.stage_fits("فكرة / نموذج أولي / عملاء أوائل / نمو", "mvp") is True
     assert match.stage_fits("نمو", "mvp") is False
+
+
+def test_equity_with_grant_is_flagged_not_dropped():
+    g, why = match.classify(prog(support_kinds=["equity", "grant"]), PROFILE)
+    assert g == "B" and any("جزء من الدعم مقابل حصة" in w for w in why)
+
+
+def test_unknown_support_goes_to_c():
+    g, why = match.classify(prog(support_kinds=["unknown"]), PROFILE)
+    assert g == "C" and "نوع الدعم غير معروف" in why
+
+
+def test_visa_only_excluded_when_not_needed():
+    g, why = match.classify(prog(support_kinds=["visa"]), {**PROFILE, "needs": ["money"]})
+    assert g == "D" and "تأشيرة" in why[0]
+    assert match.classify(prog(support_kinds=["visa"]), {**PROFILE, "needs": ["visa"]})[0] != "D"

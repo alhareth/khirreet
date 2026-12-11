@@ -95,7 +95,7 @@
    "city": "الأردن (مع iPARK وZINC)",
    "type": "مسرّعة",
    "open_to_non_residents": "yes",
-   "eligibility": "فريق من شخصين على الأقل، فيه عضو أردني واحد على الأقل، ونموذج أولي (MVP) يمكن تجربته. إن كانت الشركة مسجّلة فعمرها ثلاث سنوات أو أقل",
+   "eligibility": "فريق من شخصين على الأقل فيه شريك تقني، وعضو أردني واحد على الأقل، وأعمار المؤسسين من 22 إلى 40 سنة، ونموذج أولي (MVP). إن كانت الشركة مسجّلة فعمرها ثلاث سنوات أو أقل. لا يقبل خريجي Orange Corners السابقين",
    "relocation": "لا، حضور 11 جلسة على الأقل من 15 في المعسكر",
    "support": "معسكر تدريبي، ثم احتضان لستة أشهر، ويوم عرض، وجائزة لثلاثة فائزين؛ لا رسوم",
    "support_kinds": [
@@ -104,16 +104,16 @@
    ],
    "stage": "مرحلة مبكرة",
    "deadline": "التقديم للدورة السابعة عشرة لم يُفتح بعد (التسجيل عبر نموذج الاهتمام في الموقع)",
-   "url": "https://qrnec.qrce.org/",
+   "url": "https://qrnec.qrce.org/rules",
    "sources": [
     "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
-   "notes": "ينظمها مركز الملكة رانيا للريادة في جامعة الأميرة سمية للتكنولوجيا، وOrange Corners شريك الدورات من 2023 إلى 2026. في دورة 2026 دخل المعسكر 150 فريقاً، واختير 40 للاحتضان.",
+   "notes": "ينظمها مركز الملكة رانيا للريادة في جامعة الأميرة سمية للتكنولوجيا، وOrange Corners شريك الدورات من 2023 إلى 2026. في دورة 2026 دخل المعسكر 150 فريقاً، واختير 40 للاحتضان. التقديم عبر حساب على منصة qrnec.qrce.org، وتُصرف الجائزة على تأسيس الشركة أو نموها. الشروط الكاملة (12 شرطاً) ومعايير التقييم (17 معياراً) في صفحة القواعد.",
    "application_status": "closed",
    "min_team_size": 2,
    "local_founder_required": false
@@ -2018,25 +2018,25 @@
    "country": "الإمارات",
    "city": "أبوظبي",
    "type": "مسرّعة وبرنامج جامعة",
-   "open_to_non_residents": "yes",
-   "eligibility": "أي جنسية",
+   "open_to_non_residents": "no",
+   "eligibility": "البرامج الحالية لمجتمع جامعة نيويورك أبوظبي: حاضنة 2026-2027 تشترط أن يكون في الفريق طالب واحد على الأقل من الجامعة",
    "relocation": "جزئياً",
-   "support": "دون حصة (تدريب، توجيه، وتشبيك مع شركات ومستثمرين)",
+   "support": "تدريب وإرشاد ويوم عرض بجوائز تصل إلى 15 ألف درهم، دون حصة",
    "support_kinds": [
     "equity_free"
    ],
    "stage": "نموذج أولي / MVP / لديها عملاء",
-   "deadline": "دورات موسمية",
-   "url": "https://startad.ae/",
+   "deadline": "حاضنة 2026-2027: فُتح التقديم في 12 تشرين الثاني 2026، والبرنامج من 26 كانون الثاني إلى 22 نيسان 2027",
+   "url": "https://startad.ae/programs",
    "sources": [
     "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
-   "notes": "منظمة تابعة لجامعة نيويورك أبوظبي تدير عدة برامج موسمية، والبرامج الحالية في صفحة Programs على موقعها."
+   "notes": "منظمة تابعة لجامعة نيويورك أبوظبي. برامجها المعروضة حالياً لطلاب الجامعة ومجتمعها فقط."
   },
   {
    "id": "flat6labs-uae-ignite",
@@ -2428,25 +2428,25 @@
    "city": "الدوحة",
    "type": "صندوق ومنحة حكومية",
    "open_to_non_residents": "yes",
-   "eligibility": "الشركات التقنية التي تؤسس نشاطها في قطر أو تنقله إليها، ومنها الشركات الأجنبية",
+   "eligibility": "للشركات المنضمة إلى برامج الاحتضان والتسريع التابعة لبنك قطر للتنمية، وبشرط توافق النشاط مع الشريعة",
    "relocation": "نعم، يُشترط تأسيس الشركة أو نقلها إلى قطر",
-   "support": "استثمار مقابل حصة عبر برنامج Startup Qatar Investment Program، مع خيار لإعادة شراء الحصة بشروط محددة",
+   "support": "استثمار قابل للتحويل إلى أسهم (convertible) حتى 250 ألف ريال قطري: 100 ألف نقداً و150 ألفاً خدمات عينية",
    "support_kinds": [
-    "equity",
-    "grant"
+    "equity"
    ],
    "stage": "MVP / لديها عملاء / نمو",
    "deadline": "مفتوح على مدار العام",
-   "url": "https://www.qdb.qa/",
+   "url": "https://www.qdb.qa/financing-and-funding/equity-and-investment/pre-seed-funding",
    "sources": [
     "research",
     "manual"
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
-   "notes": "يديره بنك قطر للتنمية منذ 2024 بمسارين: تأسيس الشركة في قطر، ونقل الشركات القائمة إليها. أعلن البنك في 2026 رفع هدف البرنامج إلى مليار ريال قطري بحلول 2030."
+   "notes": "برنامج الاستثمار ما قبل البذرة من بنك قطر للتنمية. يمر عبر حاضنات البنك، لذا يتطلب العمل من قطر.",
+   "local_registration_required": true
   },
   {
    "id": "tasmu-digital-valley",
@@ -5572,13 +5572,13 @@
    "country": "الولايات المتحدة",
    "city": "أونلاين",
    "type": "منحة / أرصدة تقنية",
-   "open_to_non_residents": "conditional",
-   "eligibility": "شركة قبل جولة Series B، عمرها أقل من 10 سنوات، ولها حساب AWS بخطة مدفوعة",
+   "open_to_non_residents": "yes",
+   "eligibility": "Activate Founders للمؤسسين الممولين ذاتياً: شركة قبل Series B، عمرها أقل من 10 سنوات، ولها حساب AWS بخطة مدفوعة. ولا تذكر الصفحة شرط تسجيل الشركة",
    "relocation": "لا",
    "support": "رصيد AWS: حتى 5,000 دولار للمؤسسين الممولين ذاتياً (يبدأ بألف دولار)، وحتى 200,000 دولار عبر مسرّعة أو مستثمر شريك (Activate Provider)",
    "support_kinds": [
     "credits",
-    "grant"
+    "equity_free"
    ],
    "stage": "من مرحلة الفكرة إلى ما قبل Series B، حسب المستوى",
    "deadline": "التقديم مستمر؛ لا يوجد موعد إغلاق عام",
@@ -5589,7 +5589,7 @@
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
    "notes": "للمستوى الأعلى تحتاج رمز Org ID من مسرّعة أو مستثمر من شبكة Activate Providers. الرد خلال 5 إلى 10 أيام عمل.",
    "application_status": "rolling"
@@ -5607,9 +5607,9 @@
    "support": "رصيد Azure يصل إلى 150 ألف دولار، مع أدوات ودعم تقني وطريق للبيع عبر Microsoft Marketplace",
    "support_kinds": [
     "credits",
-    "grant"
+    "equity_free"
    ],
-   "stage": "قبل Series C وفق معايير البرنامج",
+   "stage": "من الفكرة حتى ما قبل Series C",
    "deadline": "التقديم مستمر؛ مراجعة الطلب عادة خلال أيام عمل",
    "url": "https://www.microsoft.com/en-us/startups",
    "sources": [
@@ -7760,14 +7760,13 @@
    "country": "أونلاين (Global Online)",
    "city": "أونلاين",
    "type": "منحة ودعم تقني",
-   "open_to_non_residents": "yes",
-   "eligibility": "للمستوى الأعلى: شركات بتمويل من Pre-Seed إلى Series A، عمرها 3 إلى 5 سنوات على الأكثر. ولمن ليس لديه تمويل: وصول فوري إلى AI Studio لبناء الـMVP",
+   "open_to_non_residents": "conditional",
+   "eligibility": "الرصيد للشركات التي حصلت على تمويل من Pre-Seed إلى Series A، وعمرها 3 إلى 5 سنوات على الأكثر. المؤسس الممول ذاتياً لا يحصل على رصيد",
    "relocation": "لا",
-   "support": "رصيد Google Cloud يصل إلى 350 ألف دولار على سنتين، وسنة مجانية من Google Workspace Business Plus",
+   "support": "رصيد Google Cloud يصل إلى 350 ألف دولار على سنتين، وسنة مجانية من Google Workspace Business Plus. للشركات التي لم تحصل على تمويل: وصول إلى AI Studio فقط، دون رصيد",
    "support_kinds": [
     "credits",
-    "equity_free",
-    "grant"
+    "equity_free"
    ],
    "stage": "فكرة / نموذج أولي / MVP / نمو",
    "deadline": "مفتوح على مدار العام في 2026 و2027",
@@ -7778,7 +7777,7 @@
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
    "notes": "دون حصة.",
    "application_status": "rolling"
