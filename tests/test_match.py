@@ -151,3 +151,18 @@ def test_verified_unknown_support_keeps_group():
 def test_closed_status_wins_over_wording():
     g, why = match.classify(prog(application_status="closed", deadline="التقديم متوقف حتى الصندوق القادم"), PROFILE)
     assert g == "B"
+
+
+def test_country_named_in_list_counts_as_local():
+    p = prog(country="أفريقيا / مصر وسائر الدول الأفريقية", open_to_non_residents="no")
+    assert match.classify(p, {**PROFILE, "country": "مصر"})[0] != "D"
+
+
+def test_regional_local_only_goes_to_c():
+    g, why = match.classify(prog(country="إقليمي", open_to_non_residents="no"), PROFILE)
+    assert g == "C" and any("دول المنطقة" in w for w in why)
+
+
+def test_early_stage_covers_prototype():
+    assert match.stage_fits("مرحلة مبكرة، وفيها نمو", "prototype") is True
+    assert match.stage_fits("مرحلة مبكرة", "mvp") is True

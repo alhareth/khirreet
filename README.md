@@ -46,10 +46,10 @@
 | | العدد |
 |---|---|
 | البرامج | 305 (190 عربياً، و115 دولياً) |
-| 🟢 متحقق منها | 37 |
-| 🟡 وردت في أكثر من قائمة بحث | 34 |
+| 🟢 متحقق منها | 39 |
+| 🟡 وردت في أكثر من قائمة بحث | 33 |
 | 🔍 تحتاج مراجعة | 37 |
-| ⚪ لم يُتحقق منها | 197 |
+| ⚪ لم يُتحقق منها | 196 |
 
 البيانات في [`data/programs.json`](data/programs.json)، وبنيتها في [`data/schema.json`](data/schema.json).
 
@@ -83,7 +83,7 @@ The plugin has three skills. `find-programs` matches a project against the progr
 
 Every Sunday a GitHub Actions job fetches each program page, compares it with the previous week and opens an issue listing changed pages, new dates and dead links. A page that fails to load once is not treated as closed; it is reported only after two failed weeks.
 
-`data/programs.json` lists 305 programs. 37 are verified, 34 appeared in more than one research list, 37 need a second look, and 197 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
+`data/programs.json` lists 305 programs. 39 are verified, 33 appeared in more than one research list, 37 need a second look, and 196 are unverified, so the skills tell Claude to open the official page before recommending any of them. Loan programs are left out until the owner has checked what kind of loan each one is.
 
 Install in Claude Code with `/plugin marketplace add alhareth/khirreet`, then `/plugin install khirreet@khirreet`.
 

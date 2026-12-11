@@ -68,6 +68,9 @@ def load_programs(path: Path | None) -> list[dict]:
     sys.exit("programs.json not found. Set KHIRREET_DATA or keep data/ next to scripts/.")
 
 
+EARLY = ["مرحلة مبكرة", "مبكرة", "early-stage", "early stage"]
+
+
 def stage_fits(program_stage: str | None, stage: str | None) -> bool | None:
     """True if the program names the founder's stage, False if it names only
     other stages, None if the text says nothing we can read."""
@@ -78,6 +81,9 @@ def stage_fits(program_stage: str | None, stage: str | None) -> bool | None:
         return True
     order = list(STAGES)
     named = [i for i, s in enumerate(order) if any(k in text for k in STAGES[s])]
+    # "Early stage" covers everything from the idea to a first product.
+    if any(k in text for k in EARLY):
+        named += [order.index("idea"), order.index("mvp")]
     if not named:
         return None
     mine = order.index(stage)
@@ -94,8 +100,10 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
     reasons: list[str] = []
     kinds = set(p.get("support_kinds") or [])
     home = prof["country"]
-    local = p["country"] == home
-    regional = p["country"] == "إقليمي"
+    # A program can list several countries ("أفريقيا / مصر ..."): the founder
+    # is local when their country is named anywhere in that field.
+    local = bool(home) and home in p["country"]
+    regional = p["country"] == "إقليمي" and not local
 
     if p["verification"]["status"] == "link_dead":
         return "D", ["رابطه متوقف بحسب آخر فحص"]
@@ -106,7 +114,9 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
         return "D", ["لا يستقبل طلبات مباشرة من الشركات"]
     if p.get("local_founder_required") and not local:
         return "D", ["يشترط أن يكون أحد المؤسسين من مواطني " + p["country"]]
-    if p["open_to_non_residents"] == "no" and not local:
+    if p["open_to_non_residents"] == "no" and regional:
+        reasons.append("مخصص لدول المنطقة فقط؛ تأكد أن بلدك منها")
+    elif p["open_to_non_residents"] == "no" and not local:
         why = "لا يقبل متقدمين من خارج " + p["country"]
         if p.get("eligibility"):
             why += ": " + p["eligibility"]
@@ -122,6 +132,8 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
             reasons.append("قد لا يطابق نوع الدعم احتياجك")
 
     group = "A"
+    if p["open_to_non_residents"] == "no" and regional:
+        group = "C"
     if p["open_to_non_residents"] in ("unclear",) and not local:
         group = "C"
         reasons.append("غير واضح إن كان يقبل متقدمين من خارج " + p["country"])
