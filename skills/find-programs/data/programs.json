@@ -3636,7 +3636,7 @@
     "equity_free"
    ],
    "stage": "مرحلة مبكرة، وفيها نمو",
-   "deadline": "دورتان في السنة. دورة ربيع 2027: من 1 شباط إلى 15 حزيران",
+   "deadline": "لا يوجد موعد منشور على صفحة البرامج، ورابط التقديم يقود إلى دورة قديمة (fall-23). راسلهم على vlab@aucegypt.edu",
    "url": "https://business.aucegypt.edu/research/centers/vlab/programs",
    "sources": [
     "research",
@@ -3644,9 +3644,10 @@
    ],
    "verification": {
     "status": "verified",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
    },
-   "notes": "يدير مسرّعة عامة ومسرّعة للتقنية المالية (أربعة أشهر لكل منهما، والتقديم مفتوح من الصفحة)، وبرنامج Startup Launchpad لأصحاب الأفكار، وشبكة AUC Angels. رابط التقديم في الصفحة يقود إلى دورة قديمة (fall-23) على Gust؛ راسل البرنامج على vlab@aucegypt.edu لمعرفة الدورة القادمة."
+   "notes": "يدير مسرّعة عامة ومسرّعة للتقنية المالية (أربعة أشهر لكل منهما، والتقديم مفتوح من الصفحة)، وبرنامج Startup Launchpad لأصحاب الأفكار، وشبكة AUC Angels. رابط التقديم في الصفحة يقود إلى دورة قديمة (fall-23) على Gust؛ راسل البرنامج على vlab@aucegypt.edu لمعرفة الدورة القادمة.",
+   "application_status": "unknown"
   },
   {
    "id": "falak-startups",
