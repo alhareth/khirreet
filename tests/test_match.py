@@ -146,3 +146,8 @@ def test_established_stage_is_not_mvp():
 def test_verified_unknown_support_keeps_group():
     g, why = match.classify(prog(support_kinds=["unknown"], application_status="closed"), PROFILE)
     assert g == "B" and "نوع الدعم غير معروف" in why
+
+
+def test_closed_status_wins_over_wording():
+    g, why = match.classify(prog(application_status="closed", deadline="التقديم متوقف حتى الصندوق القادم"), PROFILE)
+    assert g == "B"

@@ -99,7 +99,8 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
 
     if p["verification"]["status"] == "link_dead":
         return "D", ["رابطه متوقف بحسب آخر فحص"]
-    if p.get("application_status") == "paused" or "متوقف" in (p.get("deadline") or ""):
+    status = p.get("application_status")
+    if status == "paused" or (status is None and "متوقف" in (p.get("deadline") or "")):
         return "D", ["البرنامج متوقف بحسب آخر تحقق"]
     if "لا يستقبل طلبات مباشرة" in (p.get("deadline") or ""):
         return "D", ["لا يستقبل طلبات مباشرة من الشركات"]
