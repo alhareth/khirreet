@@ -120,6 +120,10 @@ def load_feed(path: Path = FEED_PATH) -> Feed:
 
 def save_feed(feed: Feed, path: Path = FEED_PATH) -> None:
     feed.count = len(feed.programs)
+    # generated_at should never be older than the newest check in the file.
+    checks = [p.verification.checked_at for p in feed.programs if p.verification.checked_at]
+    if checks and max(checks) > feed.generated_at:
+        feed.generated_at = max(checks)
     data = feed.model_dump(mode="json")
     for p in data["programs"]:
         for k in OPTIONAL_FIELDS:

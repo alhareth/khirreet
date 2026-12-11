@@ -36,7 +36,8 @@ STAGES = {
     "idea": ["فكرة", "idea", "ما قبل", "pre-idea", "قبل الفكرة"],
     "prototype": ["نموذج أولي", "prototype", "poc", "إثبات"],
     "mvp": ["mvp", "منتج", "product"],
-    "revenue": ["عملاء", "إيرادات", "revenue", "traction", "نمو أولي", "seed"],
+    "revenue": ["عملاء", "إيرادات", "revenue", "traction", "نمو أولي", "seed", "شركة قائمة",
+                "جاهزة للاستثمار", "investment-ready", "established"],
     "growth": ["نمو", "growth", "series", "scale", "توسع"],
 }
 NEEDS = {
@@ -130,7 +131,8 @@ def classify(p: dict, prof: dict) -> tuple[str, list[str]]:
         group = max(group, "B")
         reasons.append("جزء من الدعم مقابل حصة؛ تأكد أي جزء يُقدَّم دون حصة")
     if not kinds or kinds <= {"unknown", "fee"}:
-        group = "C" if group == "A" else group
+        if p["verification"]["status"] != "verified":
+            group = "C" if group == "A" else group
         reasons.append("نوع الدعم غير معروف")
     if prof["relocate"] == "no" and not local and needs_move(p):
         group = max(group, "B")

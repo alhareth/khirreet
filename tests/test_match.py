@@ -128,7 +128,8 @@ def test_equity_with_grant_is_flagged_not_dropped():
 
 
 def test_unknown_support_goes_to_c():
-    g, why = match.classify(prog(support_kinds=["unknown"]), PROFILE)
+    p = prog(support_kinds=["unknown"], verification={"status": "multi_source", "checked_at": "2026-12-10"})
+    g, why = match.classify(p, PROFILE)
     assert g == "C" and "نوع الدعم غير معروف" in why
 
 
@@ -136,3 +137,12 @@ def test_visa_only_excluded_when_not_needed():
     g, why = match.classify(prog(support_kinds=["visa"]), {**PROFILE, "needs": ["money"]})
     assert g == "D" and "تأشيرة" in why[0]
     assert match.classify(prog(support_kinds=["visa"]), {**PROFILE, "needs": ["visa"]})[0] != "D"
+
+
+def test_established_stage_is_not_mvp():
+    assert match.stage_fits("شركة قائمة / جاهزة للاستثمار", "mvp") is False
+
+
+def test_verified_unknown_support_keeps_group():
+    g, why = match.classify(prog(support_kinds=["unknown"], application_status="closed"), PROFILE)
+    assert g == "B" and "نوع الدعم غير معروف" in why
