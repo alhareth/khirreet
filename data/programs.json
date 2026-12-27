@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-27",
  "count": 305,
  "programs": [
   {
@@ -2630,8 +2630,8 @@
     "manual"
    ],
    "verification": {
-    "status": "verified",
-    "checked_at": "2026-12-10"
+    "status": "link_dead",
+    "checked_at": "2026-12-27"
    },
    "notes": null,
    "application_status": "closed"
@@ -5280,8 +5280,8 @@
     "research"
    ],
    "verification": {
-    "status": "unverified",
-    "checked_at": null
+    "status": "link_dead",
+    "checked_at": "2026-12-27"
    },
    "notes": null
   },
